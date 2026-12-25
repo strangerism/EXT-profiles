@@ -1,0 +1,29 @@
+<!-- Icons for the extra inventory tabs; the rest are in ui_actor_menu.xml -->
+<w>
+	<file name="ui\ui_actor_menu">
+		<texture id="ui_btn_sort_food_d" x="396" y="1745" width="66" height="58" />
+		<texture id="ui_btn_sort_food_e" x="396" y="1687" width="66" height="58" />
+		<texture id="ui_btn_sort_food_h" x="396" y="1687" width="66" height="58" />
+		<texture id="ui_btn_sort_food_t" x="396" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_food_d" x="396" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_food_e" x="396" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_food_h" x="396" y="1745" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_food_t" x="396" y="1745" width="66" height="58" />
+		<texture id="ui_btn_sort_meds_d" x="528" y="1745" width="66" height="58" />
+		<texture id="ui_btn_sort_meds_e" x="528" y="1687" width="66" height="58" />
+		<texture id="ui_btn_sort_meds_h" x="528" y="1687" width="66" height="58" />
+		<texture id="ui_btn_sort_meds_t" x="528" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_meds_d" x="528" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_meds_e" x="528" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_meds_h" x="528" y="1745" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_meds_t" x="528" y="1745" width="66" height="58" />
+		<texture id="ui_btn_sort_upgrades_d" x="594" y="1745" width="66" height="58" />
+		<texture id="ui_btn_sort_upgrades_e" x="594" y="1687" width="66" height="58" />
+		<texture id="ui_btn_sort_upgrades_h" x="594" y="1687" width="66" height="58" />
+		<texture id="ui_btn_sort_upgrades_t" x="594" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_upgrades_d" x="594" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_upgrades_e" x="594" y="1687" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_upgrades_h" x="594" y="1745" width="66" height="58" />
+		<texture id="ui_inGame2_btn_sort_upgrades_t" x="594" y="1745" width="66" height="58" />
+	</file>
+</w>

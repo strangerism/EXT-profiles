@@ -1,0 +1,451 @@
+{
+  "$schema": "../../schemas/profile.schema.json",
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "id": "modern-ui",
+  "name": "Modern UI",
+  "description": "Enhanced GUI menu, inventory, and HUD components with Dynahud for a custom Anomaly installation.",
+  "base": {
+    "type": "anomaly-directory",
+    "version": "1.5.3"
+  },
+  "sources": [
+    {
+      "id": "enhanced-gui-inc",
+      "name": "ENHANCED GUI INC",
+      "role": "primary",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-gui",
+      "downloadUrl": "https://drive.google.com/file/d/1vDE_HcuGKMjmcOX7LyZKdHLkMCyS8tmc/view?usp=sharing",
+      "fileName": "Enhanced_Graphical_User_Interface_v.0.6.2.7z",
+      "sha256": "9c9e6f8f26ca28557b558d21c0cbbb0c31bbf0ad96fd9af1bdd9475d652ea8e1",
+      "sizeMB": 144,
+      "unpackedSizeMB": 443,
+      "notes": [
+        "Download metadata ported from GAMMA_EXT.",
+        "The archive contains multiple selectable components; this profile installs Menu, Inventory, and HUD as separate mods."
+      ]
+    },
+    {
+      "id": "dynahud",
+      "name": "Dynahud Hud Manager",
+      "role": "primary",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/dynahud-hud-manager",
+      "downloadUrl": "https://www.moddb.com/addons/start/250382",
+      "fileName": "Dynahud.42.zip",
+      "sha256": "DDC0C35D22B85D56492B42BF85AE1F973760A2A9943FEE3C01B4C039F73C33DE",
+      "sizeMB": 27.48,
+      "unpackedSizeMB": 63,
+      "notes": [
+        "The ModDB page identifies the current archive as Dynahud.42.zip and describes Dynahud as the HUD manager, but it does not provide plain-Anomaly installation steps in the rendered description.",
+        "This draft derives its selected folders from the old GAMMA_EXT definition and removes the BHS/GAMMA-specific choices.",
+        "The selected Dynahud folders are testable installation intent and still need validation in a plain-Anomaly Darwin run."
+      ]
+    },
+    {
+      "id": "mcm",
+      "name": "MCM Mod Configuration Menu",
+      "role": "primary",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/anomaly-mod-configuration-menu",
+      "downloadUrl": "https://www.moddb.com/addons/start/208560",
+      "fileName": "MCM_1.7.2fix.7z",
+      "sha256": "14628F39099DBF058ACE5EDD31DDF8770C14564566AE24783620D7C42A8953D3",
+      "notes": [
+        "Archive selection and folder selection match the G.A.M.M.A. mod list."
+      ]
+    },
+    {
+      "id": "barts-good-ammo-counters",
+      "name": "Bart's Good Ammo Counters",
+      "role": "dependency",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/barts-good-ammo-counters-20-for-151",
+      "downloadUrl": "https://www.moddb.com/addons/start/216494",
+      "fileName": "Barts_Good_Ammo_Counters_V2.1_1.5.1.zip",
+      "sha256": "0278A49B14ED90D2EBA16B77718E51C3E244CE41003AE77427D634ACB0921D93",
+      "sizeMB": 1,
+      "unpackedSizeMB": 2
+    },
+    {
+      "id": "firemode-check",
+      "name": "FireModeCheck",
+      "role": "dependency",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/firemodecheck",
+      "downloadUrl": "https://www.moddb.com/addons/start/218313",
+      "fileName": "FireModeCheck.2024.10.18.zip",
+      "sha256": "28955B4433F0693D91B35FB0B04C87A5D4F05CB41C45C28BF5BD87C9E46B3218",
+      "sizeMB": 1,
+      "unpackedSizeMB": 8
+    },
+    {
+      "id": "ready-or-not-check",
+      "name": "Ready Or Not Check",
+      "role": "dependency",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/ready-or-not-fire-mode-check-hud-skin-for-firemodecheck-by-ishmaeel",
+      "downloadUrl": "https://www.moddb.com/addons/start/237579",
+      "fileName": "Ready_Or_Not_Check_HUD_1.0.zip",
+      "sha256": "52FAA23569428681F71AEC55F876C1B62B6BD5D39202D5F519A4F6F2DAA396F5",
+      "sizeMB": 1,
+      "unpackedSizeMB": 16
+    },
+    {
+      "id": "modern-ui-patches",
+      "name": "Modern UI profile patches",
+      "role": "primary",
+      "provider": "bundled",
+      "root": "patches/mods",
+      "notes": [
+        "Bundled compatibility overlays ported from GAMMA Enhanced GUI.",
+        "These paths are applied last within their respective installed mod."
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "egui-menu",
+      "description": "Port of the legacy Enhanced GUI Menu exclusion filter.",
+      "exclude": [
+        "ui_actor_dialog_screen*",
+        "ui_actor_hint*",
+        "ui_actor_menu*",
+        "ui_actor_monsters*",
+        "ui_bars*",
+        "ui_grid*",
+        "ui_highlight*",
+        "ui_hud*",
+        "ui_ingame*",
+        "ui_pda*",
+        "ui_noise*",
+        "ui_options.script",
+        "gamedata/scripts/resc/**",
+        "motion_icon.xml",
+        "ui_st_mcm.xml",
+        "gamedata/textures/ui/ui_actor_sleep_screen.dds"
+      ]
+    },
+    {
+      "id": "egui-inventory",
+      "description": "Port of the legacy Enhanced GUI Inventory exclusion filter.",
+      "exclude": [
+        "ui_st_inventory.xml",
+        "ui_mcm_better_stats_bars.xml"
+      ]
+    },
+    {
+      "id": "egui-hud",
+      "description": "Port of the legacy Enhanced GUI HUD exclusion filter.",
+      "exclude": [
+        "ui_options.script",
+        "gamedata/scripts/resc/**",
+        "motion_icon.xml",
+        "gamedata/configs/ui/resc/**",
+        "gamedata/configs/ui/resc_textures_descr/**",
+        "gamedata/configs/ui/ui_hud.xml",
+        "gamedata/textures/ui/ui_actor_sleep_screen.dds"
+      ]
+    }
+  ],
+  "mods": [
+    {
+      "id": "mcm",
+      "name": "Modern UI - MCM Mod Configuration Menu",
+      "applyProfilePatches": false,
+      "notes": [
+        "Provides the in-game Mod Configuration Menu required by Dynahud."
+      ],
+      "content": [
+        {
+          "source": "mcm",
+          "path": "gamedata"
+        }
+      ]
+    },
+    {
+      "id": "enhanced-gui-menu",
+      "name": "Modern UI - Enhanced GUI Menu",
+      "applyProfilePatches": true,
+      "patchesRequired": "Anomaly 1.5.3 crashes at the main menu without the patched menu layout.",
+      "content": [
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logo_AMCM.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logo_GSCWorld.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoGSC.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoINC.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoMODDB.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoSTALKER.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui",
+          "filters": ["egui-menu"]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 11 Enhanced GUI - Call of Pripyat Elements/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 11 Enhanced GUI - Dynamic Backgrounds DLTX/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 12 Enhanced GUI - Main Menu/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 13 Enhanced GUI - Credits/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "06- Patches/INC - 71 PATCH - Main Menu - MCM/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "06- Patches/INC - 72 PATCH - Main Menu - Credits + MCM/gamedata"
+        },
+        {
+          "source": "modern-ui-patches",
+          "path": "Menu/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "enhanced-gui-inventory",
+      "name": "Modern UI - Enhanced GUI Inventory",
+      "applyProfilePatches": true,
+      "content": [
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/enhancedGUI",
+          "target": "gamedata/textures/ui/enhancedGUI"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_menu.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_menu_factions.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_menu_new_tabs.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 22 Enhanced GUI - Condition Bars/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 22 Enhanced GUI - Details Screen/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 23 Enhanced GUI - Inventory/gamedata"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 24 Enhanced GUI - Inventory Rank Faction Overlays/gamedata/configs/ui",
+          "target": "gamedata/configs/ui",
+          "filters": ["egui-inventory"]
+        },
+        {
+          "source": "modern-ui-patches",
+          "path": "Inventory/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "enhanced-gui-hud",
+      "name": "Modern UI - Enhanced GUI HUD",
+      "applyProfilePatches": true,
+      "content": [
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/enhancedGUI",
+          "target": "gamedata/textures/ui/enhancedGUI"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_bars.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_hud.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - PDA/gamedata",
+          "filters": ["egui-hud"]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - Compass/gamedata/configs/ui",
+          "target": "gamedata/configs/ui",
+          "filters": ["egui-hud"]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 53 Enhanced GUI - HUD/gamedata/configs/ui",
+          "target": "gamedata/configs/ui",
+          "filters": ["egui-hud"]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "05- Faction HUD/INC - 61 Enhanced GUI - EGUI/gamedata/textures/ui/ui_actor_hint_wnd.dds",
+          "target": "gamedata/textures/ui/ui_actor_hint_wnd.dds"
+        },
+        {
+          "source": "modern-ui-patches",
+          "path": "Hud/gamedata",
+          "filters": ["egui-hud"]
+        }
+      ]
+    },
+    {
+      "id": "dynahud-requirements",
+      "name": "Modern UI - Dynahud Requirements",
+      "applyProfilePatches": false,
+      "description": "The requirement mods that GAMMA_EXT installed separately for Dynahud.",
+      "content": [
+        {
+          "source": "barts-good-ammo-counters",
+          "path": "Bart's_Good_Ammo_Counters_V2.1_1.5.1/gamedata"
+        },
+        {
+          "source": "firemode-check",
+          "path": "gamedata"
+        },
+        {
+          "source": "ready-or-not-check",
+          "path": "MAIN FILE - Install first/gamedata"
+        },
+        {
+          "source": "ready-or-not-check",
+          "path": "VERSION WITHOUT TEXT - Optional/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "dynahud",
+      "name": "Modern UI - Dynahud",
+      "applyProfilePatches": false,
+      "content": [
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Main/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Skins/Common/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Skins/Minimalistic Ammo Count/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Options/EGUI Compass Waypoints Bottom/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Patches/Companion UI/minimalistic/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Patches/EGUI/dynahud/minimalistic ammo count/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Patches/Icon Timers/gamedata"
+        }
+      ],
+      "requires": [
+        "mcm",
+        "dynahud-requirements",
+        "enhanced-gui-hud"
+      ],
+      "notes": [
+        "This is the plain-Anomaly selection: no BHS and no GAMMA-specific Dynahud patch.",
+        "The upstream page does not render detailed installation instructions; the archive folder choices and in-game result still require verification during the first Darwin test."
+      ]
+    }
+  ],
+  "loadOrder": [
+    {
+      "target": "mcm",
+      "enabled": true
+    },
+    {
+      "target": "enhanced-gui-menu",
+      "enabled": true,
+      "after": "mcm"
+    },
+    {
+      "target": "enhanced-gui-inventory",
+      "enabled": true,
+      "after": "enhanced-gui-menu"
+    },
+    {
+      "target": "enhanced-gui-hud",
+      "enabled": true,
+      "after": "enhanced-gui-inventory"
+    },
+    {
+      "target": "dynahud-requirements",
+      "enabled": true,
+      "after": "enhanced-gui-hud"
+    },
+    {
+      "target": "dynahud",
+      "enabled": true,
+      "after": [
+        "mcm",
+        "dynahud-requirements",
+        "enhanced-gui-hud"
+      ]
+    }
+  ],
+  "runtimes": {
+    "darwin": {
+      "supported": true,
+      "notes": [
+        "Validate shader/UI asset compatibility through the native Darwin ModOverlay.",
+        "No Windows ReShade or DX9/DX10 assets are included."
+      ]
+    },
+    "mo2": {
+      "supported": true
+    }
+  },
+  "messages": {
+    "preInstall": [
+      "This profile manages the Dynahud requirements for plain Anomaly rather than assuming they came from G.A.M.M.A.",
+      "The Dynahud page does not list explicit step-by-step installation instructions; folder selection is derived from the prior GAMMA_EXT profile and is marked for Darwin validation."
+    ],
+    "postInstall": [
+      "Launch through the selected runtime and verify the main menu, inventory, HUD, ammo counters, and fire-mode indicator.",
+      "If those checks fail, inspect the Dynahud archive's FOMOD folder options before changing the profile."
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="ui_st_tab_food">
+		<text>Питание (7)</text>
+	</string>
+	<string id="ui_st_tab_meds">
+		<text>Медицина (8)</text>
+	</string>
+	<string id="ui_st_tab_upgrades">
+		<text>Улучшения (9)</text>
+	</string>
+	<string id="ui_st_tab_misc_10">
+		<text>Разное (10)</text>
+	</string>
+</string_table>

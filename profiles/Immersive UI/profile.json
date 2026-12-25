@@ -1,0 +1,162 @@
+{
+  "$schema": "../../schemas/profile.schema.json",
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "id": "immersive-ui",
+  "name": "Immersive UI",
+  "description": "Minimal plain-Anomaly Dynahud profile used as the first end-to-end EXT test.",
+  "base": {
+    "type": "anomaly-directory",
+    "version": "1.5.3"
+  },
+  "sources": [
+    {
+      "id": "dynahud",
+      "name": "Dynahud Hud Manager",
+      "role": "primary",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/dynahud-hud-manager",
+      "downloadUrl": "https://www.moddb.com/addons/start/250382",
+      "fileName": "Dynahud.42.zip",
+      "sha256": "DDC0C35D22B85D56492B42BF85AE1F973760A2A9943FEE3C01B4C039F73C33DE",
+      "sizeMB": 27.48,
+      "unpackedSizeMB": 63,
+      "notes": [
+        "The ModDB page identifies Dynahud.42.zip but does not render detailed plain-Anomaly installation steps.",
+        "This profile uses a minimal selection based on the archive folders used by the former GAMMA_EXT profile, without BHS or GAMMA-specific patches.",
+        "Bart's Good Ammo Counters, FireModeCheck, and Ready Or Not Check are intentionally excluded as optional requirements."
+      ]
+    },
+    {
+      "id": "mcm",
+      "name": "MCM Mod Configuration Menu",
+      "role": "primary",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/anomaly-mod-configuration-menu",
+      "downloadUrl": "https://www.moddb.com/addons/start/208560",
+      "fileName": "MCM_1.7.2fix.7z",
+      "sha256": "14628F39099DBF058ACE5EDD31DDF8770C14564566AE24783620D7C42A8953D3",
+      "notes": [
+        "Archive selection and folder selection match the G.A.M.M.A. mod list."
+      ]
+    },
+    {
+      "id": "immersive-ui-patches",
+      "name": "Immersive UI profile patches",
+      "role": "primary",
+      "provider": "bundled",
+      "root": "patches/mods",
+      "notes": [
+        "Small bundled compatibility patch derived from the former GAMMA EXP Edition Dynahud patch."
+      ]
+    }
+  ],
+  "mods": [
+    {
+      "id": "mcm",
+      "name": "Immersive UI - MCM Mod Configuration Menu",
+      "applyProfilePatches": false,
+      "content": [
+        {
+          "source": "mcm",
+          "path": "gamedata"
+        }
+      ],
+      "notes": [
+        "Provides the in-game Mod Configuration Menu required by Dynahud."
+      ]
+    },
+    {
+      "id": "dynahud",
+      "name": "Immersive UI - Dynahud",
+      "applyProfilePatches": false,
+      "content": [
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Main/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Skins/Common/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Skins/Minimalistic Ammo Count/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Patches/Companion UI/minimalistic/gamedata"
+        },
+        {
+          "source": "dynahud",
+          "path": "Dynahud/Patches/Icon Timers/gamedata"
+        }
+      ],
+      "notes": [
+        "No EGUI, BHS, or GAMMA-specific Dynahud selection is used in this smoke profile.",
+        "The exact archive folder choices remain an in-game Darwin validation item."
+      ],
+      "requires": [
+        "mcm"
+      ]
+    },
+    {
+      "id": "dynahud-profile-patch",
+      "name": "Immersive UI - Dynahud Profile Patch",
+      "applyProfilePatches": true,
+      "content": [
+        {
+          "source": "immersive-ui-patches",
+          "path": "Dynahud/gamedata"
+        }
+      ],
+      "requires": [
+        "dynahud"
+      ],
+      "notes": [
+        "Can be disabled by changing applyProfilePatches to false when validating a newer upstream Dynahud version."
+      ]
+    }
+  ],
+  "loadOrder": [
+    {
+      "target": "mcm",
+      "enabled": true
+    },
+    {
+      "target": "dynahud",
+      "enabled": true,
+      "after": "mcm"
+    },
+    {
+      "target": "dynahud-profile-patch",
+      "enabled": true,
+      "after": "dynahud"
+    }
+  ],
+  "runtimes": {
+    "darwin": {
+      "supported": true,
+      "notes": [
+        "Primary test runtime.",
+        "No ReShade, DX9, or DX10 assets are included."
+      ]
+    },
+    "mo2": {
+      "supported": true,
+      "notes": [
+        "Second runtime used to verify the same compiled profile output."
+      ]
+    }
+  },
+  "messages": {
+    "preInstall": [
+      "This is the first EXT schema-v1 end-to-end profile.",
+      "Optional ammo-counter and fire-mode indicator addons are not included."
+    ],
+    "postInstall": [
+      "Verify the HUD in-game, then launch again with applyProfilePatches disabled to compare behavior.",
+      "The selected Dynahud archive folders still require validation on plain Anomaly."
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="ui_st_tab_food">
+		<text>Food and Drink (7)</text>
+	</string>
+	<string id="ui_st_tab_meds">
+		<text>Medicine (8)</text>
+	</string>
+	<string id="ui_st_tab_upgrades">
+		<text>Upgrades (9)</text>
+	</string>
+	<string id="ui_st_tab_misc_10">
+		<text>Miscellaneous Items (10)</text>
+	</string>
+</string_table>
