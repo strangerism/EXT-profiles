@@ -9,14 +9,13 @@ Ready-made profiles for EXT, the profile installer for S.T.A.L.K.E.R. Anomaly:
 
 ## Use them
 
-Put this folder next to EXT's folder. EXT finds the profiles by itself:
-
 ```sh
-ext profile list
+ext online
+ext online get immersive-ui
 ext profile install immersive-ui
 ```
 
-If it is somewhere else, set `EXT_SHIPPED_PROFILES` to the full path of `profiles`.
+To use a copy of this repository on your computer instead, run `ext online add /path/to/EXT-profiles`.
 
 ## What is in here
 
@@ -26,4 +25,4 @@ files that change them. The mods themselves are not included; EXT downloads them
 Some patches are edited copies of files from other mods, mainly Enhanced GUI. Those parts belong to their authors.
 
 `schemas/profile.schema.json` is a copy from EXT, for editors that check `profile.json`. After a change, run
-`ext profile verify <id>`.
+`ext online add` with the path of this folder, then `ext online get <id>` and `ext profile verify <id>`.
