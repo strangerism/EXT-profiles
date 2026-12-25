@@ -1,0 +1,467 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "03- Inventory/INC - 27 PATCH - Inventory - New sorting tabs + HTSUI v0.61/gamedata/configs/ui/ui_inventory_16.xml",
+  "sha256": "7339920997537a0b3b27d8ac3f22185fbaf8f0dfded8a6228ad40a7df013a1ad",
+  "edits": [
+    {
+      "line": 83,
+      "at": 45,
+      "remove": 3,
+      "insert": "307"
+    },
+    {
+      "line": 96,
+      "at": 36,
+      "remove": 2,
+      "insert": "28"
+    },
+    {
+      "line": 108,
+      "at": 36,
+      "remove": 2,
+      "insert": "28"
+    },
+    {
+      "line": 120,
+      "at": 36,
+      "remove": 2,
+      "insert": "28"
+    },
+    {
+      "line": 139,
+      "at": 36,
+      "remove": 2,
+      "insert": "08"
+    },
+    {
+      "line": 158,
+      "at": 16,
+      "remove": 19,
+      "insert": "50\" y=\"10\" width=\"7"
+    },
+    {
+      "line": 218,
+      "at": 35,
+      "remove": 1,
+      "insert": "7"
+    },
+    {
+      "line": 233,
+      "at": 17,
+      "remove": 19,
+      "insert": "24\" y=\"10\" width=\"7"
+    },
+    {
+      "line": 354,
+      "at": 21,
+      "remove": 32,
+      "insert": "4\" y=\"4\" width=\"260\" height=\"150"
+    },
+    {
+      "line": 358,
+      "at": 32,
+      "remove": 2,
+      "insert": "27"
+    },
+    {
+      "line": 422,
+      "at": 69,
+      "remove": 0,
+      "insert": "_10"
+    },
+    {
+      "line": 440,
+      "at": 13,
+      "remove": 9,
+      "insert": "0\" y=\"-8"
+    },
+    {
+      "line": 446,
+      "at": 24,
+      "remove": 1,
+      "insert": "999"
+    },
+    {
+      "line": 451,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"0\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text> <!-- No such stat! -->",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"90\" y=\"2\" width=\"20\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>"
+      ]
+    },
+    {
+      "line": 453,
+      "remove": 0,
+      "insert": [
+        "\t\t\t",
+        "\t\t\t<power_sensor x=\"76\" y=\"42\" width=\"116\" height=\"18\">",
+        "\t\t\t\t<state_progress x=\"9999\" y=\"1\" width=\"98\" height=\"18\" horz=\"1\" min=\"0\" max=\"1\" pos=\"0\">",
+        "\t\t\t\t\t<progress stretch=\"1\">",
+        "\t\t\t\t\t\t<texture r=\"100\" g=\"100\" b=\"100\">ui_inGame2_inventory_progress_bar</texture>",
+        "\t\t\t\t\t</progress>",
+        "\t\t\t\t</state_progress>",
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>",
+        "\t\t\t</power_sensor>",
+        "",
+        "\t\t\t<thirst_sensor x=\"140\" y=\"42\" width=\"116\" height=\"18\">",
+        "\t\t\t\t<state_progress x=\"9999\" y=\"1\" width=\"98\" height=\"18\" horz=\"1\" min=\"0\" max=\"1\" pos=\"0\">",
+        "\t\t\t\t\t<progress stretch=\"1\">",
+        "\t\t\t\t\t\t<texture r=\"100\" g=\"100\" b=\"100\">ui_inGame2_inventory_progress_bar</texture>",
+        "\t\t\t\t\t</progress>",
+        "\t\t\t\t</state_progress>",
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>",
+        "\t\t\t</thirst_sensor>",
+        "\t\t\t",
+        "\t\t\t<sleep_sensor x=\"206\" y=\"42\" width=\"116\" height=\"18\">",
+        "\t\t\t\t<state_progress x=\"9999\" y=\"1\" width=\"98\" height=\"18\" horz=\"1\" min=\"0\" max=\"1\" pos=\"0\">",
+        "\t\t\t\t\t<progress stretch=\"1\">",
+        "\t\t\t\t\t\t<texture r=\"100\" g=\"100\" b=\"100\">ui_inGame2_inventory_progress_bar</texture>",
+        "\t\t\t\t\t</progress>",
+        "\t\t\t\t</state_progress>",
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>\t\t\t\t",
+        "\t\t\t</sleep_sensor>",
+        "\t"
+      ]
+    },
+    {
+      "line": 459,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>",
+        "\t\t\t\t"
+      ]
+    },
+    {
+      "line": 467,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>"
+      ]
+    },
+    {
+      "line": 475,
+      "remove": 0,
+      "insert": [
+        "",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>"
+      ]
+    },
+    {
+      "line": 483,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>\t"
+      ]
+    },
+    {
+      "line": 485,
+      "at": 20,
+      "remove": 2,
+      "insert": "00"
+    },
+    {
+      "line": 491,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>"
+      ]
+    },
+    {
+      "line": 493,
+      "at": 22,
+      "remove": 10,
+      "insert": "00\" y=\"128"
+    },
+    {
+      "line": 499,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>"
+      ]
+    },
+    {
+      "line": 501,
+      "remove": 1,
+      "insert": [
+        "\t\t\t<strike_sensor x=\"100\" y=\"100\" width=\"116\" height=\"18\">"
+      ]
+    },
+    {
+      "line": 507,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 509,
+      "at": 5,
+      "remove": 27,
+      "insert": "stats x=\"20\" y=\"2"
+    },
+    {
+      "line": 510,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>",
+        "\t\t\t</strike_sensor>",
+        "\t\t\t",
+        "\t\t\t<explosion_sensor x=\"100\" y=\"156\" width=\"116\" height=\"18\">"
+      ]
+    },
+    {
+      "line": 515,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 517,
+      "at": 5,
+      "remove": 30,
+      "insert": "stats x=\"20\" y=\"2"
+    },
+    {
+      "line": 518,
+      "remove": 4,
+      "insert": [
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>"
+      ]
+    },
+    {
+      "line": 522,
+      "at": 8,
+      "remove": 7,
+      "insert": "stat"
+    },
+    {
+      "line": 523,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>"
+      ]
+    },
+    {
+      "line": 523,
+      "at": 11,
+      "remove": 9,
+      "insert": "s_bonu"
+    },
+    {
+      "line": 524,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t<stats_bonus_regen x=\"5\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"r\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>"
+      ]
+    },
+    {
+      "line": 524,
+      "at": 6,
+      "remove": 6,
+      "insert": "explosion"
+    },
+    {
+      "line": 526,
+      "remove": 2,
+      "insert": [
+        "\t\t\t<fire_wound_sensor x=\"188\" y=\"128\" width=\"116\" height=\"18\">"
+      ]
+    },
+    {
+      "line": 528,
+      "at": 24,
+      "remove": 7,
+      "insert": "19\" y=\"1"
+    },
+    {
+      "line": 533,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 535,
+      "at": 6,
+      "remove": 26,
+      "insert": "tats x=\"20\" y=\"-54"
+    },
+    {
+      "line": 536,
+      "remove": 1,
+      "insert": [
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats>",
+        "\t\t\t\t<stats_bonus x=\"43\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus2 x=\"43\" y=\"-54\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus2>",
+        "\t\t\t\t<stats_bonus_regen x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>",
+        "\t\t\t</fire_wound_sensor>",
+        "\t\t\t",
+        "\t\t\t<br_class_sensor x=\"188\" y=\"156\" width=\"116\" height=\"18\">"
+      ]
+    },
+    {
+      "line": 537,
+      "at": 24,
+      "remove": 7,
+      "insert": "19\" y=\"1"
+    },
+    {
+      "line": 542,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t",
+        "\t\t\t\t<stats x=\"20\" y=\"-54\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>"
+      ]
+    },
+    {
+      "line": 542,
+      "at": 7,
+      "remove": 11,
+      "insert": "tats"
+    },
+    {
+      "line": 543,
+      "remove": 0,
+      "insert": [
+        "\t\t\t\t<stats_bonus x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus>",
+        "\t\t\t\t<stats_bonus_regen x=\"20\" y=\"2\" width=\"116\" height=\"18\">",
+        "\t\t\t\t\t<text align=\"l\" font=\"graffiti22\" color=\"ui_3\"> </text>",
+        "\t\t\t\t</stats_bonus_regen>",
+        "\t\t\t</br_class_sensor>",
+        ""
+      ]
+    },
+    {
+      "line": 563,
+      "at": 24,
+      "remove": 2,
+      "insert": "39"
+    },
+    {
+      "line": 620,
+      "remove": 0,
+      "insert": [
+        "\t\t\t<trade_barter_button x=\"-1113\" y=\"76\" width=\"107\" height=\"26\" stretch=\"1\" hint=\"ui_st_barter_hint\">",
+        "\t\t\t\t<window_name>trade_buy_button</window_name>",
+        "\t\t\t\t<texture>ui_inGame2_inventory_button</texture>",
+        "\t\t\t\t<text font=\"graffiti22\" align=\"c\">ui_st_buy</text>",
+        "\t\t\t\t<text_color>",
+        "\t\t\t\t\t<e r=\"200\" g=\"200\" b=\"200\"/>",
+        "\t\t\t\t\t<t color =\"ui_white\"/> ",
+        "\t\t\t\t\t<d r=\"100\" g=\"100\" b=\"100\"/>",
+        "\t\t\t\t\t<h color =\"ui_black\"/>",
+        "\t\t\t\t</text_color>",
+        "\t\t\t</trade_barter_button>\t\t\t"
+      ]
+    },
+    {
+      "line": 634,
+      "at": 24,
+      "remove": 2,
+      "insert": "39"
+    }
+  ]
+}

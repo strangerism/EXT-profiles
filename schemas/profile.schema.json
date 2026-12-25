@@ -103,6 +103,13 @@
           "$ref": "#/$defs/stringList"
         }
       }
+    },
+    "credits": {
+      "type": "array",
+      "description": "Changed files of other mods that this profile contains. Each may only be used by a mod that installs or requires the original.",
+      "items": {
+        "$ref": "#/$defs/credit"
+      }
     }
   },
   "$defs": {
@@ -465,6 +472,42 @@
       "type": "array",
       "items": {
         "type": "string"
+      }
+    },
+    "credit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "author",
+        "files"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/identifier"
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "files": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "changes": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What is different from the original."
+        },
+        "permission": {
+          "type": "string",
+          "minLength": 1,
+          "description": "How the author agreed, for example a link."
+        }
       }
     }
   }

@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/profile.schema.json",
   "schemaVersion": 1,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "id": "modern-ui",
   "name": "Modern UI",
   "description": "Enhanced GUI menu, inventory, and HUD components with Dynahud for a custom Anomaly installation.",
@@ -9,6 +9,16 @@
     "type": "anomaly-directory",
     "version": "1.5.3"
   },
+  "credits": [
+    {
+      "source": "enhanced-gui-inc",
+      "author": "INC",
+      "files": [
+        "patches/mods/Inventory/gamedata/textures/ui/ui_actor_menu.dds"
+      ],
+      "changes": "The status panel at the top right has rearranged icons and armour classes instead of bars. The rest is the original."
+    }
+  ],
   "sources": [
     {
       "id": "enhanced-gui-inc",

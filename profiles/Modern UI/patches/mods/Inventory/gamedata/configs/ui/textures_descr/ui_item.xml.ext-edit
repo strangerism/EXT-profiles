@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "03- Inventory/INC - 22 Enhanced GUI - Details Screen/gamedata/configs/ui/textures_descr/ui_item.xml",
+  "sha256": "0bcd45697a0120b620227c822edad9b7ff452fa14773d7cfe91422cb74993d41",
+  "edits": [
+    {
+      "line": 173,
+      "remove": 1,
+      "insert": []
+    }
+  ]
+}

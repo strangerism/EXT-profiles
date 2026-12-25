@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "06- Patches/INC - 72 PATCH - Main Menu - Credits + MCM/gamedata/configs/ui/ui_mm_main_16.xml",
+  "sha256": "e267af901380fdd084a686a01b5b7488de1d20e2dda71be9375112f2f15b09a9",
+  "edits": [
+    {
+      "line": 12,
+      "remove": 3,
+      "insert": []
+    },
+    {
+      "line": 24,
+      "remove": 0,
+      "insert": [
+        "\t\t<auto_static x=\"785\" y=\"713\" width=\"110\" height=\"64\" stretch=\"1\">",
+        "\t\t\t<texture>EXT_Logo.dds</texture>",
+        "\t\t</auto_static>\t\t\t\t"
+      ]
+    },
+    {
+      "line": 36,
+      "remove": 3,
+      "insert": []
+    },
+    {
+      "line": 135,
+      "remove": 0,
+      "insert": [
+        "",
+        "\t<static_disclaimer x=\"256\" y=\"640\" width=\"512\" height=\"100\">",
+        "\t\t<text align=\"c\" font=\"letterica16\" r=\"0\" g=\"0\" b=\"0\" complex_mode=\"1\"/>",
+        "\t</static_disclaimer>"
+      ]
+    }
+  ]
+}

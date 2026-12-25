@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "02- Main Menu/INC - 11 Enhanced GUI - Dynamic Backgrounds DLTX/gamedata/scripts/modxml_menu_music.script",
+  "sha256": "d421c5407f5f478851777d07e3a74453a6ef0befbbbd848cb4251dd8d2facf9c",
+  "edits": [
+    {
+      "line": 13,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 21,
+      "remove": 1,
+      "insert": []
+    }
+  ]
+}

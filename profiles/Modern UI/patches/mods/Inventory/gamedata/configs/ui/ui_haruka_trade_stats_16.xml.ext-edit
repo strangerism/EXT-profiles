@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "06- Patches/INC - 80 PATCH - Inventory- GAMMA Trade level/gamedata/configs/ui/ui_haruka_trade_stats_16.xml",
+  "sha256": "7f0d34b73b8bf8a8363d1cb2496225c481c8702c03b29d3441fa9f1aba90adc9",
+  "edits": [
+    {
+      "line": 4,
+      "at": 19,
+      "remove": 8,
+      "insert": "25\" y=\"86"
+    },
+    {
+      "line": 5,
+      "remove": 1,
+      "insert": [
+        "\t\t\t<text align=\"l\" font=\"letterica18\" color=\"ui_2\"/>"
+      ]
+    }
+  ]
+}

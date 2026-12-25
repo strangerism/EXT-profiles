@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/profile.schema.json",
   "schemaVersion": 1,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "id": "immersive-ui",
   "name": "Immersive UI",
   "description": "Minimal plain-Anomaly Dynahud profile used as the first end-to-end EXT test.",

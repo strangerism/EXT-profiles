@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "source": "mcm",
+  "path": "gamedata/configs/text/eng/ui_st_mcm.xml",
+  "sha256": "f83f01ff65c2f1d89abbd0e5d582b263205577f75e84f66fa655ea8c1df5139c",
+  "edits": [
+    {
+      "line": 16,
+      "at": 9,
+      "remove": 22,
+      "insert": "ADDONS"
+    },
+    {
+      "line": 30,
+      "remove": 0,
+      "insert": [
+        "\t</string>\t",
+        "\t<string id=\"ui_mcm_mcm_mcm_about_reset\">",
+        "\t\t<text>Reload all menus</text>",
+        "\t</string>",
+        "\t<string id=\"ui_mcm_mcm_mcm_about_reset_desc\">",
+        "\t\t<text>Checking this and hitting apply will cause MCM to reload all menus. This is a debugging tool and shouldn't be necessary in the normal course of things.</text>"
+      ]
+    }
+  ]
+}

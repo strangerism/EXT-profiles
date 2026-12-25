@@ -22,7 +22,14 @@ To use a copy of this repository on your computer instead, run `ext online add /
 Each profile has a `profile.json`, which names the mods and where to download them, and a `patches` folder with
 files that change them. The mods themselves are not included; EXT downloads them from their authors' pages.
 
-Some patches are edited copies of files from other mods, mainly Enhanced GUI. Those parts belong to their authors.
+Files that end with `.ext-edit` contain only what this profile changes in a file of another mod. EXT makes the
+changed file from your own download of that mod.
+
+## Credits
+
+- **INC**, for [Enhanced GUI](https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-gui). Modern UI is built on it, and
+  includes a changed version of its `ui_actor_menu.dds`, with a rearranged status panel. It only works together with
+  Enhanced GUI, and still belongs to INC.
 
 `schemas/profile.schema.json` is a copy from EXT, for editors that check `profile.json`. After a change, run
 `ext online add` with the path of this folder, then `ext online get <id>` and `ext profile verify <id>`.
