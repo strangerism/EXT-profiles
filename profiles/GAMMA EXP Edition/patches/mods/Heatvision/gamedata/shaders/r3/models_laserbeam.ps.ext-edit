@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "source": "screenspace-shaders",
+  "path": "991 - ( EXTRA ) Laser+ [ BAS ]/gamedata/shaders/r3/models_laserbeam.ps",
+  "sha256": "4f20bfb4665decad90b3b41188f4d92b83a2b3baa7f4aa967279d4dae6b0b910",
+  "edits": [
+    {
+      "line": 46,
+      "remove": 1,
+      "insert": [
+        "\tt_base *= shader_param_5.x > 1.0005f ? 1.0f : 0.0f; // EXP Edition: 1.001 is on, 1 is off"
+      ]
+    }
+  ]
+}

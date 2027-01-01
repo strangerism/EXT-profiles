@@ -1,0 +1,239 @@
+{
+  "format": 2,
+  "base": "base:3- Soundscape Overhaul - Solarint",
+  "path": "gamedata/configs/creatures/m_burer.ltx",
+  "sha256": "06511bf6243106cf15ed18290ff9b1eaf34b59abfa721200e27db9a46bf5ba79",
+  "edits": [
+    {
+      "line": 32,
+      "at": 25,
+      "remove": 0,
+      "insert": ";",
+      "near": {
+        "before": [
+          "5213ecce",
+          "0e0b9241",
+          "8a41e6ef"
+        ],
+        "lines": [
+          "4beb5dd9"
+        ],
+        "after": [
+          "3ef0538c",
+          "e3b0c442",
+          "9b9a7b65"
+        ]
+      }
+    },
+    {
+      "line": 183,
+      "at": 19,
+      "remove": 2,
+      "insert": "\t\t\t",
+      "near": {
+        "before": [
+          "2c2a13ab",
+          "e3b0c442",
+          "e3b0c442"
+        ],
+        "lines": [
+          "e0742268"
+        ],
+        "after": [
+          "974bf695",
+          "e1fe392b",
+          "e3b0c442"
+        ]
+      }
+    },
+    {
+      "line": 228,
+      "at": 20,
+      "remove": 1,
+      "insert": "4",
+      "near": {
+        "before": [
+          "16a0e2b2",
+          "c221576f",
+          "9ce43300"
+        ],
+        "lines": [
+          "275b98e7"
+        ],
+        "after": [
+          "c49b2015",
+          "c1e6320c",
+          "88486554"
+        ]
+      }
+    },
+    {
+      "line": 233,
+      "at": 27,
+      "remove": 2,
+      "insert": "40",
+      "near": {
+        "before": [
+          "c1e6320c",
+          "88486554",
+          "7a0012c9"
+        ],
+        "lines": [
+          "486c4054"
+        ],
+        "after": [
+          "3ab6d4e1",
+          "e3b0c442",
+          "57b21437"
+        ]
+      }
+    },
+    {
+      "line": 234,
+      "at": 22,
+      "remove": 4,
+      "insert": "1.32",
+      "near": {
+        "before": [
+          "88486554",
+          "7a0012c9",
+          "486c4054"
+        ],
+        "lines": [
+          "3ab6d4e1"
+        ],
+        "after": [
+          "e3b0c442",
+          "57b21437",
+          "3dfe7bbf"
+        ]
+      }
+    },
+    {
+      "line": 241,
+      "at": 24,
+      "remove": 1,
+      "insert": "7",
+      "near": {
+        "before": [
+          "57b21437",
+          "442a5a18",
+          "fd470311"
+        ],
+        "lines": [
+          "491019f5"
+        ],
+        "after": [
+          "e71d509e",
+          "361c59be",
+          "c1ace6bb"
+        ]
+      }
+    },
+    {
+      "line": 243,
+      "at": 26,
+      "remove": 2,
+      "insert": "15",
+      "near": {
+        "before": [
+          "fd470311",
+          "491019f5",
+          "e71d509e"
+        ],
+        "lines": [
+          "361c59be"
+        ],
+        "after": [
+          "c1ace6bb",
+          "4156341f",
+          "47400164"
+        ]
+      }
+    },
+    {
+      "line": 244,
+      "at": 22,
+      "remove": 2,
+      "insert": "30",
+      "near": {
+        "before": [
+          "491019f5",
+          "e71d509e",
+          "361c59be"
+        ],
+        "lines": [
+          "c1ace6bb"
+        ],
+        "after": [
+          "4156341f",
+          "47400164",
+          "fc1198bf"
+        ]
+      }
+    },
+    {
+      "line": 248,
+      "at": 23,
+      "remove": 1,
+      "insert": "1300",
+      "near": {
+        "before": [
+          "4156341f",
+          "47400164",
+          "fc1198bf"
+        ],
+        "lines": [
+          "a11c88f6"
+        ],
+        "after": [
+          "727225d2",
+          "e3b0c442",
+          "d86e6d70"
+        ]
+      }
+    },
+    {
+      "line": 270,
+      "at": 31,
+      "remove": 11,
+      "insert": "burer_suspend_objec",
+      "near": {
+        "before": [
+          "57b21437",
+          "096a7f11",
+          "57b21437"
+        ],
+        "lines": [
+          "a64c1760"
+        ],
+        "after": [
+          "9c73bb1d",
+          "dfcc4f82",
+          "e3b0c442"
+        ]
+      }
+    },
+    {
+      "line": 615,
+      "at": 22,
+      "remove": 4,
+      "insert": "1.32",
+      "near": {
+        "before": [
+          "88486554",
+          "79fb0bcd",
+          "33095a10"
+        ],
+        "lines": [
+          "e1eaff6f"
+        ],
+        "after": [
+          "e3b0c442",
+          "7b27b612",
+          "a46f0ddd"
+        ]
+      }
+    }
+  ]
+}

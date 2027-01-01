@@ -1,0 +1,1810 @@
+{
+  "$schema": "../../schemas/profile.schema.json",
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "id": "gamma-exp-edition",
+  "name": "GAMMA EXP Edition",
+  "description": "Weather, effects, textures, music, interface, and HD models of Anomaly Expedition 2.3, merged with G.A.M.M.A. From version 89 for GAMMA_EXT, without ReShade.",
+  "base": {
+    "type": "modlist",
+    "modlist": "gamma"
+  },
+  "credits": [
+    {
+      "source": "enhanced-gui-inc",
+      "author": "INC",
+      "files": [
+        "patches/mods/EGUI/Inventory/gamedata/textures/ui/ui_actor_menu.dds"
+      ],
+      "changes": "The status panel at the top right has rearranged icons and armour classes instead of bars. The rest is the original."
+    }
+  ],
+  "runtimes": {
+    "darwin": {
+      "supported": true,
+      "notes": [
+        "ReShade does not exist on macOS, so the profile looks different from the one for Windows."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "expedition-hd-models",
+      "name": "Expedition HD Models",
+      "provider": "google-drive",
+      "pageUrl": "https://drive.google.com/file/d/1bJMQerxVK4nc3YPQZxER625c43mKdv96/view?usp=sharing",
+      "downloadUrl": "https://drive.google.com/file/d/1bJMQerxVK4nc3YPQZxER625c43mKdv96/view?usp=sharing",
+      "fileName": "Expedition HD Models 1.1.7z",
+      "sha256": "945c2a6fae739b9a4377321b4baca4cdd37557b465739ff903429e4693c0a626",
+      "sizeMB": 1081,
+      "unpackedSizeMB": 3297
+    },
+    {
+      "id": "expedition-music",
+      "name": "Expedition Music",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/expedition-graphical-overhaul-addon-for-anomaly-151",
+      "downloadUrl": "https://drive.google.com/file/d/1ZriW7Kd99EnRaudKmRV7dCJ2rxpIW3By/view?usp=sharing",
+      "fileName": "Expedition Music.7z",
+      "sha256": "ef149adfc62e77283312949b1b161f62eafe2434128b97e71c1688e59f3443b3",
+      "sizeMB": 597,
+      "unpackedSizeMB": 600
+    },
+    {
+      "id": "expedition-shaders",
+      "name": "Expedition Shaders",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/expedition-graphical-overhaul-addon-for-anomaly-151",
+      "downloadUrl": "https://drive.google.com/file/d/1vTEM13iZiH9qf0NunqbMOoniscUpTpDE/view?usp=sharing",
+      "fileName": "Expedition Shaders.7z",
+      "sha256": "d08287db523bd240b238fc6facbef4cfa4f45f1ffe8620d501ef9b97ca3d0ed0",
+      "sizeMB": 1,
+      "unpackedSizeMB": 8
+    },
+    {
+      "id": "expedition-sounds",
+      "name": "Expedition Sounds",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/expedition-graphical-overhaul-addon-for-anomaly-151",
+      "downloadUrl": "https://drive.google.com/file/d/1aIno61hEx2z83yqYRp9eFrK5nKysl4v5/view?usp=sharing",
+      "fileName": "Expedition Sounds.7z",
+      "sha256": "3f083eb5d0b671c4a045202963359463ab321d4b7a41bbe71f583224f796e5d3",
+      "sizeMB": 928,
+      "unpackedSizeMB": 1074
+    },
+    {
+      "id": "expedition-textures",
+      "name": "Expedition Textures",
+      "provider": "google-drive",
+      "pageUrl": "https://drive.google.com/file/d/1fTmnOFdYo-wtLYuC0hg_pzvJjpFxIgmx/view?usp=sharing",
+      "downloadUrl": "https://drive.google.com/file/d/1fTmnOFdYo-wtLYuC0hg_pzvJjpFxIgmx/view?usp=sharing",
+      "fileName": "Expedition Textures 1.0.7z",
+      "sha256": "277f6d3224dde7dd16fa5669839674e450c814773617c41500565a3732727bfc",
+      "sizeMB": 200,
+      "unpackedSizeMB": 298
+    },
+    {
+      "id": "expedition-ui-loading-screens",
+      "name": "Expedition UI Loading screens",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/expedition-graphical-overhaul-addon-for-anomaly-151",
+      "downloadUrl": "https://drive.google.com/file/d/19M0pZ8J4EhEX0Wf0X8kz3qRcc1_fYJ4e/view?usp=sharing",
+      "fileName": "Expedition UI Loading screens.7z",
+      "sha256": "1b84e7f5150cf4c08a4e0107c67d851b6b2dc0c8d8b149f9afb4aac5b91ac1e2",
+      "sizeMB": 10,
+      "unpackedSizeMB": 89
+    },
+    {
+      "id": "expedition-vfx",
+      "name": "Expedition VFX",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/expedition-graphical-overhaul-addon-for-anomaly-151",
+      "downloadUrl": "https://drive.google.com/file/d/1i5tSunurbD9M-1nK6ppDiO-D3cSixE28/view?usp=sharing",
+      "fileName": "Expedition VFX.7z",
+      "sha256": "5444e70c3d7e4847cc0b61a44763f236898d854552d4fbede0061242ecc7f64e",
+      "sizeMB": 150,
+      "unpackedSizeMB": 1096
+    },
+    {
+      "id": "expedition-weather",
+      "name": "Expedition Weather",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/expedition-graphical-overhaul-addon-for-anomaly-151",
+      "downloadUrl": "https://drive.google.com/file/d/1TTjwU4dVikWL8RbpvoVY05tJG_bWFrvA/view?usp=sharing",
+      "fileName": "Expedition Weather.7z",
+      "sha256": "8c0aea0ef84868c75ee8ee7db96f525aa99aa40366ae3d7a7069a322a6c2e2e8",
+      "sizeMB": 102,
+      "unpackedSizeMB": 351
+    },
+    {
+      "id": "screenspace-shaders",
+      "name": "Screenspace Shaders",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/screen-space-shaders",
+      "downloadUrl": "https://www.moddb.com/addons/start/228793",
+      "fileName": "ScreenSpaceShaders_Update_24_Hotfix2.zip",
+      "sha256": "be5c3547f0c0f3a31eb982961812580deb82379e79adb8d2c053fd4dacf9fa08",
+      "sizeMB": 248.53,
+      "unpackedSizeMB": 505
+    },
+    {
+      "id": "enhanced-shaders",
+      "name": "Enhanced Shaders",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-shaders-and-color-grading-for-151",
+      "downloadUrl": "https://www.moddb.com/addons/start/208873",
+      "fileName": "Enhanced_Shaders_Color_Grading_1.10.zip",
+      "sha256": "429c92b8ed641bb8a82273a7223b48c5a397c66f4dd204aea6e909e70a355e69",
+      "sizeMB": 27,
+      "unpackedSizeMB": 58
+    },
+    {
+      "id": "barts-good-ammo-counters",
+      "name": "Barts_Good_Ammo_Counters",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/barts-good-ammo-counters-20-for-151",
+      "downloadUrl": "https://www.moddb.com/addons/start/216494",
+      "fileName": "Barts_Good_Ammo_Counters_V2.1_1.5.1.zip",
+      "sha256": "0278a49b14ed90d2eba16b77718e51c3e244ce41003ae77427d634acb0921d93",
+      "sizeMB": 1,
+      "unpackedSizeMB": 2
+    },
+    {
+      "id": "firemodecheck",
+      "name": "FireModeCheck",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/firemodecheck",
+      "downloadUrl": "https://www.moddb.com/addons/start/218313",
+      "fileName": "FireModeCheck.2024.10.18.zip",
+      "sha256": "28955b4433f0693d91b35fb0b04c87a5d4f05cb41c45c28bf5bd87c9e46b3218",
+      "sizeMB": 1,
+      "unpackedSizeMB": 8
+    },
+    {
+      "id": "ready-or-not-check",
+      "name": "Ready_Or_Not_Check",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/ready-or-not-fire-mode-check-hud-skin-for-firemodecheck-by-ishmaeel",
+      "downloadUrl": "https://www.moddb.com/addons/start/237579",
+      "fileName": "Ready_Or_Not_Check_HUD_1.0.zip",
+      "sha256": "52faa23569428681f71aec55f876c1b62b6bd5d39202d5f519a4f6f2daa396f5",
+      "sizeMB": 1,
+      "unpackedSizeMB": 16
+    },
+    {
+      "id": "dynahud-hud-manager",
+      "name": "Dynahud Hud Manager",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/dynahud-hud-manager",
+      "downloadUrl": "https://www.moddb.com/addons/start/250382",
+      "fileName": "Dynahud.42.zip",
+      "sha256": "ddc0c35d22b85d56492b42bf85ae1f973760a2a9943fee3c01b4c039f73c33de",
+      "sizeMB": 27,
+      "unpackedSizeMB": 63
+    },
+    {
+      "id": "enhanced-gui-inc",
+      "name": "ENHANCED GUI INC",
+      "provider": "google-drive",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/enhanced-gui",
+      "downloadUrl": "https://drive.google.com/file/d/1vDE_HcuGKMjmcOX7LyZKdHLkMCyS8tmc/view?usp=sharing",
+      "fileName": "Enhanced_Graphical_User_Interface_v.0.6.2.7z",
+      "sha256": "9c9e6f8f26ca28557b558d21c0cbbb0c31bbf0ad96fd9af1bdd9475d652ea8e1",
+      "sizeMB": 144,
+      "unpackedSizeMB": 443
+    },
+    {
+      "id": "dynavision",
+      "name": "Dynavision",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/dynavision-photomode",
+      "downloadUrl": "https://www.moddb.com/addons/start/268607",
+      "fileName": "Dynavision.6.zip",
+      "sha256": "282f36978c46e4447dfe613fbdfde3508db9beaf562506918d665cb9f628332b",
+      "sizeMB": 92,
+      "unpackedSizeMB": 108
+    },
+    {
+      "id": "simple-flashlight-replacer",
+      "name": "SIMPLE FLASHLIGHT REPLACER",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/simpleflashlightreplacer",
+      "downloadUrl": "https://www.moddb.com/addons/start/266707",
+      "fileName": "SimpleFlashlightReplacer.1.7z",
+      "sha256": "2e361ef26503d094be9488fc64ea51b0ffb948854914bd64a992a91132add637",
+      "sizeMB": 1,
+      "unpackedSizeMB": 3
+    },
+    {
+      "id": "heatvision",
+      "name": "Heatvision",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/heatvision-v02-extension-for-beefs-nvg-dx11engine-mod",
+      "downloadUrl": "https://www.moddb.com/addons/start/229416",
+      "fileName": "HeatVision_v1.3.zip",
+      "sha256": "25365acb150609391a70aec23ead26ca9803ca67c0ebc446482d48ac39f2a759",
+      "sizeMB": 1,
+      "unpackedSizeMB": 2
+    },
+    {
+      "id": "beef-s-nvg-improved",
+      "name": "BEEF'S NVG, IMPROVED",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/beefs-nvg-improved",
+      "downloadUrl": "https://www.moddb.com/addons/start/264381",
+      "fileName": "beefs-nvg-improved.3.zip",
+      "sha256": "c7301e5f508b91057e097d6c9f444a9669cdccb9af9ecb073bbbede8f89bb01d",
+      "sizeMB": 1,
+      "unpackedSizeMB": 1
+    },
+    {
+      "id": "aydins-grass-tweaks",
+      "name": "AYDINS GRASS TWEAKS",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/aydins-grass-tweaks-40",
+      "downloadUrl": "https://www.moddb.com/addons/start/244132",
+      "fileName": "Aydins_Grass_Tweaks_4.0.7z",
+      "sha256": "32233f6cfab9bd96f5aa4200df5813ffe7d2daeab840844e9e624411e8649471",
+      "sizeMB": 839,
+      "unpackedSizeMB": 4016
+    },
+    {
+      "id": "aydins-grass-tweaks-sss-terrain-lod",
+      "name": "AYDINS GRASS TWEAKS SSS TERRAIN LOD",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/aydins-grass-tweaks-sss-terrain-lod-compatiblity",
+      "downloadUrl": "https://www.moddb.com/addons/start/267004",
+      "fileName": "Aydins_Grass_Tweaks_SSS_Terrain_LOD_compatiblity.rar",
+      "sha256": "da8294fea5810efb8c8b9120011c5b0f0b9e3e110214beffd69b8d2799e7de3e",
+      "sizeMB": 134,
+      "unpackedSizeMB": 432
+    },
+    {
+      "id": "bhsro",
+      "name": "BHSRO",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/bhs-realistic-overhaul",
+      "downloadUrl": "https://www.moddb.com/addons/start/255213",
+      "fileName": "BHS_Realistic_Overhaul_0.87_BETA.2.7z",
+      "sha256": "a2c5823c1299191c87242219c91a2bc8e8e244cf46698bea84556dff0c308f2a",
+      "sizeMB": 21,
+      "unpackedSizeMB": 57
+    },
+    {
+      "id": "bhs-reworked",
+      "name": "BHS Reworked",
+      "provider": "moddb",
+      "pageUrl": "https://www.moddb.com/mods/stalker-anomaly/addons/body-health-system-reworked-01",
+      "downloadUrl": "https://www.moddb.com/addons/start/269884",
+      "fileName": "BHS_reworked_0.4.zip",
+      "sha256": "79f75a94c936a671b11e34839afee50749952aae8041f1e8e3702dcfdf8c2883",
+      "sizeMB": 1,
+      "unpackedSizeMB": 5
+    },
+    {
+      "id": "npc-models-replacer",
+      "name": "NPC Models Replacer",
+      "provider": "google-drive",
+      "pageUrl": "https://drive.google.com/file/d/1deicK8zSv_Z9xMrt-vaI3SM8RNqMjI7U/view?usp=sharing",
+      "downloadUrl": "https://drive.google.com/file/d/1deicK8zSv_Z9xMrt-vaI3SM8RNqMjI7U/view?usp=sharing",
+      "fileName": "NPC Models Replacer.zip",
+      "sha256": "4d960514c72cb7604de00837e5ac1a9d1314dc11a542588bad20e70d2cde7f1b",
+      "sizeMB": 1,
+      "unpackedSizeMB": 1
+    },
+    {
+      "id": "anomaly-weather-editor-fixes",
+      "name": "Anomaly Weather Editor Fixes",
+      "provider": "google-drive",
+      "pageUrl": "https://drive.google.com/file/d/1hQX3rOdKsmMVLVVgAYpCasm5iyxjKuik/view?usp=sharing",
+      "downloadUrl": "https://drive.google.com/file/d/1hQX3rOdKsmMVLVVgAYpCasm5iyxjKuik/view?usp=sharing",
+      "fileName": "Anomaly Weather Editor Fixes 1.0.zip",
+      "sha256": "dafa5e152a6aa4d7ee65bdd969267509c0e05288763bce7a4dff54ab482db8d9",
+      "sizeMB": 1,
+      "unpackedSizeMB": 1
+    },
+    {
+      "id": "patches",
+      "name": "Files of the profile",
+      "provider": "bundled",
+      "root": "patches/mods"
+    }
+  ],
+  "filters": [
+    {
+      "id": "beef-improved",
+      "exclude": [
+        "*combine_1.ps*",
+        "*combine_2_naa.ps*",
+        "*sky2.ps*",
+        "*pp_blur.ps*"
+      ]
+    },
+    {
+      "id": "bhsro",
+      "exclude": [
+        "*mp_check_callback.script*",
+        "*enhanced_animations.script*"
+      ]
+    },
+    {
+      "id": "egui-hud",
+      "exclude": [
+        "*ui_options.script*",
+        "**gamedata/scripts/resc**",
+        "*motion_icon.xml*",
+        "**gamedata/configs/ui/resc**",
+        "**gamedata/configs/ui/resc_textures_descr**",
+        "**gamedata/configs/ui/ui_hud.xml**",
+        "**gamedata/textures/ui/ui_actor_sleep_screen.dds**"
+      ]
+    },
+    {
+      "id": "egui-inventory",
+      "exclude": [
+        "*ui_st_inventory.xml*",
+        "*ui_mcm_better_stats_bars.xml*"
+      ]
+    },
+    {
+      "id": "egui-menu",
+      "exclude": [
+        "*ui_actor_dialog_screen*",
+        "*ui_actor_hint*",
+        "*ui_actor_menu*",
+        "*ui_actor_monsters*",
+        "*ui_bars*",
+        "*ui_grid*",
+        "*ui_highlight*",
+        "*ui_hud*",
+        "*ui_ingame*",
+        "*ui_pda*",
+        "*ui_noise*",
+        "*ui_options.script*",
+        "**gamedata/scripts/resc**",
+        "*motion_icon.xml*",
+        "**gamedata/textures/ui/ui_actor_sleep_screen.dds**"
+      ]
+    },
+    {
+      "id": "heatvision",
+      "exclude": [
+        "*models_laserbeam.ps*",
+        "*gbuffer_stage.h*"
+      ]
+    },
+    {
+      "id": "shaders",
+      "exclude": [
+        "**gamedata/dynamics**",
+        "**gamedata/particles**",
+        "**gamedata/scripts/ssfx_dof_mcm.script**"
+      ]
+    }
+  ],
+  "mods": [
+    {
+      "id": "sounds",
+      "name": "GAMMA EXP Edition - Sounds",
+      "description": "Adds all Expedition sounds in one mod. They also change the game: enemies hear some sounds from farther away and others from less far, and silenced shots typically at 50 m instead of 100 m.",
+      "content": [
+        {
+          "source": "expedition-sounds",
+          "path": "gamedata"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "GAMMA EXP Edition - Music",
+      "description": "Adds all Expedition music in one mod",
+      "content": [
+        {
+          "source": "expedition-music",
+          "path": "gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "GAMMA Music Patch/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "textures",
+      "name": "GAMMA EXP Edition - Textures [ EXP ]",
+      "content": [
+        {
+          "source": "expedition-textures",
+          "path": "gamedata"
+        }
+      ]
+    },
+    {
+      "id": "grass-tweaks-summer",
+      "name": "GAMMA EXP Edition - AYDINS GRASS TWEAKS [ Summer ]",
+      "content": [
+        {
+          "source": "aydins-grass-tweaks",
+          "path": "Aydin's Grass Tweaks - SUMMER 3.0/gamedata"
+        },
+        {
+          "source": "aydins-grass-tweaks",
+          "path": "Aydin's Grass Tweaks - SUMMER TREES 3.0/gamedata"
+        },
+        {
+          "source": "aydins-grass-tweaks-sss-terrain-lod",
+          "path": "Summer/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "GAMMA EXP Edition - Weather [ EXP ]",
+      "content": [
+        {
+          "source": "expedition-weather",
+          "path": "gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "EXP_Weather/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "shaders",
+      "name": "GAMMA EXP Edition - Shaders [ EXP ]",
+      "description": "Shaders pack mod: the original shaders from Expedition 2.3 updated to use Enhanced Shaders 1.10 and latest SSS version integration by me",
+      "content": [
+        {
+          "source": "enhanced-shaders",
+          "path": "01 Enhanced Shaders - PBR/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "enhanced-shaders",
+          "path": "02 Enhanced Color Grading/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "enhanced-shaders",
+          "path": "Optional - Corrected Cubemaps/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "enhanced-shaders",
+          "path": "Optional - Fixed Bloom/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "enhanced-shaders",
+          "path": "Optional - shader_param controls/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "expedition-shaders",
+          "path": "gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "patches",
+          "path": "EXP_ES_PATCH/gamedata/shaders"
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "00 - MAIN FILE/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "00 - MAIN FILE (MV)/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "00 - PATCH - [ Enhanced Shaders 1.10 ]/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "01 - AO/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "02 - SSS/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "03 - SSR/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "04 - SSR Water/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "05 - Rain/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "05 - Rain - Footsteps/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "05 - Rain - Footsteps/db/mods/ssfx_rain_footsteps.db0",
+          "target": "db/mods/ssfx_rain_footsteps.db0"
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "05 - Rain - HUD Raindrops/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "05 - Rain - Puddles/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "06 - Weapons DOF/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "07 - Indirect Light/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "08 - New Shadow & Light Features/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "09 - Interactive Grass/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "10 - Wind/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "11 - Terrain Upgrade/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "50 - PostProcess - LUT/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "51 - PostProcess - BLOOM/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "52 - PostProcess - Motion Blur/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "53 - PostProcess - TAA/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "90 - SKY DEBANDING/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "91 - FLORA FIXES & IMPROVEMENTS/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "92 - FOG/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "93 - BLOOD DECALS/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "94 - IMPROVED GLOSS & WET SURFACES - [ ES Required ]/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "95 - PARALLAX/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "96 - GLASS/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "990 - ( EXTRA ) Soft Pulse/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "991 - ( EXTRA ) Laser+ [ BAS ]/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "992 - ( EXTRA ) Detectors+ [ DAR ]/gamedata",
+          "filters": [
+            "shaders"
+          ]
+        },
+        {
+          "source": "patches",
+          "path": "EXP_SSS_PATCH/gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "EXP_BeefNVGs improved/gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "EXP Patch/gamedata"
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "12 - Upscalers ( DLSS & FSR )/gamedata/shaders/r3/pda_overlay.ps",
+          "target": "gamedata/shaders/r3/pda_overlay.ps"
+        },
+        {
+          "source": "screenspace-shaders",
+          "path": "12 - Upscalers ( DLSS & FSR )/gamedata/shaders/r3/pda_overlay.vs",
+          "target": "gamedata/shaders/r3/pda_overlay.vs"
+        }
+      ]
+    },
+    {
+      "id": "bright-night",
+      "name": "GAMMA EXP Edition - Bright Night",
+      "description": "Moonlit nights with more light on the ground, plants and walls. Turn it on if the nights of the profile are too dark for you.",
+      "content": [
+        {
+          "source": "patches",
+          "path": "EXP_Bright_Night/gamedata"
+        }
+      ],
+      "requires": [
+        "shaders"
+      ]
+    },
+    {
+      "id": "weather-editor-fixes",
+      "name": "GAMMA EXP Edition - Weather Editor Fixes",
+      "description": "Fixes for the weather editor of Anomaly, as Screen Space Shaders has it: it shows the sun and sky of the chosen hour, stops the clock while it is open, goes on from the chosen hour, and does not crash on a missing value. It changes only the editor, so it works with every look.",
+      "content": [
+        {
+          "source": "anomaly-weather-editor-fixes",
+          "path": "gamedata"
+        }
+      ]
+    },
+    {
+      "id": "heatvision",
+      "name": "GAMMA EXP Edition - Heatvision",
+      "content": [
+        {
+          "source": "heatvision",
+          "path": "gamedata",
+          "filters": [
+            "heatvision"
+          ]
+        },
+        {
+          "source": "patches",
+          "path": "Heatvision/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "beefs-nvg-improved",
+      "name": "GAMMA EXP Edition - BEEF'S NVG, HVG - IMPROVED",
+      "content": [
+        {
+          "source": "beef-s-nvg-improved",
+          "path": "Beef's NVGs/gamedata",
+          "filters": [
+            "beef-improved"
+          ]
+        },
+        {
+          "source": "beef-s-nvg-improved",
+          "path": "Beef's NVGs - Patch (ES AND SSR)/gamedata",
+          "filters": [
+            "beef-improved"
+          ]
+        },
+        {
+          "source": "patches",
+          "path": "Beef HGV/gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "Beef Improved FDAA Redone/gamedata"
+        }
+      ],
+      "requires": [
+        "heatvision"
+      ]
+    },
+    {
+      "id": "vfx",
+      "name": "GAMMA EXP Edition - VFX [ EXP ]",
+      "description": "Adds Expedition visual effects",
+      "content": [
+        {
+          "source": "expedition-vfx",
+          "path": "gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "VFX Patch/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "dynavision",
+      "name": "GAMMA EXP Edition - Dynavision [ reinstall to create user's presets mod ]",
+      "content": [
+        {
+          "source": "dynavision",
+          "path": "Dynavision/Main/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "dynavision-presets",
+      "name": "GAMMA EXP Edition - Profile Dynavision Presets",
+      "content": [
+        {
+          "source": "patches",
+          "path": "Dynavision/gamedata"
+        }
+      ],
+      "requires": [
+        "dynavision"
+      ]
+    },
+    {
+      "id": "loading-screens",
+      "name": "GAMMA EXP Edition - UI Loading screens",
+      "description": "Enables Expedition 2.3 loading screens",
+      "content": [
+        {
+          "source": "expedition-ui-loading-screens",
+          "path": "gamedata"
+        }
+      ]
+    },
+    {
+      "id": "enhanced-gui-menu",
+      "name": "GAMMA Enhanced GUI Menu",
+      "description": "ENHANCED GUI INC",
+      "content": [
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logo_AMCM.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logo_GSCWorld.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoGSC.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoINC.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoMODDB.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/logoSTALKER.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui",
+          "filters": [
+            "egui-menu"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 11 Enhanced GUI - Call of Pripyat Elements/gamedata",
+          "filters": [
+            "egui-menu"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 11 Enhanced GUI - Dynamic Backgrounds DLTX/gamedata",
+          "filters": [
+            "egui-menu"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 12 Enhanced GUI - Main Menu/gamedata",
+          "filters": [
+            "egui-menu"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "02- Main Menu/INC - 13 Enhanced GUI - Credits/gamedata",
+          "filters": [
+            "egui-menu"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "06- Patches/INC - 71 PATCH - Main Menu - MCM/gamedata",
+          "filters": [
+            "egui-menu"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "06- Patches/INC - 72 PATCH - Main Menu - Credits + MCM/gamedata",
+          "filters": [
+            "egui-menu"
+          ]
+        },
+        {
+          "source": "patches",
+          "path": "EGUI/Menu/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "enhanced-gui-inventory",
+      "name": "GAMMA Enhanced GUI Inventory",
+      "description": "ENHANCED GUI INC",
+      "content": [
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/enhancedGUI",
+          "target": "gamedata/textures/ui/enhancedGUI",
+          "filters": [
+            "egui-inventory"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_menu.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_menu_factions.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_menu_new_tabs.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_monsters_pda.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_monsters_pda_1.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_monsters_pda_2.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_actor_monsters_pda_3.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_highlight.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_grid.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/enhancedGUI",
+          "target": "gamedata/textures/ui/enhancedGUI",
+          "filters": [
+            "egui-inventory"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 22 Enhanced GUI - Condition Bars/gamedata",
+          "filters": [
+            "egui-inventory"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 22 Enhanced GUI - Details Screen/gamedata",
+          "filters": [
+            "egui-inventory"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 23 Enhanced GUI - Inventory/gamedata",
+          "filters": [
+            "egui-inventory"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "03- Inventory/INC - 24 Enhanced GUI - Inventory Rank Faction Overlays/gamedata/configs/ui",
+          "target": "gamedata/configs/ui",
+          "filters": [
+            "egui-inventory"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "05- Faction HUD/INC - 61 Enhanced GUI - EGUI/gamedata/textures/ui/ui_actor_hint_wnd.dds"
+        },
+        {
+          "source": "patches",
+          "path": "EGUI/Inventory/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "enhanced-gui-hud",
+      "name": "GAMMA Enhanced GUI HUD",
+      "description": "ENHANCED GUI INC",
+      "content": [
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/enhancedGUI",
+          "target": "gamedata/textures/ui/enhancedGUI",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_bars.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_hud.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_hud.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_hud_grenade_mark.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_hud_grenade_mark.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_hud_hit_mark.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_ingame2_common.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_ingame2_common.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise.seq"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_00.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_00.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_01.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_01.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_02.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_02.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_03.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_03.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_04.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_noise_04.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_pda_anims_01.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_pda_anims_01.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_pda_anims_03.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_pda_anims_03.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_pda_anims_04.dds"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "01- Essentials/INC - 01 Enhanced GUI - [CORE]/gamedata/textures/ui/ui_pda_anims_04.thm"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - PDA/gamedata/configs",
+          "target": "gamedata/configs",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - PDA/gamedata/textures",
+          "target": "gamedata/textures",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - Compass/gamedata/configs/ui",
+          "target": "gamedata/configs/ui",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - Reworked Ammo Wheel/gamedata/configs/ui/resc/ui_wheel_companion.xml",
+          "target": "gamedata/configs/ui/ui_wheel_companion.xml"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - Reworked Ammo Wheel/gamedata/configs/ui/resc/ui_wheel_companion_16.xml",
+          "target": "gamedata/configs/ui/ui_wheel_companion_16.xml"
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - Reworked Ammo Wheel/gamedata/textures",
+          "target": "gamedata/textures",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 52 Enhanced GUI - Dialog Dynamic UI/gamedata",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "04- HUD/INC - 53 Enhanced GUI - HUD/gamedata/configs/ui",
+          "target": "gamedata/configs/ui",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "06- Patches/INC - 90 PATCH - HUD - Body Health System/gamedata",
+          "filters": [
+            "egui-hud"
+          ]
+        },
+        {
+          "source": "enhanced-gui-inc",
+          "path": "05- Faction HUD/INC - 61 Enhanced GUI - EGUI/gamedata/textures/ui/ui_actor_hint_wnd.dds"
+        },
+        {
+          "source": "patches",
+          "path": "EGUI/Hud/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "bhsro",
+      "name": "GAMMA EXP Edition - Body Health System Realistic Overhaul (BHSRO)",
+      "content": [
+        {
+          "source": "bhsro",
+          "path": "Installer/Main Files/gamedata",
+          "filters": [
+            "bhsro"
+          ]
+        },
+        {
+          "source": "bhsro",
+          "path": "Installer/Optionals/New Actor Damage Balancer(GAMMA)/gamedata",
+          "filters": [
+            "bhsro"
+          ]
+        },
+        {
+          "source": "bhsro",
+          "path": "Installer/Optionals/Radiation Effects Overhaul(GAMMA)/gamedata",
+          "filters": [
+            "bhsro"
+          ]
+        },
+        {
+          "source": "bhsro",
+          "path": "Installer/Optionals/BHSRO No old ammo + Enhanced GUI compat/gamedata",
+          "filters": [
+            "bhsro"
+          ]
+        },
+        {
+          "source": "patches",
+          "path": "BHSRO/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "bhs-reworked",
+      "name": "GAMMA EXP Edition - BHS Reworked",
+      "description": "BHS Reworked",
+      "content": [
+        {
+          "source": "bhs-reworked",
+          "path": "gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "BHS Reworked FDDA Redone/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "dynahud-requirements",
+      "name": "GAMMA EXP Edition - Dynahud Hud Manager [ Mod Requirements ]",
+      "description": "Change the HUD with the Dynamic HUD",
+      "content": [
+        {
+          "source": "barts-good-ammo-counters",
+          "path": "Bart's_Good_Ammo_Counters_V2.1_1.5.1/gamedata"
+        },
+        {
+          "source": "firemodecheck",
+          "path": "gamedata"
+        },
+        {
+          "source": "ready-or-not-check",
+          "path": "MAIN FILE - Install first/gamedata"
+        },
+        {
+          "source": "ready-or-not-check",
+          "path": "VERSION WITHOUT TEXT - Optional/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "dynahud",
+      "name": "GAMMA EXP Edition - Dynahud Hud Manager [ Reinstall to configure ]",
+      "description": "Change the HUD with the Dynamic HUD",
+      "content": [
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Main/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Skins/Common/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Skins/Common BHS/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Skins/Minimalistic Ammo Count/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Patches/Hybrid BHS GAMMA/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Options/EGUI Compass Waypoints Bottom/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Patches/Companion UI/minimalistic/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Patches/EGUI/dynahud/minimalistic ammo count/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Patches/Icon Timers/gamedata"
+        }
+      ],
+      "requires": [
+        "dynahud-requirements"
+      ]
+    },
+    {
+      "id": "dynahud-bhsro",
+      "name": "GAMMA EXP Edition - Dynahud Hud Manager [ BHSRO patch - must enable BHSRO mod as well ]",
+      "description": "Patches Dynahud to use BHSRO instead of BHS",
+      "content": [
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Skins/Common BHSRO/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Patches/BHSRO GAMMA/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Patches/EGUI/dynahud/minimalistic ammo count/gamedata"
+        }
+      ],
+      "requires": [
+        "dynahud",
+        "bhsro"
+      ]
+    },
+    {
+      "id": "dynahud-bhs-reworked",
+      "name": "GAMMA EXP Edition - Dynahud Hud Manager [ BHS Reworked patch - must enable BHS Reworked mod as well ]",
+      "description": "Patches Dynahud to use BHS Reworked instead of BHS",
+      "content": [
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Skins/BHS Reworked/gamedata"
+        },
+        {
+          "source": "dynahud-hud-manager",
+          "path": "Dynahud/Patches/BHS Reworked/gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "BHS Reworked/gamedata"
+        }
+      ],
+      "requires": [
+        "dynahud",
+        "bhs-reworked"
+      ]
+    },
+    {
+      "id": "simple-flashlight-replacer",
+      "name": "GAMMA EXP Edition - SIMPLE FLASHLIGHT REPLACER",
+      "content": [
+        {
+          "source": "simple-flashlight-replacer",
+          "path": "00 Main/gamedata"
+        },
+        {
+          "source": "patches",
+          "path": "Flashlight/custom/gamedata"
+        }
+      ]
+    },
+    {
+      "id": "hdetoxyfier",
+      "name": "GAMMA EXP Edition - HDetoxyfier [ Replaces NPC HD models to Vanilla ]",
+      "description": "The way back from HD models in a save. Turn off the toggle for HD models, turn this on, and load the save: all characters on all maps get a normal model. Save the game, and you can turn this off again.",
+      "content": [
+        {
+          "source": "patches",
+          "path": "HDetoxyfier/gamedata"
+        }
+      ],
+      "requires": [
+        "npc-models-replacer"
+      ]
+    },
+    {
+      "id": "npc-models-replacer",
+      "name": "GAMMA EXP Edition - NPC Models Replacer",
+      "description": "NPC Models Replacer",
+      "content": [
+        {
+          "source": "npc-models-replacer",
+          "path": "gamedata"
+        }
+      ]
+    },
+    {
+      "id": "hd-models",
+      "name": "GAMMA EXP Edition - HD Models [ EXP ]",
+      "description": "The files of Expedition's HD models, about 3.4 GB, without those that Anomaly or GAMMA has too. They change nothing until the toggle is on. In a save made with HD models, leave this on, or turn HDetoxyfier on. Without both, those characters all look like the same man.",
+      "content": [
+        {
+          "source": "expedition-hd-models",
+          "path": "gamedata",
+          "exclude": [
+            "gamedata/textures/act/act_arm_1_exo.dds",
+            "gamedata/textures/act/act_arm_1_exo.thm",
+            "gamedata/textures/act/act_arm_r_exo.dds",
+            "gamedata/textures/act/act_arm_r_exo.thm",
+            "gamedata/textures/act/act_faces_2_07.dds",
+            "gamedata/textures/act/act_faces_2_07.thm",
+            "gamedata/textures/act/act_faces_2_08.dds",
+            "gamedata/textures/act/act_faces_2_08.thm",
+            "gamedata/textures/act/act_faces_3_07.dds",
+            "gamedata/textures/act/act_faces_3_07.thm",
+            "gamedata/textures/act/cod_bo2_nano_gloves.dds",
+            "gamedata/textures/act/cod_bo2_nano_gloves.thm",
+            "gamedata/textures/act/cod_bo2_nano_gloves_bump#.dds",
+            "gamedata/textures/act/cod_bo2_nano_gloves_bump.dds",
+            "gamedata/textures/act/cod_bo2_nano_gloves_bump.thm",
+            "gamedata/textures/act/cod_ghosts_exo_computer.dds",
+            "gamedata/textures/act/cod_ghosts_exo_computer.thm",
+            "gamedata/textures/act/cod_ghosts_exo_computer_bump#.dds",
+            "gamedata/textures/act/cod_ghosts_exo_computer_bump.dds",
+            "gamedata/textures/act/cod_ghosts_exo_computer_bump.thm",
+            "gamedata/textures/act/cod_ghosts_exo_computer_glass_bump#.dds",
+            "gamedata/textures/act/cod_ghosts_exo_computer_glass_bump.dds",
+            "gamedata/textures/act/cod_ghosts_exo_computer_glass_bump.thm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hd-models-toggle",
+      "name": "GAMMA EXP Edition - HD Models [ Toggle, enables HD models in the game ]",
+      "description": "Gives 781 characters an HD model, and changes nothing else about them. It works for characters who appear after you turn it on, so all of them have one only in a new game. To go back, turn this off and HDetoxyfier on.",
+      "content": [
+        {
+          "source": "patches",
+          "path": "EXP_HD_Models/gamedata"
+        }
+      ],
+      "requires": [
+        "hd-models"
+      ]
+    },
+    {
+      "id": "gamma-patch",
+      "name": "GAMMA EXP Edition - GAMMA Patch",
+      "description": "patches for GAMMA compatibility",
+      "content": [
+        {
+          "source": "patches",
+          "path": "GAMMA Patch/gamedata"
+        }
+      ]
+    }
+  ],
+  "loadOrder": [
+    {
+      "target": "sounds",
+      "enabled": false
+    },
+    {
+      "target": "music",
+      "enabled": true,
+      "after": "sounds"
+    },
+    {
+      "target": "textures",
+      "enabled": true,
+      "after": "music"
+    },
+    {
+      "target": "grass-tweaks-summer",
+      "enabled": true,
+      "after": "textures"
+    },
+    {
+      "target": "weather",
+      "enabled": true,
+      "after": "grass-tweaks-summer"
+    },
+    {
+      "target": "shaders",
+      "enabled": false,
+      "after": "weather"
+    },
+    {
+      "target": "bright-night",
+      "enabled": false,
+      "after": "shaders"
+    },
+    {
+      "target": "weather-editor-fixes",
+      "enabled": true,
+      "after": "bright-night"
+    },
+    {
+      "target": "heatvision",
+      "enabled": true,
+      "after": "weather-editor-fixes"
+    },
+    {
+      "target": "beefs-nvg-improved",
+      "enabled": true,
+      "after": "heatvision"
+    },
+    {
+      "target": "vfx",
+      "enabled": true,
+      "after": "beefs-nvg-improved"
+    },
+    {
+      "target": "dynavision",
+      "enabled": true,
+      "after": "vfx"
+    },
+    {
+      "target": "dynavision-presets",
+      "enabled": true,
+      "after": "dynavision"
+    },
+    {
+      "target": "loading-screens",
+      "enabled": true,
+      "after": "dynavision-presets"
+    },
+    {
+      "target": "enhanced-gui-menu",
+      "enabled": true,
+      "after": "loading-screens"
+    },
+    {
+      "target": "enhanced-gui-inventory",
+      "enabled": true,
+      "after": "enhanced-gui-menu"
+    },
+    {
+      "target": "enhanced-gui-hud",
+      "enabled": true,
+      "after": "enhanced-gui-inventory"
+    },
+    {
+      "target": "bhsro",
+      "enabled": false,
+      "after": "enhanced-gui-hud"
+    },
+    {
+      "target": "bhs-reworked",
+      "enabled": false,
+      "after": "bhsro"
+    },
+    {
+      "target": "dynahud-requirements",
+      "enabled": true,
+      "after": "bhs-reworked"
+    },
+    {
+      "target": "dynahud",
+      "enabled": true,
+      "after": "dynahud-requirements"
+    },
+    {
+      "target": "dynahud-bhsro",
+      "enabled": false,
+      "after": "dynahud"
+    },
+    {
+      "target": "dynahud-bhs-reworked",
+      "enabled": false,
+      "after": "dynahud-bhsro"
+    },
+    {
+      "target": "simple-flashlight-replacer",
+      "enabled": true,
+      "after": "dynahud-bhs-reworked"
+    },
+    {
+      "target": "hdetoxyfier",
+      "enabled": false,
+      "after": "simple-flashlight-replacer"
+    },
+    {
+      "target": "npc-models-replacer",
+      "enabled": true,
+      "after": "hdetoxyfier"
+    },
+    {
+      "target": "hd-models",
+      "enabled": true,
+      "after": "npc-models-replacer"
+    },
+    {
+      "target": "hd-models-toggle",
+      "enabled": true,
+      "after": "hd-models"
+    },
+    {
+      "target": "gamma-patch",
+      "enabled": true,
+      "after": "hd-models-toggle"
+    },
+    {
+      "target": "base:290- Atmospherics Shaders Weathers and Reshade Latest - Hippobot",
+      "enabled": false
+    },
+    {
+      "target": "base:190- Screen Space Shaders 24 - Ascii1457",
+      "enabled": true
+    },
+    {
+      "target": "base:188- Enhanced Shaders - KennShade",
+      "enabled": true
+    },
+    {
+      "target": "base:289- Grass Tweaks (reinstall for different options) - Aydin",
+      "enabled": false
+    },
+    {
+      "target": "base:G.A.M.M.A. Weathers",
+      "enabled": false
+    },
+    {
+      "target": "base:Roadside's Lens Flares",
+      "enabled": false
+    },
+    {
+      "target": "base:283- Autumn No Leaves LOD Fix - owencraig08",
+      "enabled": false
+    },
+    {
+      "target": "base:282- GAMMA Loading Screens - CS Eden",
+      "enabled": false
+    },
+    {
+      "target": "base:25- High Res Loading Screens - Bazingarrey",
+      "enabled": false
+    },
+    {
+      "target": "base:24- Skies Redux - d_nan",
+      "enabled": false
+    },
+    {
+      "target": "base:Particles Cinematic VFX 3.5 1.1.2 BOTZ YAWM",
+      "enabled": false
+    }
+  ],
+  "separators": [
+    {
+      "name": "GAMMA EXP Edition_separator",
+      "before": "sounds"
+    }
+  ],
+  "settings": {
+    "console": {
+      "r__color_grading": "(0.5, 0.4, 0.1)",
+      "rs_c_brightness": "1.",
+      "rs_c_contrast": "1.",
+      "rs_c_gamma": "1.",
+      "r__gamma": "1.",
+      "r__exposure": "1.",
+      "r__saturation": "1.",
+      "r2_sun_lumscale": "2.1",
+      "r2_sun_lumscale_amb": "0.25",
+      "r2_sun_lumscale_hemi": "0.85",
+      "r2_tonemap_amount": "1.",
+      "r2_tonemap_lowlum": "1.",
+      "r2_tonemap_middlegray": "1.5",
+      "r2_sunshafts_value": "0.75",
+      "r2_sunshafts_min": "0.",
+      "r2_sun_depth_near_scale": "0.9997",
+      "r2_sun_depth_far_scale": "0.99978",
+      "r1_fog_luminance": "1.1",
+      "r2_detail_bump": "on",
+      "r2_soft_particles": "on",
+      "r2_parallax_h": "0.002",
+      "r3_dynamic_wet_surfaces_far": "80.",
+      "r__detail_density": "0.52",
+      "r__detail_height": "1.",
+      "r__detail_radius": "150",
+      "shader_param_1": "(1.0, 1.0, 1.0, 0.4)",
+      "shader_param_2": "(0.0, 0.0, 0.0, 0.0)",
+      "shader_param_3": "(1.0, 1.0, 1.0, -0.15)",
+      "shader_param_4": "(1.0, 1.0, 1.0, -0.3)",
+      "shader_param_5": "(1.0, 0.0, 0.0, 0.0)",
+      "shader_param_6": "(0.0, 1.0, 0.0, 0.0)",
+      "shader_param_7": "(0.0, 0.0, 1.0, 0.0)",
+      "shader_param_8": "(0.0, 0.0, 0.0, 0.0)",
+      "cfg_load": null
+    },
+    "mcm": {
+      "dynavision/configuration/presets/preset": "gamma_exp_edition",
+      "dynavision/configuration/general/use_es": "true",
+      "dynavision/configuration/general/use_lut": "false",
+      "dynavision/configuration/general/frequency": "1",
+      "beef_nvg/nvg_gain_max_mcm": "1",
+      "beef_nvg/nvg_gain_min_mcm": "0.3",
+      "ssfx_module/shadows/volumetric_force_mcm": "true",
+      "ssfx_module/shadows/volumetric_int_mcm": "0.4",
+      "ssfx_module/shadows/volumetric_quality_mcm": "4",
+      "ssfx_module/shadows/volumetric_resolution_mcm": "60",
+      "beef_nvg/keybind_nv_up": "201",
+      "beef_nvg/keybind_nv_down": "209",
+      "fddar/headgear_anm/keybind": "20"
+    },
+    "changing": [
+      "r2_sun_lumscale",
+      "r2_sun_lumscale_amb",
+      "r2_sun_lumscale_hemi",
+      "r2_tonemap_amount",
+      "r2_tonemap_lowlum",
+      "r2_tonemap_middlegray",
+      "shader_param_1",
+      "shader_param_2",
+      "shader_param_3",
+      "shader_param_4",
+      "shader_param_5",
+      "shader_param_6",
+      "shader_param_7",
+      "dynavision/globals/"
+    ]
+  },
+  "kits": [
+    {
+      "id": "exp-atmos",
+      "name": "EXP Edition with Atmospherics",
+      "description": "The shaders of Atmospherics, with the weather and colours of EXP Edition.",
+      "enabled": {
+        "shaders": false,
+        "bright-night": false,
+        "base:290- Atmospherics Shaders Weathers and Reshade Latest - Hippobot": true
+      }
+    },
+    {
+      "id": "gamma-atmos",
+      "name": "GAMMA with Atmospherics",
+      "description": "The graphics of GAMMA with Atmospherics, and your own game settings. Interface, music, and loading screens stay those of EXP Edition.",
+      "enabled": {
+        "shaders": false,
+        "bright-night": false,
+        "weather": false,
+        "vfx": false,
+        "textures": false,
+        "grass-tweaks-summer": false,
+        "dynavision": false,
+        "dynavision-presets": false,
+        "beefs-nvg-improved": false,
+        "base:290- Atmospherics Shaders Weathers and Reshade Latest - Hippobot": true,
+        "base:289- Grass Tweaks (reinstall for different options) - Aydin": true,
+        "base:G.A.M.M.A. Weathers": true,
+        "base:Roadside's Lens Flares": true,
+        "base:283- Autumn No Leaves LOD Fix - owencraig08": true,
+        "base:24- Skies Redux - d_nan": true,
+        "base:Particles Cinematic VFX 3.5 1.1.2 BOTZ YAWM": true
+      },
+      "profileSettings": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "format": 2,
+  "base": "base:234- Dynamic Anomalies Overhaul - Demonized",
+  "path": "gamedata/configs/zones/zone_mine_electric.ltx",
+  "sha256": "0f44f479cf6dee7c42d6b0f7b47c87d4699e0125f64c87f065554ed15ea12558",
+  "edits": [
+    {
+      "line": 8,
+      "at": 24,
+      "remove": 2,
+      "insert": "0",
+      "near": {
+        "before": [
+          "6b7feb92",
+          "e3b0c442",
+          "b3bffba5"
+        ],
+        "lines": [
+          "c26e81c2"
+        ],
+        "after": [
+          "e3b0c442",
+          "85f2e782",
+          "f40c66e7"
+        ]
+      }
+    },
+    {
+      "line": 13,
+      "at": 1,
+      "remove": 3,
+      "insert": "",
+      "near": {
+        "before": [
+          "85f2e782",
+          "f40c66e7",
+          "e3b0c442"
+        ],
+        "lines": [
+          "e0f32f6c"
+        ],
+        "after": [
+          "e3b0c442",
+          "e3b0c442",
+          "0b22ba41"
+        ]
+      }
+    },
+    {
+      "line": 40,
+      "remove": 0,
+      "insert": [
+        "light_volumetric\t\t= on"
+      ],
+      "near": {
+        "before": [
+          "db52d11f",
+          "f6fcd0b1",
+          "e6f582e0"
+        ],
+        "lines": [],
+        "after": [
+          "e3b0c442",
+          "dc66f86b",
+          "6dc84be8"
+        ]
+      }
+    },
+    {
+      "line": 41,
+      "at": 19,
+      "remove": 5,
+      "insert": "",
+      "near": {
+        "before": [
+          "f6fcd0b1",
+          "e6f582e0",
+          "e3b0c442"
+        ],
+        "lines": [
+          "dc66f86b"
+        ],
+        "after": [
+          "6dc84be8",
+          "5f9cfe2a",
+          "7558e171"
+        ]
+      }
+    },
+    {
+      "line": 55,
+      "at": 20,
+      "remove": 2,
+      "insert": "15",
+      "near": {
+        "before": [
+          "e3b0c442",
+          "b8c2801c",
+          "1c88a019"
+        ],
+        "lines": [
+          "4db3e16b"
+        ],
+        "after": [
+          "e3b0c442",
+          "caf56ab3",
+          "e9bc4b88"
+        ]
+      }
+    },
+    {
+      "line": 91,
+      "at": 1,
+      "remove": 3,
+      "insert": "",
+      "near": {
+        "before": [
+          "e3b0c442",
+          "e3b0c442",
+          "0aa8b009"
+        ],
+        "lines": [
+          "028662ac"
+        ],
+        "after": [
+          "8507a213",
+          "e3b0c442",
+          "e3b0c442"
+        ]
+      }
+    },
+    {
+      "line": 109,
+      "at": 1,
+      "remove": 3,
+      "insert": "",
+      "near": {
+        "before": [
+          "e3b0c442",
+          "e3b0c442",
+          "81cc040b"
+        ],
+        "lines": [
+          "c2f5a112"
+        ],
+        "after": [
+          "8507a213",
+          "e3b0c442",
+          "e3b0c442"
+        ]
+      }
+    }
+  ]
+}

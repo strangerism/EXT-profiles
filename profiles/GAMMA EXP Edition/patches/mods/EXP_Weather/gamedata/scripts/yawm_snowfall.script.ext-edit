@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "expedition-vfx",
+  "path": "gamedata/scripts/yawm_snowfall.script",
+  "sha256": "12349f8a498afadbd524e0b794a993fbe88b4ab2f37155c5642048888de3f562",
+  "edits": [
+    {
+      "line": 213,
+      "at": 24,
+      "remove": 4,
+      "insert": "hea"
+    }
+  ]
+}

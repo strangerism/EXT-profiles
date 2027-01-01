@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "source": "dynavision",
+  "path": "Dynavision/Presets/gamedata/configs/dynavision/anomaly/lut.ltx",
+  "sha256": "ba9eca2b12572f96b2214564eccc6f53c62881437302c35ce9c3f629259ed2f2",
+  "edits": [
+    {
+      "line": 2,
+      "at": 11,
+      "remove": 2,
+      "insert": ""
+    },
+    {
+      "line": 3,
+      "remove": 4,
+      "insert": [
+        "        14 = 1, filter 14",
+        "        17 = 1, filter_17",
+        "        18 = 1, filter_18",
+        "        19 = 1, filter_19",
+        "        20 = 1, filter_20",
+        "        21 = 1, filter_21",
+        "        22 = 1, filter_22",
+        "        23 = 1, filter_23",
+        "        24 = 1, filter_24",
+        "        25 = 1, filter_25",
+        "        26 = 1, filter_26",
+        "        27 = 1, filter_27",
+        "        28 = 1, filter_28",
+        "        29 = 1, filter_29",
+        "        30 = 1, filter_30",
+        "        31 = 1, filter_31",
+        "        32 = 1, filter_32"
+      ]
+    },
+    {
+      "line": 50,
+      "at": 12,
+      "remove": 9,
+      "insert": "group_id"
+    }
+  ]
+}

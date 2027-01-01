@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "source": "heatvision",
+  "path": "gamedata/shaders/r3/models_lfo_light_dot_weapons.ps",
+  "sha256": "7982d86b26702f492cf123e07bc30fdec9c6374deff496005670e1e501d07b17",
+  "edits": [
+    {
+      "line": 2,
+      "remove": 0,
+      "insert": [
+        "#include \"mark_adjust.h\""
+      ]
+    },
+    {
+      "line": 27,
+      "remove": 0,
+      "insert": [
+        "",
+        "\t#ifdef MARK_ADJUST",
+        "\tpos2d.xy = mark_adjust(pos2d.xy / 512.0) * 512.0 * mark_sides();",
+        "\t#endif"
+      ]
+    }
+  ]
+}

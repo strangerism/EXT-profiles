@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "expedition-shaders",
+  "path": "gamedata/shaders/r3/sky2.vs",
+  "sha256": "2e21138ae310ebdca2f8e20b804210626441fdd25409fe33ab594fc8d4594cd8",
+  "edits": [
+    {
+      "line": 30,
+      "at": 34,
+      "remove": 1,
+      "insert": "65"
+    }
+  ]
+}

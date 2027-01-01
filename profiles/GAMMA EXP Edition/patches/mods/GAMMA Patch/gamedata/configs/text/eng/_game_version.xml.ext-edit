@@ -1,0 +1,29 @@
+{
+  "format": 2,
+  "base": "base:G.A.M.M.A. UI",
+  "path": "gamedata/configs/text/eng/_game_version.xml",
+  "sha256": "82aae7f8d9815d9580421b87209795446edcb7120ea0902ecae5732c6ec62cd5",
+  "edits": [
+    {
+      "line": 5,
+      "remove": 1,
+      "insert": [
+        "\t\t<text>S.T.A.L.K.E.R. GAMMA EXP Edition (G.A.M.M.A. 0.9.4)</text>"
+      ],
+      "near": {
+        "before": [
+          "e3b0c442",
+          "86b32555",
+          "4a4de918"
+        ],
+        "lines": [
+          "3c3decd4"
+        ],
+        "after": [
+          "936120e9",
+          "995ea196"
+        ]
+      }
+    }
+  ]
+}

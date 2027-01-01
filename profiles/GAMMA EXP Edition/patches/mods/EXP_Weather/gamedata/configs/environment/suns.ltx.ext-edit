@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "source": "expedition-weather",
+  "path": "gamedata/configs/environment/suns.ltx",
+  "sha256": "40a9859b8e20b59d3abdfcac9f05d983b35327af3a6fb5c9df2973088c670b2f",
+  "encoding": "latin1",
+  "edits": [
+    {
+      "line": 1248,
+      "at": 29,
+      "remove": 24,
+      "insert": ".6"
+    },
+    {
+      "line": 1249,
+      "at": 29,
+      "remove": 26,
+      "insert": "2"
+    },
+    {
+      "line": 1426,
+      "remove": 0,
+      "insert": [
+        "",
+        "; Names that weathers of Atmospherics ask for. They never play here, but without these the game does not start together with it",
+        "[sunset_sunrise]:clear_sunset",
+        "[sunset_sunrise_small]:clear_sunset",
+        "[sunset_sunrise_small_day]:clear_sunset",
+        "[sunset_sunrise_cloud]:clear_sunset",
+        "[sunset_sunrise_small_cloud]:clear_sunset",
+        "[clear_alt_day1]:clear_day",
+        "[cloudy_light_day2]:cloudy_light_day",
+        "[cloudy_light_day3]:cloudy_light_day",
+        "[cloudy_light_day4]:cloudy_light_day",
+        "[cloudy_light_day5]:cloudy_light_day",
+        "[cloudy_light_day6]:cloudy_light_day",
+        "[storm_sunrise1]:cloudy_dark_rain_sunrise",
+        "[moon_wax_c]:clear_day",
+        "[moon_1st_q]:clear_day",
+        "[moon_wax_g]:clear_day",
+        "[moon_full]:clear_day",
+        "[moon_wan_g]:clear_day",
+        "[moon_3rd_q]:clear_day",
+        "[moon_wan_c]:clear_day",
+        "[moon_halo_wax_c]:clear_day",
+        "[moon_halo_1st_q]:clear_day",
+        "[moon_halo_wax_g]:clear_day",
+        "[moon_halo_full]:clear_day",
+        "[moon_halo_wan_g]:clear_day",
+        "[moon_halo_3rd_q]:clear_day",
+        "[moon_halo_wan_c]:clear_day",
+        "[flares_moon_yellow_light]:clear_day",
+        "[flares_moon_white]:clear_day",
+        "[flares_moon_white_blend]:clear_day",
+        "[flares_moon_white_light]:clear_day"
+      ]
+    }
+  ]
+}

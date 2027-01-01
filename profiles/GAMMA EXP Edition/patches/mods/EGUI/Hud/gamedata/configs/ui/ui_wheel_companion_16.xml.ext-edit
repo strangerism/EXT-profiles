@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "04- HUD/INC - 52 Enhanced GUI - Reworked Ammo Wheel/gamedata/configs/ui/resc/ui_wheel_companion_16.xml",
+  "sha256": "320887f06882e71802bf09c74738aeb7e1636483c3cdd2b680e517fd74aa2d91",
+  "edits": [
+    {
+      "line": 69,
+      "at": 11,
+      "remove": 0,
+      "insert": "complex_mode=\"1\" "
+    }
+  ]
+}

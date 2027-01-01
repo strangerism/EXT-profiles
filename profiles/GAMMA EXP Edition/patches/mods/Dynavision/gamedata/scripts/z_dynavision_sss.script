@@ -1,0 +1,124 @@
+-- EXP Edition: changes some values of Screen Space Shaders by weather and hour, next to Dynavision.
+-- The table is sss.ltx in the folder of the Dynavision preset. Its numbers are factors: 1 leaves the player's own setting as it is.
+-- Between two hours in the table the factors change little by little. A preset without the file changes nothing.
+
+local STEP = 0.02 -- most that a factor changes in a second, for example when the weather changes
+
+-- module and setting of the MCM menu of Screen Space Shaders
+local settings = {
+  bloom_threshold = {"ssfx_pp/ssfx_bloom", "threshold"},
+  bloom_exposure = {"ssfx_pp/ssfx_bloom", "exposure"},
+  bloom_vibrance = {"ssfx_pp/ssfx_bloom", "vibrance"},
+  il_global_int = {"il", "global_int"},
+  il_vibrance = {"il", "vibrance"},
+}
+
+-- console command, and what is in its four places: a name of settings, or false for a place that stays as it is
+local commands = {
+  ssfx_bloom_1 = {"bloom_threshold", "bloom_exposure", false, false},
+  ssfx_bloom_2 = {false, "bloom_vibrance", false, false},
+  ssfx_il = {false, "il_global_int", "il_vibrance", false},
+}
+
+local program, loaded
+local factor = {}
+local changed = {}
+local next_time = 0
+
+local function load_program(preset)
+  program, loaded = {}, preset
+  local ini = ini_file_ex("dynavision\\" .. preset .. "\\sss.ltx")
+  if not (ini and ini.ini) then return end
+  ini.ini:section_for_each(function(weather)
+    local hours = {}
+    for i = 0, ini.ini:line_count(weather) - 1 do
+      local _, hour, value = ini.ini:r_line_ex(weather, i, "", "")
+      if tonumber(hour) then
+        local values = {}
+        for name, number in string.gmatch(value or "", "([%w_]+)%s*:%s*([%d%.]+)") do
+          if settings[name] then values[name] = tonumber(number) end
+        end
+        hours[#hours + 1] = {hour = tonumber(hour), values = values}
+      end
+    end
+    table.sort(hours, function(a, b) return a.hour < b.hour end)
+    program[weather] = hours
+  end)
+end
+
+local function wanted(hours, name, now)
+  for i = 1, #hours - 1 do
+    local a, b = hours[i], hours[i + 1]
+    if now >= a.hour and now < b.hour then
+      local from, to = a.values[name] or 1, b.values[name] or 1
+      return from + (to - from) * (now - a.hour) / (b.hour - a.hour)
+    end
+  end
+  return 1
+end
+
+local function own_setting(name)
+  return tonumber(ui_mcm and ui_mcm.get("ssfx_module/" .. settings[name][1] .. "/" .. settings[name][2] .. "_mcm"))
+end
+
+local function apply()
+  local console = get_console()
+  for command, places in pairs(commands) do
+    local touched
+    for i = 1, 4 do touched = touched or (places[i] and changed[places[i]]) end
+    if touched then
+      local numbers = {}
+      for number in string.gmatch(console:get_string(command) or "", "%-?[%d%.]+") do numbers[#numbers + 1] = number end
+      if #numbers == 4 then
+        for i = 1, 4 do
+          local own = places[i] and own_setting(places[i])
+          if own then numbers[i] = string.format("%.3f", own * (factor[places[i]] or 1)) end
+        end
+        console:execute(command .. " (" .. table.concat(numbers, ",") .. ")")
+      end
+    end
+  end
+  empty_table(changed)
+end
+
+function update()
+  local now = time_global()
+  if now < next_time then return end
+  next_time = now + 1000
+  if not (dynavision and dynavision.preset and dynavision.preset.name and dynavision.settings) then return end
+  if loaded ~= dynavision.preset.name then load_program(dynavision.preset.name) end
+
+  local on = dynavision.settings.enable and dynavision.settings.use_program
+  local hours = on and program[level.get_weather()] or {}
+  local time = level.get_time_hours() + level.get_time_minutes() / 60
+  for name in pairs(settings) do
+    local old = factor[name] or 1
+    local step = wanted(hours, name, time) - old
+    if math.abs(step) > 0.0005 then
+      factor[name] = old + math.max(-STEP, math.min(STEP, step))
+      changed[name] = true
+    end
+  end
+  if next(changed) then apply() end
+end
+
+-- the game writes console values into the player's settings, so the own ones come back before that
+local function restore()
+  for name in pairs(settings) do
+    if factor[name] and factor[name] ~= 1 then changed[name] = true end
+    factor[name] = nil
+  end
+  if next(changed) then apply() end
+end
+
+-- the menu of Screen Space Shaders has just set the player's values again
+local function on_option_change()
+  for name in pairs(factor) do changed[name] = true end
+end
+
+function on_game_start()
+  RegisterScriptCallback("actor_on_update", update)
+  RegisterScriptCallback("on_option_change", on_option_change)
+  RegisterScriptCallback("on_before_level_changing", restore)
+  RegisterScriptCallback("actor_on_net_destroy", restore)
+end

@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "source": "heatvision",
+  "path": "gamedata/shaders/r3/particle.ps",
+  "sha256": "f2e8696c374de64f1b976589592864bdb46e22d43474709ad2d426962db78756",
+  "edits": [
+    {
+      "line": 28,
+      "remove": 0,
+      "insert": [
+        "#ifdef main // Another shader includes this file, such as those of the 3D scopes, and wants only the colour",
+        "float4 main( v2p I ) : SV_Target",
+        "#else"
+      ]
+    },
+    {
+      "line": 29,
+      "remove": 0,
+      "insert": [
+        "#endif"
+      ]
+    },
+    {
+      "line": 51,
+      "remove": 0,
+      "insert": [
+        "#ifdef main",
+        "\treturn result;",
+        "#else"
+      ]
+    },
+    {
+      "line": 60,
+      "remove": 0,
+      "insert": [
+        "#endif"
+      ]
+    }
+  ]
+}

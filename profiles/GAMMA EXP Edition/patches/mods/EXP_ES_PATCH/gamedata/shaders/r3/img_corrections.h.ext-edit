@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "source": "expedition-shaders",
+  "path": "gamedata/shaders/r3/img_corrections.h",
+  "sha256": "a9d9e9e4371557f8cd40c6e4d9991b5d2b4049acb1db0de0d02e77bc2cfd1699",
+  "edits": [
+    {
+      "line": 1,
+      "remove": 0,
+      "insert": [
+        "// EXP ES 1.09 Custom Shader"
+      ]
+    }
+  ]
+}

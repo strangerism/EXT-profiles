@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "source": "enhanced-shaders",
+  "path": "Optional - shader_param controls/gamedata/shaders/r3/ACES_LMT.h",
+  "sha256": "56a3555855cbb114327b73500b0bdadcaf4f19a8bf2f551cced0dd21cf0aa951",
+  "edits": [
+    {
+      "line": 12,
+      "at": 1,
+      "remove": 0,
+      "insert": "// "
+    },
+    {
+      "line": 13,
+      "at": 1,
+      "remove": 0,
+      "insert": "// "
+    },
+    {
+      "line": 14,
+      "at": 1,
+      "remove": 0,
+      "insert": "// "
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "format": 1,
+  "source": "heatvision",
+  "path": "gamedata/shaders/r3/heatvision.ps",
+  "sha256": "853efb238108a3055d73c6209920d3dc9f0984118d10903f75ee9a70b2af4bc5",
+  "edits": [
+    {
+      "line": 8,
+      "at": 22,
+      "remove": 0,
+      "insert": "ture"
+    },
+    {
+      "line": 9,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 11,
+      "remove": 4,
+      "insert": [
+        "\tfloat3 image = s_image.Sample(smp_rtlinear, I.tc0).xyz;",
+        "\tfloat3 half_res_blur = s_blur_2.Sample(smp_rtlinear, I.tc0).rgb;"
+      ]
+    },
+    {
+      "line": 16,
+      "remove": 2,
+      "insert": [
+        "\tfloat lua_param_nvg_num_tubes = frac(heatvision_params3.x) * 10.0f;"
+      ]
+    },
+    {
+      "line": 19,
+      "remove": 1,
+      "insert": [
+        "\tif (compute_lens_mask(corrected_texturecoords, lua_param_nvg_num_tubes) == 1) // see if we're inside the lens mask",
+        "\t{"
+      ]
+    },
+    {
+      "line": 26,
+      "remove": 1,
+      "insert": [
+        "        gbuffer_data gbd = gbuffer_load_data(I.tc0, I.hpos, 0 );",
+        "        image.rgb = infrared(gbd, image, gbd.P.z, I.hpos, I.tc0);"
+      ]
+    },
+    {
+      "line": 28,
+      "remove": 0,
+      "insert": [
+        "\t\t// APPLY NOISE",
+        "\t\tfloat lua_param_nvg_gain_current = 0.1;",
+        "\t\timage.r += jitter.y * (gen_3_nvg_noise_factor * (pow(lua_param_nvg_gain_current,0.5) )); // Add the noise to the image",
+        "\t\t"
+      ]
+    },
+    {
+      "line": 29,
+      "at": 90,
+      "remove": 0,
+      "insert": "lua_param_nvg_"
+    },
+    {
+      "line": 30,
+      "remove": 3,
+      "insert": [
+        "\t\t{ image.r = 1.0f; }"
+      ]
+    },
+    {
+      "line": 35,
+      "at": 9,
+      "remove": 0,
+      "insert": "lua_param_"
+    },
+    {
+      "line": 36,
+      "at": 34,
+      "remove": 21,
+      "insert": "lua_param_nvg_num_tubes, I.tc0, lua_param_"
+    },
+    {
+      "line": 43,
+      "remove": 0,
+      "insert": [
+        "\t",
+        "\t",
+        "\t///////////////////////////////////////////////////////\t",
+        "\t// OUTSIDE NVG CIRCLES OF EFFECT - If the absolute distance from screen center is farther than circle_radius, then we'll run the other shader effects below                                           ",
+        "\t///////////////////////////////////////////////////////"
+      ]
+    },
+    {
+      "line": 45,
+      "remove": 0,
+      "insert": [
+        "\t\timage = clamp(image,0.0,1.0);",
+        "\t\t",
+        "\t\t// RETURN THE RESULTING IMAGE"
+      ]
+    },
+    {
+      "line": 45,
+      "at": 17,
+      "remove": 13,
+      "insert": "image"
+    }
+  ]
+}

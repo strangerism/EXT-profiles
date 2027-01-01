@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "source": "expedition-shaders",
+  "path": "gamedata/shaders/r3/aces_lmts/lmt_contrast_reduction.h",
+  "sha256": "91630f109b1d4f72996822f278040aa2020bd22c0c05f1ff337c056c2aeb5186",
+  "edits": [
+    {
+      "line": 1,
+      "remove": 0,
+      "insert": [
+        "// EXP ES 1.09 Custom Shader",
+        ""
+      ]
+    }
+  ]
+}

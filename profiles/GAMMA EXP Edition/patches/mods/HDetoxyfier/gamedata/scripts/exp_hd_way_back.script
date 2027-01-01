@@ -1,0 +1,34 @@
+-- Turns the HD models in a save back to normal ones while it loads, for all characters on all maps, before any of them
+-- appears. The replacer alone only reaches those near the player, and changes them while they move, which can crash the
+-- game. Both use the same lists.
+
+local SAVED_BONES = 4 -- a flag of the engine
+local normal
+
+local function read_lists()
+  normal = {}
+  local ini = ini_file([[plugins\npc_replacer\importer.ltx]])
+  ini:section_for_each(function(section)
+    for model, other in pairs(utils_data.collect_section(ini, section, true)) do normal[model:lower()] = other end
+  end)
+end
+
+local function server_entity_on_register(character, kind)
+  if kind ~= "se_stalker" then return end
+  if not normal then read_lists() end
+  local data = utils_stpk.get_stalker_data(character)
+  local model = data and data.visual_name and normal[data.visual_name:lower()]
+  if not model then return end
+  data.visual_name = model
+  -- The bones of a body fit its old model, and utils_stpk does not read them, so what it read after them is wrong.
+  if data.skeleton_flags % (2 * SAVED_BONES) >= SAVED_BONES then
+    local offline = db.offline_objects[character.id] or {}
+    data.skeleton_flags = data.skeleton_flags - SAVED_BONES
+    data.old_lvid, data.active_section, data.death_droped = tostring(offline.level_vertex_id), tostring(offline.active_section), false
+  end
+  utils_stpk.set_stalker_data(data, character)
+end
+
+function on_game_start()
+  RegisterScriptCallback("server_entity_on_register", server_entity_on_register)
+end

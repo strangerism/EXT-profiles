@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "06- Patches/INC - 71 PATCH - Main Menu - MCM/gamedata/configs/ui/ui_mm_main.xml",
+  "sha256": "2b33989b0d2bd214f8fd8065ce7b1f8b82ee487ef46fc56410dbc1e848a08773",
+  "edits": [
+    {
+      "line": 12,
+      "remove": 3,
+      "insert": []
+    },
+    {
+      "line": 24,
+      "remove": 0,
+      "insert": [
+        "\t  <auto_static x=\"785\" y=\"713\" width=\"110\" height=\"64\" stretch=\"1\">",
+        "\t\t  <texture>EXT_Logo.dds</texture>",
+        "\t  </auto_static>\t\t\t"
+      ]
+    },
+    {
+      "line": 27,
+      "at": 20,
+      "remove": 2,
+      "insert": "00"
+    },
+    {
+      "line": 33,
+      "remove": 0,
+      "insert": [
+        "\t  <auto_static x=\"935\" y=\"713\" width=\"40\" height=\"57\" stretch=\"1\">",
+        "\t\t  <texture>logo_AMCM</texture>",
+        "\t  </auto_static>\t\t"
+      ]
+    },
+    {
+      "line": 52,
+      "remove": 0,
+      "insert": [
+        "\t  <btn name=\"btn_credits\"\t\tcaption=\"ui_mm_credits\" />"
+      ]
+    },
+    {
+      "line": 103,
+      "remove": 0,
+      "insert": [
+        "\t  <btn name=\"btn_credits\"\t\tcaption=\"ui_mm_credits\" />"
+      ]
+    },
+    {
+      "line": 121,
+      "at": 21,
+      "remove": 22,
+      "insert": "karlcasey_whitebat_creepingfog"
+    },
+    {
+      "line": 128,
+      "remove": 0,
+      "insert": [
+        "  ",
+        "\t<static_disclaimer x=\"256\" y=\"640\" width=\"512\" height=\"100\">",
+        "\t\t<text align=\"c\" font=\"letterica16\" r=\"0\" g=\"0\" b=\"0\" complex_mode=\"1\"/>",
+        "\t</static_disclaimer>"
+      ]
+    }
+  ]
+}

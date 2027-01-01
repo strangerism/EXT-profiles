@@ -1,0 +1,71 @@
+{
+  "format": 2,
+  "base": "base:Shaders cumulative pack for GAMMA",
+  "path": "gamedata/shaders/r3/ACES_LMT.h",
+  "sha256": "1fec0cb8b4753e0510df734dbdc5116ee82e1c36bb01e36207fb5bf7f5bfce2a",
+  "edits": [
+    {
+      "line": 12,
+      "at": 3,
+      "remove": 0,
+      "insert": " ",
+      "near": {
+        "before": [
+          "b0be7e93",
+          "2fb3ef51",
+          "b842b784"
+        ],
+        "lines": [
+          "dc12c1c7"
+        ],
+        "after": [
+          "a1223fdc",
+          "1eeb715e",
+          "f42623c2"
+        ]
+      }
+    },
+    {
+      "line": 13,
+      "at": 3,
+      "remove": 0,
+      "insert": " ",
+      "near": {
+        "before": [
+          "2fb3ef51",
+          "b842b784",
+          "dc12c1c7"
+        ],
+        "lines": [
+          "a1223fdc"
+        ],
+        "after": [
+          "1eeb715e",
+          "f42623c2",
+          "86119e05"
+        ]
+      }
+    },
+    {
+      "line": 14,
+      "at": 3,
+      "remove": 0,
+      "insert": " ",
+      "near": {
+        "before": [
+          "b842b784",
+          "dc12c1c7",
+          "a1223fdc"
+        ],
+        "lines": [
+          "1eeb715e"
+        ],
+        "after": [
+          "f42623c2",
+          "86119e05",
+          "e659ec7f"
+        ]
+      }
+    }
+  ]
+}

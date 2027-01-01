@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "04- HUD/INC - 52 Enhanced GUI - Reworked Ammo Wheel/gamedata/configs/ui/resc/ui_wheel_ammo_16.xml",
+  "sha256": "0eef611e03781570fcb09d4763950f1968f1b6738d6ec48a6b2d107414276d5c",
+  "edits": [
+    {
+      "line": 12,
+      "at": 21,
+      "remove": 0,
+      "insert": "-2"
+    },
+    {
+      "line": 16,
+      "at": 22,
+      "remove": 0,
+      "insert": "-2"
+    },
+    {
+      "line": 20,
+      "at": 22,
+      "remove": 0,
+      "insert": "-2"
+    },
+    {
+      "line": 30,
+      "at": 21,
+      "remove": 0,
+      "insert": "-20"
+    },
+    {
+      "line": 34,
+      "at": 22,
+      "remove": 0,
+      "insert": "-2"
+    },
+    {
+      "line": 38,
+      "at": 21,
+      "remove": 0,
+      "insert": "-2"
+    }
+  ]
+}

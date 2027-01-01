@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "source": "screenspace-shaders",
+  "path": "00 - MAIN FILE (MV)/gamedata/shaders/r3/deffer_tree_s_flat.vs",
+  "sha256": "7d28645f73e65f45a3ecb451871585b644864a3a91d4c483b18a3159e0115a8c",
+  "edits": [
+    {
+      "line": 13,
+      "remove": 0,
+      "insert": [
+        "#include \"exp_tree_light.h\"",
+        ""
+      ]
+    },
+    {
+      "line": 28,
+      "remove": 0,
+      "insert": [
+        "\themi *= exp_trunk_light(unpack_bx2(I.Nh)); // EXP Edition"
+      ]
+    }
+  ]
+}

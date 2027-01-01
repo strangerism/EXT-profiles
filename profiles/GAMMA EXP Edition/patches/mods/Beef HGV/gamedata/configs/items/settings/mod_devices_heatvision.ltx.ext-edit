@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "heatvision",
+  "path": "gamedata/configs/items/settings/mod_devices_heatvision.ltx",
+  "sha256": "47d9d577c9702ba015e133bb391cf2014fe91bfc6736274a9380eb92dab02168",
+  "edits": [
+    {
+      "line": 5,
+      "at": 41,
+      "remove": 13,
+      "insert": "05       ,0.02"
+    }
+  ]
+}

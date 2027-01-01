@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "source": "screenspace-shaders",
+  "path": "94 - IMPROVED GLOSS & WET SURFACES - [ ES Required ]/gamedata/shaders/r3/lmodel.h",
+  "sha256": "28f5979d56ed51d3e6260f461bcede914ebe1e01d99991b90a8747b5410c0b6a",
+  "edits": [
+    {
+      "line": 13,
+      "remove": 0,
+      "insert": [
+        "#include \"exp_night_light.h\" // how bright a moonlit night is"
+      ]
+    },
+    {
+      "line": 17,
+      "remove": 1,
+      "insert": [
+        "// EXP Edition: light of the sun and moon that is seen from every side, and not only when looking towards them. It comes from their position and colour.",
+        "// Lamps stay as they were.",
+        "#define FLORA_TOWARDS_SUN\t0.45\t// how much is left of the sunlight through grass and leaves that is only seen towards the sun: 1 changes nothing",
+        "#define FLORA_ALL_SIDES\t\t0.28\t// how much of it is seen from all sides. Strongest while the sun is low, and hardly there at midday",
+        "#define GROUND_LOW_SUN\t\t2.0\t// a low sun on ground, trunks and walls, which Screen Space Shaders dims a lot. Nothing once the sun is high",
+        "",
+        "// How much light a leaf gets, whatever side it is seen from",
+        "float leaf_light(float NL)"
+      ]
+    },
+    {
+      "line": 19,
+      "remove": 0,
+      "insert": [
+        "\treturn smoothstep(-0.6, 0.2, NL) * (1.0 - saturate(NL));",
+        "}",
+        "",
+        "float3 flora_light(float3 subsurface, float3 N, float3 L, float sun, float moon)",
+        "{",
+        "\tfloat even = leaf_light(dot(N, L));",
+        "\tfloat3 by_day = subsurface * FLORA_TOWARDS_SUN + FLORA_ALL_SIDES * even * ssfx_florafixes_2.x * lerp(float3(1.0, 1.0, 1.0), L_sun_color.rgb, ssfx_florafixes_2.y);",
+        "\tfloat3 by_night = max(subsurface, MOON_FLORA * even * MOON_TINT); // towards the moon it stays as it was",
+        "\treturn subsurface * (1.0 - sun - moon) + by_day * sun + by_night * moon;",
+        "}",
+        "",
+        "float3 ground_light(float3 N, float3 L, float sun, float moon)",
+        "{",
+        "\tfloat NL = saturate(dot(N, L));",
+        "\tfloat low = 1.0 - smoothstep(0.35, 0.65, -normalize(L_sun_dir_w.xyz).y);",
+        "\treturn GROUND_LOW_SUN * NL * (1.0 - NL) * low * sun + MOON_GROUND * NL * (1.0 - 0.85 * NL) * MOON_TINT * moon;",
+        "}",
+        "",
+        "// 'sun' is 1 for sunlight, 'moon' for moonlight, and both are 0 for lamps",
+        "float4 compute_lighting(float3 N, float3 V, float3 L, float4 alb_gloss, float mat_id, float sun, float moon)",
+        "{"
+      ]
+    },
+    {
+      "line": 37,
+      "remove": 0,
+      "insert": [
+        "\t\tsubsurface = flora_light(subsurface, N, L, sun, moon);"
+      ]
+    },
+    {
+      "line": 39,
+      "remove": 0,
+      "insert": [
+        "\telse",
+        "\t\tlight += albedo * ground_light(N, L, sun, moon);"
+      ]
+    },
+    {
+      "line": 50,
+      "remove": 1,
+      "insert": [
+        "\t// Moonlight is bluer than sunlight: blue is at least 1.2 times red",
+        "\tfloat sun = saturate((1.2 - Ldynamic_color.b / max(Ldynamic_color.r, 0.0001)) * 10.0);",
+        "\tfloat moon = 1.0 - sun;"
+      ]
+    },
+    {
+      "line": 52,
+      "remove": 0,
+      "insert": [
+        "\t// Not for weapon and hands, which are bright enough",
+        "\tfloat world = smoothstep(0.8, 1.5, length(pnt));",
+        "\tfloat4 light = compute_lighting(N,V,L,c_tex,m,sun * world,moon * world);",
+        "\t"
+      ]
+    },
+    {
+      "line": 80,
+      "at": 47,
+      "remove": 0,
+      "insert": ",0,0"
+    }
+  ]
+}

@@ -44,14 +44,36 @@
         "type": {
           "enum": [
             "anomaly-directory",
-            "gamma"
+            "modlist"
           ]
+        },
+        "modlist": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "The id of the mod list that the profile extends, such as 'gamma'. The profile can only be installed on that one."
         },
         "version": {
           "type": "string"
         },
         "versionConstraint": {
           "type": "string"
+        }
+      },
+      "if": {
+        "properties": {
+          "type": {
+            "const": "modlist"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "modlist"
+        ]
+      },
+      "else": {
+        "properties": {
+          "modlist": false
         }
       }
     },
@@ -71,6 +93,13 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/loadOrderRule"
+      }
+    },
+    "separators": {
+      "type": "array",
+      "description": "The headings of the profile in the mod list, as Mod Organizer has them. They load nothing.",
+      "items": {
+        "$ref": "#/$defs/separator"
       }
     },
     "filters": {
@@ -104,15 +133,42 @@
         }
       }
     },
+    "settings": {
+      "$ref": "#/$defs/settings"
+    },
     "credits": {
       "type": "array",
       "description": "Changed files of other mods that this profile contains. Each may only be used by a mod that installs or requires the original.",
       "items": {
         "$ref": "#/$defs/credit"
       }
+    },
+    "kits": {
+      "type": "array",
+      "description": "Named looks of the profile, one of which can be chosen for an installed profile. Each says only what is different.",
+      "items": {
+        "$ref": "#/$defs/kit"
+      }
     }
   },
   "$defs": {
+    "gameValue": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 200,
+      "pattern": "^[^\\u0000-\\u001f;]*$"
+    },
+    "menuValues": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[^\\s=\\[\\];\"/]+(/[^\\s=\\[\\];\"/]+)+$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/gameValue"
+      }
+    },
     "identifier": {
       "type": "string",
       "pattern": "^[a-z0-9][a-z0-9._-]*$"
@@ -404,6 +460,24 @@
         }
       }
     },
+    "separator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[^<>:\"/\\\\|?*]+_separator$",
+          "description": "The name of its folder, which ends in '_separator'."
+        },
+        "before": {
+          "$ref": "#/$defs/orderReference",
+          "description": "The mod right after it. Without this, it is the last line."
+        }
+      }
+    },
     "orderReference": {
       "oneOf": [
         {
@@ -411,7 +485,8 @@
         },
         {
           "type": "string",
-          "pattern": "^base:[a-z0-9][a-z0-9._-]*$"
+          "pattern": "^base:\\S(.*\\S)?$",
+          "description": "A mod of the base, with its exact name in the base's mod list."
         },
         {
           "type": "string",
@@ -507,6 +582,81 @@
           "type": "string",
           "minLength": 1,
           "description": "How the author agreed, for example a link."
+        }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Game settings that count only while the profile is played. Null takes a line out. 'ext profile settings save' writes them.",
+      "properties": {
+        "console": {
+          "type": "object",
+          "description": "Values from the game's own settings file, such as 'r2_sun_lumscale' or 'bind jump'. Only lines that the game has already are changed. 'cfg_load' can only be null.",
+          "propertyNames": {
+            "pattern": "^(bind(_sec)? )?\\w+$"
+          },
+          "properties": {
+            "cfg_load": {
+              "type": "null"
+            }
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/gameValue"
+          }
+        },
+        "options": {
+          "$ref": "#/$defs/menuValues",
+          "description": "Values that the game's own menu keeps in axr_options.ltx, with their full path."
+        },
+        "mcm": {
+          "$ref": "#/$defs/menuValues",
+          "description": "Values of the mod menu (MCM), with their full path, such as 'beef_nvg/nvg_gain_max_mcm'."
+        },
+        "changing": {
+          "type": "array",
+          "description": "Values that a mod changes by itself while playing, so they are never taken for a choice of the user. Names from above, or groups of the mod menu that end in '/'.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "kit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "enabled": {
+          "type": "object",
+          "description": "Mods that the kit turns on or off, by their id, or with 'base:' and their exact name for those of the mod list.",
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        },
+        "profileSettings": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether the game settings of the profile count with this kit too."
+        },
+        "settings": {
+          "$ref": "#/$defs/settings",
+          "description": "Game settings that only count with this kit. They win over those of the profile."
         }
       }
     }

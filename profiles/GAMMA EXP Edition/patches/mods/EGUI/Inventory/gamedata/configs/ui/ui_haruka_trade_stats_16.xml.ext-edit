@@ -1,0 +1,29 @@
+{
+  "format": 2,
+  "base": "base:G.A.M.M.A. UI",
+  "path": "gamedata/configs/ui/ui_haruka_trade_stats_16.xml",
+  "sha256": "9e7757b0d2d0c2805033933c51743aa506ad374645aa328d2772c1d09001a319",
+  "edits": [
+    {
+      "line": 4,
+      "at": 19,
+      "remove": 9,
+      "insert": "25\" y=\"86",
+      "near": {
+        "before": [
+          "3532b8c6",
+          "27e3bd3c",
+          "f64851cd"
+        ],
+        "lines": [
+          "b3bc836c"
+        ],
+        "after": [
+          "a920a05a",
+          "e1ca095f",
+          "654cd13f"
+        ]
+      }
+    }
+  ]
+}

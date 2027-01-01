@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "source": "enhanced-gui-inc",
+  "path": "04- HUD/INC - 52 Enhanced GUI - PDA/gamedata/scripts/ab_move_notification.script",
+  "sha256": "ce4c74dec417af041201daf23d282dbfb78f4af54ef39fbac395cedae8e113d1",
+  "edits": [
+    {
+      "line": 1,
+      "remove": 0,
+      "insert": [
+        "--[["
+      ]
+    },
+    {
+      "line": 2,
+      "at": 20,
+      "remove": 1,
+      "insert": "3"
+    },
+    {
+      "line": 3,
+      "at": 19,
+      "remove": 1,
+      "insert": "7"
+    },
+    {
+      "line": 20,
+      "remove": 0,
+      "insert": [
+        "",
+        "--]]"
+      ]
+    }
+  ]
+}

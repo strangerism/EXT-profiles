@@ -1,0 +1,270 @@
+{
+  "format": 2,
+  "base": "base:G.A.M.M.A. Close Quarter Combat",
+  "path": "gamedata/scripts/grok_bo.script",
+  "sha256": "9784eadb5e8df164192940bba7144a3cbb7ce438823741ba6900054b9b3e7165",
+  "edits": [
+    {
+      "line": 534,
+      "remove": 3,
+      "insert": [],
+      "near": {
+        "before": [
+          "7187f067",
+          "361e48d0",
+          "e3b0c442"
+        ],
+        "lines": [
+          "eb81331d",
+          "d1b78a5a",
+          "e3b0c442"
+        ],
+        "after": [
+          "62bb8a16",
+          "e8450b99",
+          "e3b0c442"
+        ]
+      }
+    },
+    {
+      "line": 538,
+      "remove": 19,
+      "insert": [],
+      "near": {
+        "before": [
+          "d1b78a5a",
+          "e3b0c442",
+          "62bb8a16"
+        ],
+        "lines": [
+          "e8450b99",
+          "e3b0c442",
+          "0f3192b9",
+          "29db5fdb",
+          "361e48d0",
+          "e3b0c442",
+          "0c226780",
+          "924175db",
+          "361e48d0",
+          "e3b0c442",
+          "e68c2d88",
+          "d09c824d",
+          "361e48d0",
+          "e3b0c442",
+          "db5a0b19",
+          "6b474be5",
+          "361e48d0",
+          "e3b0c442",
+          "ab8e6388"
+        ],
+        "after": [
+          "7187f067",
+          "361e48d0",
+          "e3b0c442"
+        ]
+      }
+    },
+    {
+      "line": 587,
+      "remove": 2,
+      "insert": [
+        "\tif sec and integrated_silencer[sec] then"
+      ],
+      "near": {
+        "before": [
+          "901ef8fa",
+          "361e48d0",
+          "e3b0c442"
+        ],
+        "lines": [
+          "50dbbf60",
+          "17a38030"
+        ],
+        "after": [
+          "ab76e1e2",
+          "361e48d0",
+          "e3b0c442"
+        ]
+      }
+    },
+    {
+      "line": 787,
+      "remove": 2,
+      "insert": [],
+      "near": {
+        "before": [
+          "326e9393",
+          "361e48d0",
+          "e3b0c442"
+        ],
+        "lines": [
+          "7006a604",
+          "d0edabef"
+        ],
+        "after": [
+          "e3b0c442",
+          "e3b0c442",
+          "abba7cbe"
+        ]
+      }
+    },
+    {
+      "line": 790,
+      "remove": 8,
+      "insert": [],
+      "near": {
+        "before": [
+          "7006a604",
+          "d0edabef",
+          "e3b0c442"
+        ],
+        "lines": [
+          "e3b0c442",
+          "abba7cbe",
+          "e3b0c442",
+          "0f3192b9",
+          "3f912b44",
+          "4ff730a0",
+          "361e48d0",
+          "e3b0c442"
+        ],
+        "after": [
+          "59fbe266",
+          "e3b0c442",
+          "0c226780"
+        ]
+      }
+    },
+    {
+      "line": 800,
+      "remove": 0,
+      "insert": [
+        "\t\tlocal se_obj = alife_object(npc:id())",
+        "\t\tlocal faction = se_obj:community()",
+        "\t\tsin_res = 1"
+      ],
+      "near": {
+        "before": [
+          "e3b0c442",
+          "59fbe266",
+          "e3b0c442"
+        ],
+        "lines": [],
+        "after": [
+          "0c226780",
+          "b8297a70",
+          "5b77e683"
+        ]
+      }
+    },
+    {
+      "line": 822,
+      "remove": 0,
+      "insert": [
+        "--\t/////// CHECK IF NPC IS FROM THE ZOMBIED FACTION TO REDUCE DAMAGES //////",
+        "",
+        "\t\tif faction == \"zombied\" then",
+        "\t\t\tsin_res = 0.3",
+        "\t\t\tisg_res = 1",
+        "\t\tend",
+        "\t\t"
+      ],
+      "near": {
+        "before": [
+          "e583e5cc",
+          "361e48d0",
+          "e3b0c442"
+        ],
+        "lines": [],
+        "after": [
+          "5f15799e",
+          "e3b0c442",
+          "e68c2d88"
+        ]
+      }
+    },
+    {
+      "line": 824,
+      "remove": 0,
+      "insert": [
+        "\t\tisg_res = 1"
+      ],
+      "near": {
+        "before": [
+          "e3b0c442",
+          "5f15799e",
+          "e3b0c442"
+        ],
+        "lines": [],
+        "after": [
+          "e68c2d88",
+          "82670e43",
+          "5010d55c"
+        ]
+      }
+    },
+    {
+      "line": 888,
+      "remove": 1,
+      "insert": [],
+      "near": {
+        "before": [
+          "361e48d0",
+          "361e48d0",
+          "e3b0c442"
+        ],
+        "lines": [
+          "50dbbf60"
+        ],
+        "after": [
+          "0967aa43",
+          "fc1174fa",
+          "361e48d0"
+        ]
+      }
+    },
+    {
+      "line": 889,
+      "at": 13,
+      "remove": 14,
+      "insert": "wpn:section()",
+      "near": {
+        "before": [
+          "361e48d0",
+          "e3b0c442",
+          "50dbbf60"
+        ],
+        "lines": [
+          "e5930fb4"
+        ],
+        "after": [
+          "fc1174fa",
+          "361e48d0",
+          "e3b0c442"
+        ]
+      }
+    },
+    {
+      "line": 934,
+      "remove": 1,
+      "insert": [
+        "\t\tfx = particles_object(\"hit_fx\\\\effects\\\\hit_blood_drops_hd_dust_26\")"
+      ],
+      "near": {
+        "before": [
+          "e3b0c442",
+          "1ea311c2",
+          "b2ea0333"
+        ],
+        "lines": [
+          "31834e69"
+        ],
+        "after": [
+          "250f6d80",
+          "e583e5cc",
+          "361e48d0"
+        ]
+      }
+    }
+  ]
+}

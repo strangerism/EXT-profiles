@@ -1,0 +1,734 @@
+{
+  "format": 1,
+  "source": "expedition-weather",
+  "path": "gamedata/configs/environment/weathers/w_partly2.ltx",
+  "sha256": "b1a39d1062d8f089e153b547a485c8a07b10fea61447b0bc9ecbde8456129288",
+  "edits": [
+    {
+      "line": 3,
+      "at": 46,
+      "remove": 14,
+      "insert": "112, 0.12, 0.136"
+    },
+    {
+      "line": 7,
+      "at": 47,
+      "remove": 12,
+      "insert": "35, 0.045, 0.052"
+    },
+    {
+      "line": 10,
+      "at": 46,
+      "remove": 14,
+      "insert": "781, 0.84, 0.949, 1"
+    },
+    {
+      "line": 16,
+      "at": 44,
+      "remove": 4,
+      "insert": "moon_full_clear"
+    },
+    {
+      "line": 17,
+      "at": 46,
+      "remove": 14,
+      "insert": "25, 0.27, 0.3"
+    },
+    {
+      "line": 18,
+      "at": 46,
+      "remove": 1,
+      "insert": "1"
+    },
+    {
+      "line": 29,
+      "at": 46,
+      "remove": 14,
+      "insert": "112, 0.12, 0.136"
+    },
+    {
+      "line": 33,
+      "at": 47,
+      "remove": 12,
+      "insert": "35, 0.045, 0.052"
+    },
+    {
+      "line": 36,
+      "at": 46,
+      "remove": 14,
+      "insert": "781, 0.84, 0.949, 1"
+    },
+    {
+      "line": 42,
+      "at": 44,
+      "remove": 4,
+      "insert": "moon_full_clear"
+    },
+    {
+      "line": 43,
+      "at": 46,
+      "remove": 14,
+      "insert": "25, 0.27, 0.3"
+    },
+    {
+      "line": 44,
+      "at": 46,
+      "remove": 1,
+      "insert": "1"
+    },
+    {
+      "line": 55,
+      "at": 46,
+      "remove": 14,
+      "insert": "112, 0.12, 0.136"
+    },
+    {
+      "line": 59,
+      "at": 47,
+      "remove": 12,
+      "insert": "35, 0.045, 0.052"
+    },
+    {
+      "line": 62,
+      "at": 46,
+      "remove": 14,
+      "insert": "781, 0.84, 0.949, 1"
+    },
+    {
+      "line": 69,
+      "at": 46,
+      "remove": 14,
+      "insert": "25, 0.27, 0.3"
+    },
+    {
+      "line": 70,
+      "at": 46,
+      "remove": 1,
+      "insert": "1"
+    },
+    {
+      "line": 81,
+      "at": 46,
+      "remove": 14,
+      "insert": "112, 0.12, 0.136"
+    },
+    {
+      "line": 85,
+      "at": 47,
+      "remove": 12,
+      "insert": "35, 0.045, 0.052"
+    },
+    {
+      "line": 88,
+      "at": 46,
+      "remove": 14,
+      "insert": "949, 0.84, 0.605, 1"
+    },
+    {
+      "line": 95,
+      "at": 46,
+      "remove": 14,
+      "insert": "25, 0.27, 0.3"
+    },
+    {
+      "line": 96,
+      "at": 46,
+      "remove": 1,
+      "insert": "1"
+    },
+    {
+      "line": 107,
+      "at": 46,
+      "remove": 14,
+      "insert": "112, 0.12, 0.136"
+    },
+    {
+      "line": 111,
+      "at": 47,
+      "remove": 12,
+      "insert": "35, 0.045, 0.052"
+    },
+    {
+      "line": 114,
+      "at": 46,
+      "remove": 14,
+      "insert": "949, 0.84, 0.605, 1"
+    },
+    {
+      "line": 121,
+      "at": 46,
+      "remove": 14,
+      "insert": "25, 0.27, 0.3"
+    },
+    {
+      "line": 122,
+      "at": 46,
+      "remove": 1,
+      "insert": "1"
+    },
+    {
+      "line": 133,
+      "at": 46,
+      "remove": 14,
+      "insert": "1, 0.1, 0.1"
+    },
+    {
+      "line": 140,
+      "at": 46,
+      "remove": 13,
+      "insert": "36, 0.36, 0.3"
+    },
+    {
+      "line": 148,
+      "at": 47,
+      "remove": 1,
+      "insert": "83"
+    },
+    {
+      "line": 159,
+      "at": 46,
+      "remove": 14,
+      "insert": "1, 0.1, 0.1"
+    },
+    {
+      "line": 166,
+      "at": 46,
+      "remove": 13,
+      "insert": "42, 0.42, 0.4"
+    },
+    {
+      "line": 174,
+      "at": 47,
+      "remove": 1,
+      "insert": "83"
+    },
+    {
+      "line": 185,
+      "at": 46,
+      "remove": 14,
+      "insert": "1, 0.1, 0.1"
+    },
+    {
+      "line": 192,
+      "at": 46,
+      "remove": 11,
+      "insert": "5, 0.5, 0.5"
+    },
+    {
+      "line": 200,
+      "at": 47,
+      "remove": 1,
+      "insert": "83"
+    },
+    {
+      "line": 211,
+      "at": 47,
+      "remove": 13,
+      "insert": "8, 0.08, 0.08"
+    },
+    {
+      "line": 218,
+      "at": 46,
+      "remove": 11,
+      "insert": "45, 0.45, 0.45"
+    },
+    {
+      "line": 226,
+      "at": 47,
+      "remove": 1,
+      "insert": "83"
+    },
+    {
+      "line": 237,
+      "at": 47,
+      "remove": 13,
+      "insert": "6, 0.06, 0.06"
+    },
+    {
+      "line": 244,
+      "at": 46,
+      "remove": 13,
+      "insert": "5, 0.5, 0."
+    },
+    {
+      "line": 252,
+      "at": 46,
+      "remove": 1,
+      "insert": "11"
+    },
+    {
+      "line": 263,
+      "at": 47,
+      "remove": 15,
+      "insert": "75, 0.075, 0.07"
+    },
+    {
+      "line": 270,
+      "at": 46,
+      "remove": 13,
+      "insert": "5, 0.5, 0."
+    },
+    {
+      "line": 278,
+      "at": 46,
+      "remove": 1,
+      "insert": "11"
+    },
+    {
+      "line": 289,
+      "at": 47,
+      "remove": 15,
+      "insert": "75, 0.075, 0.07"
+    },
+    {
+      "line": 296,
+      "at": 46,
+      "remove": 11,
+      "insert": "45, 0.45, 0.45"
+    },
+    {
+      "line": 304,
+      "at": 46,
+      "remove": 1,
+      "insert": "085"
+    },
+    {
+      "line": 315,
+      "at": 47,
+      "remove": 13,
+      "insert": "8, 0.08, 0.08"
+    },
+    {
+      "line": 319,
+      "at": 48,
+      "remove": 12,
+      "insert": "7, 0.321, 0.342"
+    },
+    {
+      "line": 322,
+      "at": 46,
+      "remove": 11,
+      "insert": "45, 0.45, 0.45"
+    },
+    {
+      "line": 325,
+      "at": 47,
+      "remove": 12,
+      "insert": "25, 0.625, 0.62"
+    },
+    {
+      "line": 329,
+      "at": 46,
+      "remove": 15,
+      "insert": "634, 0.525, 0.447"
+    },
+    {
+      "line": 330,
+      "at": 46,
+      "remove": 2,
+      "insert": "055"
+    },
+    {
+      "line": 341,
+      "at": 47,
+      "remove": 15,
+      "insert": "98, 0.098, 0.09"
+    },
+    {
+      "line": 345,
+      "at": 47,
+      "remove": 10,
+      "insert": "11, 0.306, 0.294"
+    },
+    {
+      "line": 348,
+      "at": 46,
+      "remove": 14,
+      "insert": "4, 0.4, 0.4"
+    },
+    {
+      "line": 351,
+      "at": 46,
+      "remove": 11,
+      "insert": "651, 0.651, 0.651"
+    },
+    {
+      "line": 355,
+      "at": 46,
+      "remove": 15,
+      "insert": "721, 0.65, 0.577"
+    },
+    {
+      "line": 356,
+      "at": 46,
+      "remove": 2,
+      "insert": "051"
+    },
+    {
+      "line": 367,
+      "at": 47,
+      "remove": 15,
+      "insert": "98, 0.098, 0.09"
+    },
+    {
+      "line": 371,
+      "at": 47,
+      "remove": 10,
+      "insert": "44, 0.235, 0.219"
+    },
+    {
+      "line": 374,
+      "at": 46,
+      "remove": 11,
+      "insert": "45, 0.45, 0.45"
+    },
+    {
+      "line": 377,
+      "at": 46,
+      "remove": 11,
+      "insert": "54, 0.54, 0.54"
+    },
+    {
+      "line": 381,
+      "at": 46,
+      "remove": 14,
+      "insert": "768, 0.715, 0.629"
+    },
+    {
+      "line": 382,
+      "at": 46,
+      "remove": 2,
+      "insert": "046"
+    },
+    {
+      "line": 393,
+      "at": 47,
+      "remove": 15,
+      "insert": "98, 0.098, 0.09"
+    },
+    {
+      "line": 397,
+      "at": 47,
+      "remove": 10,
+      "insert": "21, 0.311, 0.289"
+    },
+    {
+      "line": 400,
+      "at": 46,
+      "remove": 11,
+      "insert": "45, 0.45, 0.45"
+    },
+    {
+      "line": 403,
+      "at": 46,
+      "remove": 14,
+      "insert": "478, 0.478, 0.478"
+    },
+    {
+      "line": 407,
+      "at": 46,
+      "remove": 11,
+      "insert": "819, 0.755, 0.644"
+    },
+    {
+      "line": 408,
+      "at": 46,
+      "remove": 1,
+      "insert": "042"
+    },
+    {
+      "line": 419,
+      "at": 47,
+      "remove": 13,
+      "insert": "6, 0.06, 0.06"
+    },
+    {
+      "line": 423,
+      "at": 47,
+      "remove": 10,
+      "insert": "21, 0.311, 0.289"
+    },
+    {
+      "line": 426,
+      "at": 46,
+      "remove": 11,
+      "insert": "45, 0.45, 0.45"
+    },
+    {
+      "line": 429,
+      "at": 46,
+      "remove": 13,
+      "insert": "465, 0.465, 0.46"
+    },
+    {
+      "line": 433,
+      "at": 46,
+      "remove": 12,
+      "insert": "819, 0.725, 0.585"
+    },
+    {
+      "line": 434,
+      "at": 46,
+      "remove": 0,
+      "insert": "04"
+    },
+    {
+      "line": 445,
+      "at": 47,
+      "remove": 13,
+      "insert": "6, 0.06, 0.06"
+    },
+    {
+      "line": 449,
+      "at": 48,
+      "remove": 11,
+      "insert": "3, 0.344, 0.32"
+    },
+    {
+      "line": 452,
+      "at": 46,
+      "remove": 11,
+      "insert": "45, 0.45, 0.45"
+    },
+    {
+      "line": 455,
+      "at": 46,
+      "remove": 11,
+      "insert": "614, 0.614, 0.614"
+    },
+    {
+      "line": 459,
+      "at": 46,
+      "remove": 14,
+      "insert": "805, 0.749, 0.653"
+    },
+    {
+      "line": 460,
+      "at": 46,
+      "remove": 2,
+      "insert": "044"
+    },
+    {
+      "line": 471,
+      "at": 47,
+      "remove": 13,
+      "insert": "6, 0.06, 0.06"
+    },
+    {
+      "line": 475,
+      "at": 47,
+      "remove": 13,
+      "insert": "87, 0.289, 0.286"
+    },
+    {
+      "line": 478,
+      "at": 46,
+      "remove": 14,
+      "insert": "47, 0.47, 0.47"
+    },
+    {
+      "line": 481,
+      "at": 46,
+      "remove": 12,
+      "insert": "791, 0.745, 0.745"
+    },
+    {
+      "line": 485,
+      "at": 44,
+      "remove": 11,
+      "insert": "0.74, 0.617, 0.49"
+    },
+    {
+      "line": 486,
+      "at": 47,
+      "remove": 1,
+      "insert": "51"
+    },
+    {
+      "line": 497,
+      "at": 47,
+      "remove": 13,
+      "insert": "8, 0.08, 0.08"
+    },
+    {
+      "line": 501,
+      "at": 47,
+      "remove": 12,
+      "insert": "04, 0.349, 0.382"
+    },
+    {
+      "line": 504,
+      "at": 46,
+      "remove": 13,
+      "insert": "55, 0.55, 0.5"
+    },
+    {
+      "line": 507,
+      "at": 46,
+      "remove": 11,
+      "insert": "684, 0.684, 0.684"
+    },
+    {
+      "line": 511,
+      "at": 44,
+      "remove": 12,
+      "insert": "0.704, 0.572, 0.462"
+    },
+    {
+      "line": 523,
+      "at": 47,
+      "remove": 13,
+      "insert": "8, 0.08, 0.08"
+    },
+    {
+      "line": 530,
+      "at": 46,
+      "remove": 13,
+      "insert": "52, 0.52, 0.5"
+    },
+    {
+      "line": 537,
+      "at": 44,
+      "remove": 11,
+      "insert": "0.7, 0.56, 0.45"
+    },
+    {
+      "line": 538,
+      "at": 46,
+      "remove": 1,
+      "insert": "078"
+    },
+    {
+      "line": 549,
+      "at": 47,
+      "remove": 13,
+      "insert": "8, 0.08, 0.08"
+    },
+    {
+      "line": 556,
+      "at": 46,
+      "remove": 13,
+      "insert": "54, 0.55, 0.5"
+    },
+    {
+      "line": 564,
+      "at": 46,
+      "remove": 2,
+      "insert": "09"
+    },
+    {
+      "line": 575,
+      "at": 47,
+      "remove": 13,
+      "insert": "8, 0.08, 0.08"
+    },
+    {
+      "line": 582,
+      "at": 46,
+      "remove": 13,
+      "insert": "57, 0.57, 0.5"
+    },
+    {
+      "line": 590,
+      "at": 46,
+      "remove": 1,
+      "insert": "128"
+    },
+    {
+      "line": 601,
+      "at": 47,
+      "remove": 13,
+      "insert": "8, 0.08, 0.08"
+    },
+    {
+      "line": 608,
+      "at": 46,
+      "remove": 13,
+      "insert": "52, 0.52, 0.5"
+    },
+    {
+      "line": 627,
+      "at": 47,
+      "remove": 15,
+      "insert": "91, 0.091, 0.09"
+    },
+    {
+      "line": 634,
+      "at": 46,
+      "remove": 11,
+      "insert": "5, 0.5, 0.5"
+    },
+    {
+      "line": 653,
+      "at": 47,
+      "remove": 13,
+      "insert": "6, 0.06, 0.06"
+    },
+    {
+      "line": 660,
+      "at": 46,
+      "remove": 11,
+      "insert": "5, 0.5, 0.5"
+    },
+    {
+      "line": 679,
+      "at": 46,
+      "remove": 14,
+      "insert": "112, 0.12, 0.136"
+    },
+    {
+      "line": 683,
+      "at": 47,
+      "remove": 12,
+      "insert": "35, 0.045, 0.052"
+    },
+    {
+      "line": 686,
+      "at": 46,
+      "remove": 14,
+      "insert": "679, 0.73, 0.825, 1"
+    },
+    {
+      "line": 693,
+      "at": 46,
+      "remove": 14,
+      "insert": "25, 0.27, 0.3"
+    },
+    {
+      "line": 694,
+      "at": 46,
+      "remove": 1,
+      "insert": "1"
+    },
+    {
+      "line": 705,
+      "at": 46,
+      "remove": 14,
+      "insert": "112, 0.12, 0.136"
+    },
+    {
+      "line": 709,
+      "at": 46,
+      "remove": 14,
+      "insert": "035, 0.045, 0.052"
+    },
+    {
+      "line": 712,
+      "at": 46,
+      "remove": 14,
+      "insert": "781, 0.84, 0.949, 1"
+    },
+    {
+      "line": 719,
+      "at": 46,
+      "remove": 14,
+      "insert": "25, 0.27, 0.3"
+    },
+    {
+      "line": 720,
+      "at": 46,
+      "remove": 1,
+      "insert": "1"
+    }
+  ]
+}

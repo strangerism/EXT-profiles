@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "source": "heatvision",
+  "path": "gamedata/configs/items/items/items_heatvisor.ltx",
+  "sha256": "eb0b2b6134ffe9940a2c77c5b696c8095821ce63f860c2a88eeff0cd125230cc",
+  "edits": [
+    {
+      "line": 12,
+      "at": 1,
+      "remove": 4,
+      "insert": "nv"
+    },
+    {
+      "line": 13,
+      "at": 43,
+      "remove": 6,
+      "insert": "31431"
+    }
+  ]
+}

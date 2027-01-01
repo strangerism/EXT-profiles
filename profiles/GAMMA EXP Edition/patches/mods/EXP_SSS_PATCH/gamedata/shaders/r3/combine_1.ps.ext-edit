@@ -1,0 +1,102 @@
+{
+  "format": 1,
+  "source": "screenspace-shaders",
+  "path": "00 - PATCH - [ Enhanced Shaders 1.10 ]/gamedata/shaders/r3/combine_1.ps",
+  "sha256": "92fe4cd7a8d5db2953ef621aff305ba4d2db7dee6b71ad4b8a3a2835d931bbad",
+  "edits": [
+    {
+      "line": 79,
+      "remove": 0,
+      "insert": [
+        "// Bright light is turned down more the brighter it is, so sunlit ground, and weapon and hands above all, keep their detail.",
+        "// The first number is where that starts, in light as the eye has adapted to it. The second is how much is left of it: 1 changes nothing, lower is darker",
+        "#define SOFT_LIGHT_WORLD\tfloat2(0.015, 0.65)",
+        "#define SOFT_LIGHT_HUD\t\tfloat2(0.005, 0.55)",
+        "",
+        "float3 soft_light(float3 color, float scale, float hud)",
+        "{",
+        "\tfloat2 soft = lerp(SOFT_LIGHT_WORLD, SOFT_LIGHT_HUD, hud);",
+        "\tfloat3 lin = SRGBToLinear(color);",
+        "\tfloat light = max(0.0001, dot(lin, float3(0.213, 0.715, 0.072)) * scale);",
+        "\tfloat now = light > soft.x ? soft.x * pow(light / soft.x, soft.y) : light;",
+        "\treturn LinearTosRGB(lin * now / light);",
+        "}",
+        "",
+        "// The hot hours of a sunny day: what the sun shines on gets brighter and warmer, up to a slight burn-out. Shade stays as it is.",
+        "// The strength of the sun in the weather says how hot it is: nothing up to 0.7, all of it from 0.9",
+        "#define SUN_HEAT 0.22",
+        "#define SUN_HEAT_TINT float3(1.0, 0.8, 0.45)",
+        "",
+        "float3 sun_heat(float3 sun, float3 sky, float hud)",
+        "{",
+        "\tconst float3 luma = float3(0.213, 0.715, 0.072);",
+        "\tfloat hot = saturate((max(L_sun_color.r, max(L_sun_color.g, L_sun_color.b)) - 0.7) * 5.0);",
+        "\tfloat part = dot(sun, luma) / max(dot(sun + sky, luma), 0.0001);",
+        "\treturn 1.0 + SUN_HEAT * SUN_HEAT_TINT * (hot * smoothstep(0.2, 0.9, part) * (1.0 - hud * 0.7));",
+        "}",
+        "",
+        "// Pale walls and sand are bright already. From HEAT_PALE on they get less and less of the heat, none from three times that, and are turned down",
+        "// in the hot hours, so that they keep their detail and people stand out from them. HEAT_KEEP is how much is left: 1 changes nothing, lower is darker",
+        "#define HEAT_PALE 0.01",
+        "#define HEAT_KEEP 0.72",
+        "",
+        "// A moonlit night was nearly black, and slightly brown, when looking away from the moon. The sky now gives outdoor places a faint blue light.",
+        "// Moonlight is bluer than sunlight: blue is 1.2 times red. Weapon and hands, and places without sky above them, stay as they were",
+        "#include \"exp_night_light.h\"",
+        "",
+        "// What faces away from the moon, such as the back of a house or a trunk, gets only a part of it (MOON_SHADE).",
+        "// Rooms get less than by day (MOON_INDOOR), because the light of the weathers for the night is stronger than that for the day",
+        "float3 moon_sky(float open_sky, float hud, float3 normal)",
+        "{",
+        "\tfloat moon = saturate((L_sun_color.b / max(L_sun_color.r, 0.0001) - 1.1) * 10.0);",
+        "\tmoon *= smoothstep(1.13, 1.2, L_ambient.b / max(L_ambient.r, 0.0001)); // not at dusk and dawn, when the sky is still light",
+        "\tfloat side = smoothstep(0.0, 0.35, dot(normalize(mul((float3x3)m_inv_V, normal)), -normalize(L_sun_dir_w.xyz)));",
+        "\tfloat outside = smoothstep(0.05, 0.4, open_sky);",
+        "\tfloat clouds = 1.0 - smoothstep(0.15, 0.28, L_sun_color.b); // the moon is weaker behind clouds, and so is the light of the sky",
+        "\tfloat shade = MOON_SHADE * lerp(1.0, 0.35, smoothstep(0.65, 0.95, open_sky)); // pale trunks under the open sky glowed",
+        "\tfloat3 light = MOON_SKY * MOON_SKY_TINT * lerp(1.0, MOON_CLOUDS, clouds) * lerp(shade, 1.0, side);",
+        "\tlight = lerp(MOON_INDOOR, light, outside);",
+        "\treturn lerp(1.0, light, moon * (1.0 - hud));",
+        "}",
+        "",
+        "float3 add_heat(float3 color, float3 heat, float scale, float hud)",
+        "{",
+        "\tfloat hot = saturate((max(L_sun_color.r, max(L_sun_color.g, L_sun_color.b)) - 0.7) * 10.0) * (1.0 - hud);",
+        "\tfloat light = max(0.0001, dot(SRGBToLinear(color), float3(0.213, 0.715, 0.072)) * scale);",
+        "\tfloat3 warm = color * lerp(heat, 1.0, smoothstep(HEAT_PALE, HEAT_PALE * 3.0, light));",
+        "\tfloat down = pow(max(light / HEAT_PALE, 1.0), HEAT_KEEP - 1.0);",
+        "\treturn LinearTosRGB(SRGBToLinear(warm) * lerp(1.0, down, hot));",
+        "}",
+        ""
+      ]
+    },
+    {
+      "line": 206,
+      "at": 38,
+      "remove": 0,
+      "insert": " * moon_sky(N.w, HudMask, N.xyz)"
+    },
+    {
+      "line": 208,
+      "remove": 0,
+      "insert": [
+        "\tfloat3 heat = sun_heat(L.rgb, hdiffuse.rgb, HudMask);",
+        ""
+      ]
+    },
+    {
+      "line": 243,
+      "remove": 1,
+      "insert": [
+        "\ttonemap(o.low, o.high, add_heat(soft_light(color, tm_scale, HudMask), lerp(heat, 1.0, fog), tm_scale, HudMask), tm_scale);"
+      ]
+    },
+    {
+      "line": 291,
+      "remove": 1,
+      "insert": [
+        "\t\ttonemap(o.low, o.high, add_heat(soft_light(color, tm_scale, HudMask), lerp(heat, 1.0, fog), tm_scale, HudMask), tm_scale);"
+      ]
+    }
+  ]
+}

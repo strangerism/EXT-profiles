@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "source": "screenspace-shaders",
+  "path": "91 - FLORA FIXES & IMPROVEMENTS/gamedata/shaders/r3/deffer_tree_bump.vs",
+  "sha256": "7b037a5dcb24d1e09b15bcde29641188330b1a140ba649cd9668d110e6c62958",
+  "edits": [
+    {
+      "line": 24,
+      "remove": 0,
+      "insert": [
+        "#include \"exp_tree_light.h\"",
+        ""
+      ]
+    },
+    {
+      "line": 54,
+      "remove": 0,
+      "insert": [
+        "\themi *= exp_trunk_light(unpack_bx2(I.Nh)); // EXP Edition"
+      ]
+    }
+  ]
+}

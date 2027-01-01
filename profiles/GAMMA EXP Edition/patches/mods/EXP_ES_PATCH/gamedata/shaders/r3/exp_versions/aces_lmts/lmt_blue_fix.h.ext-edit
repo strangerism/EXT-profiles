@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "source": "expedition-shaders",
+  "path": "gamedata/shaders/r3/aces_lmts/lmt_blue_fix.h",
+  "sha256": "2edb6fb5b4c71737b637ff72c3c6f2aae31e6b235619d8a3a5ff1a27cc1268d8",
+  "edits": [
+    {
+      "line": 1,
+      "remove": 0,
+      "insert": [
+        "// EXP ES 1.09 Custom Shader",
+        ""
+      ]
+    }
+  ]
+}

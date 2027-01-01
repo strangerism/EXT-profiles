@@ -1,0 +1,94 @@
+{
+  "format": 1,
+  "source": "enhanced-shaders",
+  "path": "01 Enhanced Shaders - No PBR/gamedata/shaders/r3/sky2.ps",
+  "sha256": "c61780425e054770384867a87799d4bbc56f5b932c85922a654d147f0aab11fa",
+  "edits": [
+    {
+      "line": 6,
+      "remove": 2,
+      "insert": [
+        "\tfloat4\tfactor\t: COLOR0;        // for SM3 - factor.rgb - tonemap-prescaled",
+        "\tfloat3\ttc0\t\t: TEXCOORD0;"
+      ]
+    },
+    {
+      "line": 20,
+      "remove": 0,
+      "insert": [
+        "// Keeps the sky bright, but not so bright that its clouds are lost in white. Lower numbers make it darker.",
+        "#define SKY_BRIGHTNESS\t0.20\t// a sky that is brighter on the whole is turned down to about this. Dusk and night are darker and stay as they are",
+        "#define SKY_GLARE\t\t0.22\t// parts brighter than this, as around the sun, are turned down too, but less",
+        "",
+        "// Measured in eight places of the whole sky, so all of it is turned down evenly, and clouds keep their contrast",
+        "float sky_exposure(float4 factor)",
+        "{",
+        "\tstatic const float3 places[8] =",
+        "\t{",
+        "\t\tfloat3(1, 0.4, 0), float3(0, 0.4, 1), float3(-1, 0.4, 0), float3(0, 0.4, -1),",
+        "\t\tfloat3(1, 1.2, 1), float3(-1, 1.2, 1), float3(-1, 1.2, -1), float3(1, 1.2, -1)",
+        "\t};",
+        "\tfloat3 sum = 0;",
+        "\tfor (int i = 0; i < 8; i++)",
+        "\t\tsum += lerp(s_sky0.SampleLevel(smp_rtlinear, places[i], 0).rgb, s_sky1.SampleLevel(smp_rtlinear, places[i], 0).rgb, factor.w);",
+        "\tfloat level = dot(sum / 8 * factor.rgb, float3(0.213, 0.715, 0.072));",
+        "\treturn pow(max(1.0, level / SKY_BRIGHTNESS), -0.8);",
+        "}",
+        ""
+      ]
+    },
+    {
+      "line": 28,
+      "remove": 0,
+      "insert": [
+        "#ifdef USE_STRICT_GAMMA_CORRECTION",
+        "\ts0 = SRGBToLinear(s0); ",
+        "\ts1 = SRGBToLinear(s1); ",
+        "#endif",
+        ""
+      ]
+    },
+    {
+      "line": 30,
+      "remove": 1,
+      "insert": [
+        "#ifdef USE_STRICT_GAMMA_CORRECTION",
+        "\tsky *= SRGBToLinear(I.factor.rgb); "
+      ]
+    },
+    {
+      "line": 32,
+      "remove": 0,
+      "insert": [
+        "#else"
+      ]
+    },
+    {
+      "line": 33,
+      "remove": 0,
+      "insert": [
+        "#endif"
+      ]
+    },
+    {
+      "line": 34,
+      "remove": 0,
+      "insert": [
+        "\tsky *= sky_exposure(I.factor);",
+        "\tsky *= pow(max(1.0, dot(sky, float3(0.213, 0.715, 0.072)) / SKY_GLARE), -0.6);",
+        ""
+      ]
+    },
+    {
+      "line": 35,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 37,
+      "at": 30,
+      "remove": 8,
+      "insert": "1 "
+    }
+  ]
+}

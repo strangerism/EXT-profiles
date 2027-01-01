@@ -1,0 +1,804 @@
+{
+  "format": 1,
+  "source": "beef-s-nvg-improved",
+  "path": "Beef's NVGs/gamedata/scripts/z_beefs_nvgs.script",
+  "sha256": "d11cc6765e41680de8ecff2af445189825c898aa58d0077cf85c0a522a8d6489",
+  "edits": [
+    {
+      "line": 22,
+      "remove": 0,
+      "insert": [
+        "local hvg_generation = 0"
+      ]
+    },
+    {
+      "line": 77,
+      "remove": 0,
+      "insert": [
+        "",
+        "\t\ton_heatvisor_mcm_option_change()"
+      ]
+    },
+    {
+      "line": 81,
+      "remove": 0,
+      "insert": [
+        "--\t\tHeatvision option change",
+        "-----------------------------------------------------------------------------",
+        "",
+        "function on_heatvisor_mcm_option_change()",
+        "",
+        "\tnvg_num_tubes_gen4 = z_heatvision_mcm.get_config(\"nvg_tubes_mcm\")",
+        "\t",
+        "\tlocal nvg_body_cooldown = z_heatvision_mcm.get_config(\"nvg_body_cooldown_mcm\")",
+        "\tlocal nvg_body_cooldown_time = z_heatvision_mcm.get_config(\"nvg_body_cooldown_time_mcm\") * 1000   -- Convert sec to ms",
+        "\t",
+        "\tif nvg_body_cooldown then",
+        "\t\tget_console():execute(\"heat_vision_cooldown 1\")",
+        "\telse",
+        "\t\tget_console():execute(\"heat_vision_cooldown 0\")",
+        "\tend",
+        "\t",
+        "\tget_console():execute(\"heat_vision_cooldown_time \" .. nvg_body_cooldown_time )",
+        "end",
+        "",
+        "-----------------------------------------------------------------------------"
+      ]
+    },
+    {
+      "line": 112,
+      "remove": 0,
+      "insert": [
+        "local function pack_hvg_data()",
+        "",
+        "\tlocal x_1 = tostring(0)                                    ",
+        "\tlocal x_2 = tostring(nvg_num_tubes * 10)                       -- Num Tubes (1,2,4,1.1,1.2) outputs x.10, x.20, x.40, x.11, or x.12",
+        "\tlocal y_1 = tostring(0) ",
+        "\tlocal y_2 = tostring(0)                                    ",
+        "\tlocal z_1 = tostring(math.floor(vignette_current * 100))       -- Vignette Amount (0.0 to 1.0) outputs 0.z to 100.z in 1. increment",
+        "\tlocal z_2 = tostring(0)          ",
+        "\tlocal w_1 = tostring(0)                    ",
+        "\tlocal w_2 = tostring(0)                  \t\t                ",
+        "",
+        "\treturn \"(\" .. x_1 .. \".\" .. x_2 .. \",\" .. y_1 .. \".\" .. y_2 .. \",\" .. z_1 .. \".\" .. z_2 .. \",\" .. w_1 .. \".\" .. w_2 .. \")\"",
+        "end",
+        "",
+        "local function pack_hvg_data_2()",
+        "",
+        "\tlocal x_1 = tostring(math.floor(flip_down))\t\t\t\t\t\t\t\t\t-- Flip down amount - outputs 1.x to 100.x",
+        "\tlocal x_2 = tostring(0)\t\t\t\t\t\t\t\t",
+        "\tlocal y_1 = tostring(0)",
+        "\tlocal y_2 = tostring(math.floor(nvg_radius*10))\t\t\t\t\t\t\t\t-- Radius for NVG effect - outputs 0.0 to 0.9",
+        "\tlocal z_1 = tostring(0)",
+        "\tlocal z_2 = tostring(0)",
+        "\tlocal w_1 = tostring(0)",
+        "\tlocal w_2 = tostring(0)",
+        "",
+        "\treturn \"(\" .. x_1 .. \".\" .. x_2 .. \",\" .. y_1 .. \".\" .. y_2 .. \",\" .. z_1 .. \".\" .. z_2 .. \",\" .. w_1 .. \".\" .. w_2 .. \")\"",
+        "end",
+        ""
+      ]
+    },
+    {
+      "line": 113,
+      "remove": 0,
+      "insert": [
+        "",
+        "\tif (nvg_generation == 0) then",
+        "\t\tget_console():execute(\"r__nightvision 0\")",
+        "\t\tget_console():execute(\"shader_param_8 (0,0,0,0)\")",
+        "\t\tget_console():execute(\"shader_param_7 (0,0,0,0)\")",
+        "\t\tget_console():execute(\"r__heatvision 0\")",
+        "\t\tget_console():execute(\"heat_vision_args_1 (0,0,0,0)\")",
+        "\t\tget_console():execute(\"heat_vision_args_2 (0,0,0,0)\")",
+        "\t\t",
+        "\telseif (nvg_generation == 4) then",
+        "\t\tget_console():execute(\"r__heatvision \" .. hvg_generation )",
+        "\t\tlocal data = pack_hvg_data()",
+        "\t\t-- printf(\"heat_vision_args_1: %s\", data)",
+        "\t\tget_console():execute(\"heat_vision_args_1 \" .. data )",
+        "\t\tdata = pack_hvg_data_2()",
+        "\t\t-- printf(\"heat_vision_args_2: %s\", data)",
+        "\t\tget_console():execute(\"heat_vision_args_2 \" .. pack_hvg_data_2() )",
+        "\telse"
+      ]
+    },
+    {
+      "line": 114,
+      "remove": 0,
+      "insert": [
+        "\t\tlocal data = pack_nvg_data()",
+        "\t\t-- printf(\"shader_param_8: %s\", data)"
+      ]
+    },
+    {
+      "line": 114,
+      "at": 45,
+      "remove": 15,
+      "insert": "data"
+    },
+    {
+      "line": 115,
+      "remove": 0,
+      "insert": [
+        "\t\tdata = pack_nvg_data()",
+        "\t\t-- printf(\"shader_param_7: %s\", data)"
+      ]
+    },
+    {
+      "line": 117,
+      "remove": 2,
+      "insert": [
+        "end"
+      ]
+    },
+    {
+      "line": 144,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 165,
+      "remove": 2,
+      "insert": [
+        "mcm_enable_nvg_animation = true",
+        "play_animation = false",
+        "item_device.set_nightvision = function (section, state)",
+        "\t-- printf(\"! START item_device.set_nightvision\")",
+        "\tif mcm_enable_nvg_animation and play_animation then",
+        "\t\tplay_animation = false",
+        "\t\tset_nightvision_animated(section, state)"
+      ]
+    },
+    {
+      "line": 169,
+      "remove": 0,
+      "insert": [
+        "\t-- printf(\"- NVG GEN [SET NVG]=%s CURRENT nvg_generation=%s\", state, nvg_generation)",
+        "\t-- printf(\"- NVG GEN [DEVICE STATE]=%s\", item_device.nv_state)",
+        "\tif (not section) then return end"
+      ]
+    },
+    {
+      "line": 171,
+      "remove": 0,
+      "insert": [
+        "\t-- printf(\"section: %s - nv_effect: %s\", section, nv_eff[section])"
+      ]
+    },
+    {
+      "line": 172,
+      "remove": 0,
+      "insert": [
+        "\tif nv_eff[section] then",
+        "",
+        "\t\tif (nv_eff[section] == \"nightvision_1\") then ",
+        "\t\tnvg_generation = 1 ",
+        "\t\tnvg_num_tubes = nvg_num_tubes_gen1",
+        "\t\tnvg_mode = nvg_mode_gen1",
+        "\t\t-- printf(\"- NVG GEN WEARING --> nvg_generation %s\", nvg_generation)",
+        "\t\tend",
+        "\t\t",
+        "\t\tif (nv_eff[section] == \"nightvision_2\") then ",
+        "\t\tnvg_generation = 2 ",
+        "\t\tnvg_num_tubes = nvg_num_tubes_gen2",
+        "\t\tnvg_mode = nvg_mode_gen2",
+        "\t\t-- printf(\"- NVG GEN WEARING --> nvg_generation %s\", nvg_generation)",
+        "\t\tend",
+        "\t\t",
+        "\t\tif (nv_eff[section] == \"nightvision_3\") then ",
+        "\t\tnvg_generation = 3 ",
+        "\t\tnvg_num_tubes = nvg_num_tubes_gen3",
+        "\t\tnvg_mode = nvg_mode_gen3",
+        "\t\t-- printf(\"- NVG GEN WEARING --> nvg_generation %s\", nvg_generation)",
+        "\t\tend",
+        "",
+        "\t\tif (nv_eff[section] == \"heatvision\") then ",
+        "\t\t\tnvg_generation = 4",
+        "\t\t\tnvg_num_tubes = nvg_num_tubes_gen4",
+        "\t\t\t-- printf(\"- NVG GEN WEARING --> nvg_generation %s\", nvg_generation)",
+        "\t\tend\t\t",
+        "",
+        "\t\t-- nvg_generation = nv_settings.nvg_generation",
+        "\t\t-- nvg_num_tubes = nv_settings.nvg_num_tubes",
+        "\t\t-- nvg_mode = nv_settings.nvg_mode",
+        "\t\t-- printf(\" state and (not item_device.nv_state) %s\", state and (not item_device.nv_state))",
+        "\t\t-- printf(\" (not state) and item_device.nv_state %s\", (not state) and item_device.nv_state)",
+        "\t\t-- printf(\" (not state) and not item_device.nv_state %s\", (not state) and not (item_device.nv_state))",
+        "\t\tif state and (not item_device.nv_state) then",
+        "",
+        "\t\t\tif nvg_generation == 4 then",
+        "\t\t\t\thvg_generation = 1",
+        "\t\t\t\tlevel.add_pp_effector(\"nightvision_3.ppe\", 3303, true)",
+        "\t\t\t\tgame.set_nv_lumfactor(1.0)",
+        "\t\t\t\tlevel.remove_pp_effector(3303)",
+        "\t\t\t\tgame.set_nv_lumfactor(0)",
+        "\t\t\tend",
+        "\t\t\t-- printf(\"- NVG GEN CHANGED TO --> nvg_generation %s\", nvg_generation)",
+        "\t\t\tupdate_nvgs()",
+        "\t\t\tutils_obj.play_sound(\"interface\\\\inv_nv_start\")",
+        "\t\t\titem_device.nv_state = true",
+        "\t\t\tregister_nvg_callbacks()",
+        "\t\t\t-- RegisterScriptCallback(\"actor_on_update\", actor_on_update)",
+        "\t\t\t-- RegisterScriptCallback(\"actor_on_weapon_zoom_in\", actor_on_weapon_zoom_in)",
+        "\t\t\t-- RegisterScriptCallback(\"actor_on_weapon_zoom_out\", actor_on_weapon_zoom_out)",
+        "\t\t\t-- RegisterScriptCallback(\"actor_on_info_callback\", pda_check)",
+        "\t\telseif (not state) and item_device.nv_state then",
+        "\t\t\t-- get_console():execute(\"r__nightvision 0\")",
+        "\t\t\t-- get_console():execute(\"shader_param_8 (0,0,0,0)\")",
+        "\t\t\tcrt_latch = false",
+        "\t\t\tflip_latch = false",
+        "\t\t\tvignette_current = 1.0",
+        "\t\t\tflip_down = 1",
+        "\t\t\tnvg_radius = 0.5 -- hack to fix not correctly going back until i am better at this shit",
+        "\t\t\tutils_obj.play_sound(\"interface\\\\inv_nv_off\")",
+        "\t\t\tunregister_nvg_callbacks()",
+        "\t\t\tnvg_generation = 0",
+        "\t\t\thvg_generation = 0",
+        "\t\t\titem_device.nv_discharged = false",
+        "\t\t\tupdate_nvgs()",
+        "\t\t\t-- printf(\"- NVG GEN TURNED OFF --> nvg_generation %s\", nvg_generation)",
+        "\t\t\titem_device.nv_state = false",
+        "\t\t\t-- UnregisterScriptCallback(\"actor_on_weapon_zoom_in\", actor_on_weapon_zoom_in)",
+        "\t\t\t-- UnregisterScriptCallback(\"actor_on_weapon_zoom_out\", actor_on_weapon_zoom_out)",
+        "\t\t\t-- UnregisterScriptCallback(\"actor_on_info_callback\", pda_check)",
+        "\t\t\t-- UnregisterScriptCallback(\"actor_on_update\", actor_on_update)",
+        "\t\telseif (not state) and not (item_device.nv_state) then",
+        "\t\t\t-- printf(\"- NVG GEN KEPT TURNED OFF --> nvg_generation %s\", nvg_generation)",
+        "\t\t\tnvg_generation = 0",
+        "\t\t\thvg_generation = 0",
+        "\t\tend",
+        "\tend",
+        "end",
+        "",
+        "function dummy(section,state) --item_device.set_nightvision(section,state)",
+        "\tif (not section) then",
+        "\t\treturn",
+        "\tend",
+        "",
+        "\tnv_eff[section] = nv_eff[section] or ini_sys:r_string_ex(section,\"nv_effect\")",
+        "\tprintf(\"section: %s nv_effect: %s\", section, nv_eff[section])"
+      ]
+    },
+    {
+      "line": 192,
+      "remove": 0,
+      "insert": [
+        "\t\tif (nv_eff[section] == \"heatvision\") then ",
+        "\t\t\tnvg_generation = 4",
+        "\t\t\tnvg_num_tubes = nvg_num_tubes_gen4",
+        "\t\tend\t\t",
+        "\t\t"
+      ]
+    },
+    {
+      "line": 208,
+      "remove": 0,
+      "insert": [
+        "\t\t\tlocal function hvg_turn_on()",
+        "\t\t\t\tregister_nvg_callbacks()",
+        "\t\t\t\tlast_animation_frame = time_global()",
+        "\t\t\t\thvg_generation = 1",
+        "\t\t\t\tlevel.add_pp_effector(\"nightvision_3.ppe\", 3303, true)",
+        "\t\t\t\tgame.set_nv_lumfactor(1.0)",
+        "\t\t\t\tlevel.remove_pp_effector(3303)",
+        "\t\t\t\tgame.set_nv_lumfactor(0)",
+        "\t\t\t\titem_device.nv_state = true",
+        "\t\t\t\tupdate_nvgs()",
+        "\t\t\t\tutils_obj.play_sound(\"interface\\\\inv_nv_start\")",
+        "\t\t\tend",
+        "",
+        "\t\t\tlocal function hvg_turn_off()",
+        "\t\t\t\tlast_animation_frame = time_global()",
+        "\t\t\t\titem_device.nv_state = false",
+        "\t\t\t\tupdate_nvgs()",
+        "\t\t\t\tutils_obj.play_sound(\"interface\\\\inv_nv_off\")",
+        "\t\t\tend",
+        "",
+        "\t\t\tlocal function vg_turn_on()",
+        "\t\t\t\tif nvg_generation == 4 then",
+        "\t\t\t\t\thvg_turn_on()",
+        "\t\t\t\telse",
+        "\t\t\t\t\tnvg_turn_on()",
+        "\t\t\t\tend",
+        "\t\t\tend",
+        "\t\t\tlocal function vg_turn_off()",
+        "\t\t\t\tif nvg_generation == 4 then",
+        "\t\t\t\t\thvg_turn_off()",
+        "\t\t\t\telse",
+        "\t\t\t\t\tnvg_turn_off()",
+        "\t\t\t\tend",
+        "\t\t\tend"
+      ]
+    },
+    {
+      "line": 211,
+      "at": 6,
+      "remove": 1,
+      "insert": ""
+    },
+    {
+      "line": 279,
+      "at": 7,
+      "remove": 1,
+      "insert": ""
+    },
+    {
+      "line": 281,
+      "at": 7,
+      "remove": 1,
+      "insert": ""
+    },
+    {
+      "line": 319,
+      "at": 7,
+      "remove": 1,
+      "insert": ""
+    },
+    {
+      "line": 321,
+      "at": 7,
+      "remove": 1,
+      "insert": ""
+    },
+    {
+      "line": 354,
+      "remove": 0,
+      "insert": [
+        "function set_nightvision_animated(section, state)",
+        "\tprintf(\"set_nightvision_animated\")",
+        "    if (not section) then return end",
+        "    if not ini_sys:r_string_ex(section, \"nv_effect\") then return end",
+        "\tif (not allow_animation()) or (not item_device.can_toggle_torch()) then return end",
+        "    if lam2.get_action_with_tag(\"nvg_animation\") then return end",
+        "",
+        "    torch_anm_state = 1",
+        "    local weapon_zoomed = axr_main.weapon_is_zoomed and (not (IsPistol(db.actor:active_item(), nil)) or db.actor:active_detector())",
+        "\tlocal det_active = db.actor:active_detector() or nil",
+        "\tprintf(\"set_nightvision_animated torch_anm_state\")",
+        "    -- if holding weapon and aiming disable ADS",
+        "\tif (db.actor:active_item()) then",
+        "        if not det_active and weapon_zoomed then",
+        "            if (get_console():get_bool(\"wpn_aim_toggle\")) then",
+        "                level.press_action(bind_to_dik(key_bindings.kWPN_ZOOM))",
+        "            else",
+        "                level.release_action(bind_to_dik(key_bindings.kWPN_ZOOM))",
+        "            end",
+        "        end",
+        "    end",
+        "\tprintf(\"set_nightvision_animated state\")",
+        "\tif state then",
+        "\t\t--enable nvg",
+        "\t\tprintf(\"set_nightvision_animated enable nvg\")",
+        "\t\tlam2.add_action(lam2.get_template_action_wait_for_seconds(0.05)) \t--anim bug? small delay to prevent ctd",
+        "        lam2.add_action(get_template_action_nvg_enable_start())     \t\t--enter hand motion",
+        "        lam2.add_action(get_template_action_nvg_enable(section))    \t\t--equip nvg motion",
+        "\telse",
+        "\t\t--disable nvg",
+        "\t\tprintf(\"set_nightvision_animated disable nvg\")",
+        "        lam2.add_action(get_template_action_nvg_disable_start())    \t\t--fade in",
+        "        lam2.add_action(get_template_action_nvg_disable(section))   \t\t--unequip nvg motion",
+        "\t\tlam2.add_action(lam2.get_template_action_wait_for_seconds(0.05)) \t--anim bug? small delay to prevent ctd",
+        "        lam2.add_action(get_template_action_nvg_disable_end())      \t\t--exit hand motion",
+        "\tend",
+        "end",
+        "",
+        "--- ----------------------------------------------------",
+        "--- action templates",
+        "--- ----------------------------------------------------",
+        "",
+        "function get_template_action_nvg_enable_start()",
+        "\tlocal a = lam2.get_template_action_play_animation()",
+        "\ta.tag = \"nvg_animation\"",
+        "\ta.name = \"nvg_enable_start\"",
+        "    a.sec = \"anim_nvg_transition_hud\"",
+        "    a.anm = \"anm_show_start\"",
+        "\ta.cam = \"cam_show_start\"",
+        "    a.hands = 1",
+        "    a.anm_blend = true",
+        "    a.on_enter = function (self)",
+        "        game.play_hud_anm(\"liz\\\\headlamp\\\\liz_headlamp_toggle_weapon_sway.anm\", 0, 1, 1, false)",
+        "        -- weapon inertia expanded patch",
+        "        if liz_inertia_expanded then",
+        "            liz_inertia_expanded.set_mask_flag(liz_inertia_expanded.mask_layers.anm_plays, true)",
+        "        end",
+        "    end",
+        "    return a",
+        "end",
+        "",
+        "function get_template_action_nvg_enable(section)",
+        "\tlocal a = lam2.get_template_action_play_animation()",
+        "\ta.tag = \"nvg_animation\"",
+        "\ta.name = \"nvg_enable\"",
+        "\ta.sec = \"anim_nvg_hud\"",
+        "    a.anm = \"anm_show\"",
+        "    a.hands = 1",
+        "    a.anm_blend = true",
+        "    a.target = section",
+        "    a.fade_start = false",
+        "    a.fade_end = false",
+        "    a.on_execute = function (self, time)",
+        "        if time > self.duration - 0.35 and not self.fade_start then",
+        "            self.fade_start = true",
+        "            level.add_pp_effector(\"deimos_short.ppe\", 4233, false)",
+        "        end",
+        "        if time > self.duration - 0.25 and not self.fade_end then",
+        "            self.fade_end = true",
+        "            level.remove_pp_effector(4233)",
+        "        end",
+        "    end",
+        "    a.on_exit = function (self)",
+        "        item_device.set_nightvision(self.target, true)",
+        "        torch_anm_state = 0",
+        "        -- weapon inertia expanded patch",
+        "        if liz_inertia_expanded then",
+        "            liz_inertia_expanded.set_mask_flag(liz_inertia_expanded.mask_layers.anm_plays, false)",
+        "        end",
+        "    end",
+        "    return a",
+        "end",
+        "",
+        "function get_template_action_nvg_disable_start()",
+        "    local a = {",
+        "\t\ttag = \"nvg_animation\",",
+        "\t\tname = \"nvg_disable_start\",",
+        "        hands = 1,",
+        "        fade_disabled = false,",
+        "        enter = function (self)",
+        "            level.add_pp_effector(\"deimos_short.ppe\", 4233, false)",
+        "        end,",
+        "        execute = function (self,time)",
+        "            if not self.fade_disabled then",
+        "                self.fade_disabled = true",
+        "                level.remove_pp_effector(4233)",
+        "            end",
+        "            if time > 0.4 then",
+        "                return lam2.states.success",
+        "            end",
+        "            return lam2.states.running",
+        "        end",
+        "    }",
+        "    return a",
+        "end",
+        "",
+        "function get_template_action_nvg_disable(section)",
+        "\tlocal a = lam2.get_template_action_play_animation()",
+        "\ta.tag = \"nvg_animation\"",
+        "\ta.name = \"nvg_disable\"",
+        "\ta.sec = \"anim_nvg_hud\"",
+        "    a.anm = \"anm_hide\"",
+        "\ta.cam = \"cam_hide\"",
+        "    a.hands = 1",
+        "    a.anm_blend = true",
+        "    a.target = section",
+        "    a.on_enter = function (self)",
+        "        game.play_hud_anm(\"liz\\\\headlamp\\\\liz_headlamp_toggle_weapon_sway.anm\", 0, 1, 1, false)",
+        "        item_device.set_nightvision(self.target, false)",
+        "        -- weapon inertia expanded patch",
+        "        if liz_inertia_expanded then",
+        "            liz_inertia_expanded.set_mask_flag(liz_inertia_expanded.mask_layers.anm_plays, true)",
+        "        end",
+        "    end",
+        "    return a",
+        "end",
+        "",
+        "function get_template_action_nvg_disable_end()",
+        "\tlocal a = lam2.get_template_action_play_animation()",
+        "\ta.tag = \"nvg_animation\"",
+        "\ta.name = \"nvg_disable_end\"",
+        "\ta.sec = \"anim_nvg_transition_hud\"",
+        "    a.anm = \"anm_hide_end\"",
+        "    a.hands = 1",
+        "    a.anm_blend = true",
+        "    a.on_exit = function (self)",
+        "        torch_anm_state = 0",
+        "        -- weapon inertia expanded patch",
+        "        if liz_inertia_expanded then",
+        "            liz_inertia_expanded.set_mask_flag(liz_inertia_expanded.mask_layers.anm_plays, false)",
+        "        end",
+        "    end",
+        "    return a",
+        "end",
+        ""
+      ]
+    },
+    {
+      "line": 360,
+      "remove": 0,
+      "insert": [
+        "",
+        "\t\tif nvg_generation == 4 then",
+        "\t\t\tswitch_heat_mode()",
+        "\t\t\treturn",
+        "\t\tend",
+        ""
+      ]
+    },
+    {
+      "line": 376,
+      "remove": 0,
+      "insert": [
+        "",
+        "\t\tif nvg_generation == 4 then",
+        "\t\t\tswitch_heat_mode()",
+        "\t\t\treturn",
+        "\t\tend",
+        ""
+      ]
+    },
+    {
+      "line": 390,
+      "remove": 0,
+      "insert": [
+        "-----------------------------------------------------------------------------",
+        "--\t\tHeatvisor mode switching FUNCTIONS",
+        "-----------------------------------------------------------------------------"
+      ]
+    },
+    {
+      "line": 391,
+      "remove": 0,
+      "insert": [
+        "",
+        "function switch_heat_mode()",
+        "",
+        "    local torch = db.actor:item_in_slot(10)",
+        "    local section = torch and torch:section()",
+        "",
+        "    if (not section) then",
+        "        return ",
+        "    end",
+        "",
+        "    -- if ini_sys:r_string_ex(section,\"heat_effect\") == nil then",
+        "    --     return",
+        "    -- end",
+        "",
+        "    if item_device.is_nv_active() then",
+        "        if nvg_mode == 0 then",
+        "            nvg_mode = 1",
+        "        else",
+        "            nvg_mode = 0",
+        "        end",
+        "        utils_obj.play_sound(\"interface\\\\inv_nv_start\")",
+        "        ",
+        "        level.add_pp_effector(\"nightvision_3.ppe\", 3303, true)",
+        "        game.set_nv_lumfactor(1.0)",
+        "        level.remove_pp_effector(3303)",
+        "        game.set_nv_lumfactor(0)",
+        "",
+        "        get_console():execute(\"heat_vision_mode \" .. tostring(nvg_mode))",
+        "    end",
+        "end",
+        ""
+      ]
+    },
+    {
+      "line": 397,
+      "remove": 8,
+      "insert": []
+    },
+    {
+      "line": 405,
+      "at": 5,
+      "remove": 0,
+      "insert": "not flip_latch and "
+    },
+    {
+      "line": 406,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 408,
+      "at": 27,
+      "remove": 1,
+      "insert": "*"
+    },
+    {
+      "line": 417,
+      "at": 35,
+      "remove": 0,
+      "insert": "and item_device.nv_state "
+    },
+    {
+      "line": 419,
+      "at": 41,
+      "remove": 16,
+      "insert": "* (1 / vignette_speed)"
+    },
+    {
+      "line": 427,
+      "remove": 4,
+      "insert": []
+    },
+    {
+      "line": 433,
+      "remove": 4,
+      "insert": [
+        "-- function state_change_effect()",
+        "--     -- Each frame should take no more than 100ms",
+        "-- \tlocal current_time = time_global()",
+        "-- \tlocal passed_iters = (current_time - last_animation_frame) / 100",
+        "-- \tif passed_iters == 0 then -- Less than 100ms from last frame, don't slow down animation",
+        "-- \t    passed_iters = 1",
+        "-- \tend",
+        "-- \tfor i = 1, passed_iters do"
+      ]
+    },
+    {
+      "line": 438,
+      "remove": 12,
+      "insert": [
+        "-- \tif item_device.nv_state then",
+        "-- \t\tif not flip_latch then",
+        "-- \t\t\tif flip_down < 100 then",
+        "-- \t\t\t\tflip_down = flip_down + flip_speed",
+        "-- \t\t\tend"
+      ]
+    },
+    {
+      "line": 451,
+      "remove": 5,
+      "insert": [
+        "-- \t\t\tif flip_down >= 100 then",
+        "-- \t\t\t\tflip_down = 100",
+        "-- \t\t\t\tflip_latch = true",
+        "-- \t\t\tend",
+        "-- \t\tend"
+      ]
+    },
+    {
+      "line": 457,
+      "remove": 0,
+      "insert": [
+        "-- \t\tif flip_latch and not crt_latch then",
+        "-- \t\t\tif vignette_current > vignette_amount then",
+        "-- \t\t\t\tvignette_current = vignette_current / vignette_speed",
+        "-- \t\t\tend",
+        "",
+        "-- \t\t\tif vignette_current <= vignette_amount then",
+        "-- \t\t\t\tvignette_current = vignette_amount",
+        "-- \t\t\t\tcrt_latch = true",
+        "-- \t\t\tend",
+        "-- \t\tend",
+        "-- \telse",
+        "-- \t\tif crt_latch then",
+        "-- \t\t\tvignette_current = 1.0",
+        "-- \t\t\tcrt_latch = false",
+        "-- \t\tend",
+        "\t\t",
+        "-- \t\tif not crt_latch and flip_latch then",
+        "-- \t\t\tif flip_down > 1 then",
+        "-- \t\t\t\tflip_down = flip_down - flip_speed",
+        "-- \t\t\tend",
+        "\t\t\t",
+        "-- \t\t\tif flip_down <= 1 then",
+        "-- \t\t\t\tflip_down = 1",
+        "-- \t\t\t\tflip_latch = false",
+        "-- \t\t\t\tunregister_nvg_callbacks()",
+        "-- \t\t\t\tnvg_generation = 0",
+        "-- \t\t\t\thvg_generation = 0",
+        "-- \t\t\t\titem_device.nv_discharged = false",
+        "-- \t\t\tend",
+        "-- \t\tend",
+        "-- \tend",
+        "-- \tif i == passed_iters then",
+        "-- \t    last_animation_frame = time_global()",
+        "-- \tend",
+        "\t",
+        "-- \tend",
+        "-- \tif (item_device.nv_discharged) then",
+        "-- \t\tvignette_current = 1.0",
+        "-- \tend",
+        "-- end",
+        ""
+      ]
+    },
+    {
+      "line": 479,
+      "remove": 0,
+      "insert": [
+        "function disable_vg()",
+        "\tif nvg_generation == 4 then",
+        "\t\tget_console():execute(\"r__heatvision 0\")",
+        "\t\tget_console():execute(\"heat_vision_args_1 (0,0,0,0)\")",
+        "\telse",
+        "\t\tget_console():execute(\"r__nightvision 0\")",
+        "\t\tget_console():execute(\"shader_param_8 (0,0,0,0)\")",
+        "\tend",
+        "end",
+        ""
+      ]
+    },
+    {
+      "line": 483,
+      "remove": 2,
+      "insert": [
+        "\t\t\tdisable_vg()"
+      ]
+    },
+    {
+      "line": 545,
+      "remove": 2,
+      "insert": [
+        "\t\t\t\tdisable_vg()"
+      ]
+    },
+    {
+      "line": 565,
+      "remove": 1,
+      "insert": [
+        "\tprintf(\"--NGV On Update\")"
+      ]
+    },
+    {
+      "line": 566,
+      "at": 2,
+      "remove": 0,
+      "insert": "-- "
+    },
+    {
+      "line": 567,
+      "remove": 0,
+      "insert": [
+        "\t-- \tstate_change_effect()",
+        "\t-- \tupdate_nvgs()",
+        "\t-- end",
+        "\tif (not crt_latch or not flip_latch) and item_device.nv_state then"
+      ]
+    },
+    {
+      "line": 602,
+      "at": 1,
+      "remove": 0,
+      "insert": "local "
+    },
+    {
+      "line": 605,
+      "remove": 1,
+      "insert": [
+        "local string_find   = string.find"
+      ]
+    },
+    {
+      "line": 607,
+      "remove": 0,
+      "insert": [
+        "",
+        "\t-- printf(\"-- NVG save_state\")",
+        "\t-- for k, v in pairs(m_data) do",
+        "\t-- \tif string_find(k, \"beef\") then",
+        "\t-- \t\tprintf(\"------------  m_data[%s] = %s\", tostring(k), tostring(v))",
+        "\t-- \tend",
+        "\t-- end"
+      ]
+    },
+    {
+      "line": 608,
+      "remove": 0,
+      "insert": [
+        "\tm_data.beefs_nvgs_hvg_generation = hvg_generation"
+      ]
+    },
+    {
+      "line": 619,
+      "remove": 0,
+      "insert": [
+        "\t",
+        "\t-- printf(\"-- NVG load_state\")",
+        "\t-- for k, v in pairs(m_data) do",
+        "\t-- \tif string_find(k, \"beef\") then",
+        "\t-- \t\tprintf(\"------------  m_data[%s] = %s\", tostring(k), tostring(v))",
+        "\t-- \tend",
+        "\t-- end"
+      ]
+    },
+    {
+      "line": 620,
+      "remove": 0,
+      "insert": [
+        "\thvg_generation = m_data.beefs_nvgs_hvg_generation or 0"
+      ]
+    }
+  ]
+}

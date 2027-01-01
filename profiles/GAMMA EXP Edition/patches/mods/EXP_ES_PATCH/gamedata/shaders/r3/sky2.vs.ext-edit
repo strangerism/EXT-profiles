@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "enhanced-shaders",
+  "path": "01 Enhanced Shaders - PBR/gamedata/shaders/r3/sky2.vs",
+  "sha256": "2fd25d3ed93ba610c050cd5dd44110427da667ec3c5f24203235bbfa11affb2e",
+  "edits": [
+    {
+      "line": 31,
+      "at": 27,
+      "remove": 3,
+      "insert": "0.65"
+    }
+  ]
+}

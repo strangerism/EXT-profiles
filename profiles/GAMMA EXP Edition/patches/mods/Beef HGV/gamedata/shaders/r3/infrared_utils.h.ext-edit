@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "source": "heatvision",
+  "path": "gamedata/shaders/r3/infrared_utils.h",
+  "sha256": "8edea41e758c70e7e56c279b926de580fa0de575043e9d4749fe03b864562871",
+  "edits": [
+    {
+      "line": 2,
+      "remove": 0,
+      "insert": [
+        "uniform float4  shader_param_8;"
+      ]
+    },
+    {
+      "line": 66,
+      "remove": 1,
+      "insert": []
+    },
+    {
+      "line": 70,
+      "at": 95,
+      "remove": 4,
+      "insert": ""
+    },
+    {
+      "line": 80,
+      "at": 64,
+      "remove": 2,
+      "insert": ""
+    }
+  ]
+}

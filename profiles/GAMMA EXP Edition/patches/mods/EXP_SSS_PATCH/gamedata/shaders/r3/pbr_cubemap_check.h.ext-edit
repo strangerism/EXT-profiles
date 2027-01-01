@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "expedition-shaders",
+  "path": "gamedata/shaders/r2/pbr_cubemap_check.h",
+  "sha256": "aa44f25b9d2d1a11addc6c0bbbd7156523721d2666d341e8406a21b731453169",
+  "edits": [
+    {
+      "line": 2,
+      "at": 1,
+      "remove": 2,
+      "insert": ""
+    }
+  ]
+}

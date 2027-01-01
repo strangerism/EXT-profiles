@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "source": "beef-s-nvg-improved",
+  "path": "Beef's NVGs/gamedata/scripts/z_beefs_nvgs.script",
+  "sha256": "d11cc6765e41680de8ecff2af445189825c898aa58d0077cf85c0a522a8d6489",
+  "edits": [
+    {
+      "line": 113,
+      "remove": 0,
+      "insert": [
+        "\tprintf(\"---------------------------- update_nvgs\")"
+      ]
+    },
+    {
+      "line": 114,
+      "remove": 0,
+      "insert": [
+        "\t",
+        "\tlocal nvg_data = pack_nvg_data()",
+        "\tprintf(\"MAX NVG 1| shader_param_8= %s\", nvg_data)"
+      ]
+    },
+    {
+      "line": 114,
+      "at": 45,
+      "remove": 15,
+      "insert": "nvg_data"
+    },
+    {
+      "line": 115,
+      "remove": 0,
+      "insert": [
+        "\t-- printf(\"--\t\t\t\")",
+        "",
+        "\tlocal nvg_data_2 = pack_nvg_data_2()",
+        "\tprintf(\"MAX NVG 2| shader_param_7= %s\", nvg_data_2)"
+      ]
+    },
+    {
+      "line": 115,
+      "at": 45,
+      "remove": 17,
+      "insert": "nvg_data_2"
+    },
+    {
+      "line": 116,
+      "remove": 0,
+      "insert": [
+        "\t-- printf(\"--\t\t\t\")",
+        "",
+        "\t-- shader_param_7 (100.000000, 0.500000, 0.000000, 0.000000) BEEF values",
+        "\t-- get_console():execute(\"shader_param_7 \" .. \"(0.0, 0.0, 1.0, 0.0)\") -EXP values"
+      ]
+    },
+    {
+      "line": 151,
+      "remove": 6,
+      "insert": []
+    },
+    {
+      "line": 158,
+      "remove": 6,
+      "insert": []
+    },
+    {
+      "line": 653,
+      "remove": 0,
+      "insert": [
+        "end",
+        "",
+        "function register_nvg_callbacks()",
+        "\tRegisterScriptCallback(\"actor_on_update\", actor_on_update)",
+        "\tRegisterScriptCallback(\"actor_on_weapon_zoom_in\", actor_on_weapon_zoom_in)",
+        "\tRegisterScriptCallback(\"actor_on_weapon_zoom_out\", actor_on_weapon_zoom_out)",
+        "\tRegisterScriptCallback(\"actor_on_info_callback\",pda_check)",
+        "end",
+        "\t\t\t",
+        "function unregister_nvg_callbacks()",
+        "\tUnregisterScriptCallback(\"actor_on_weapon_zoom_in\", actor_on_weapon_zoom_in)",
+        "\tUnregisterScriptCallback(\"actor_on_weapon_zoom_out\", actor_on_weapon_zoom_out)",
+        "\tUnregisterScriptCallback(\"actor_on_info_callback\",pda_check)",
+        "\tUnregisterScriptCallback(\"actor_on_update\", actor_on_update)"
+      ]
+    }
+  ]
+}

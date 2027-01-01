@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "source": "beef-s-nvg-improved",
+  "path": "Beef's NVGs/gamedata/scripts/z_beefs_nvgs_mcm.script",
+  "sha256": "c8a7d28adfa5e79015c09128318ebdfc6751295f67629d7cbe87f6b41f3a4b6d",
+  "edits": [
+    {
+      "line": 15,
+      "remove": 0,
+      "insert": [
+        "\t[\"nvg_gen4_tubes_mcm\"] = 1.0,"
+      ]
+    },
+    {
+      "line": 17,
+      "at": 29,
+      "remove": 0,
+      "insert": ","
+    },
+    {
+      "line": 18,
+      "remove": 0,
+      "insert": [
+        "\t[\"hvg_body_cooldown_mcm\"] = true,",
+        "\t[\"hvg_body_cooldown_time_mcm\"] = 20.0,",
+        "\t"
+      ]
+    },
+    {
+      "line": 41,
+      "remove": 0,
+      "insert": [
+        "\t\t\t{id = \"title\",type= \"slide\",link= \"ui_options_slider_player\",text=\"ui_mcm_heatvision_title\",size= {512,50},spacing= 20 },\t\t\t",
+        "\t\t\t{id = \"nvg_gen4_tubes_mcm\", type = \"list\", val = 2, content={ {1.0,\"single_centered\"} , {1.1,\"single_left\"}, {1.2,\"single_right\"}, {2.0,\"dual_centered\"}, {4.0,\"quad_centered\"}}, def=1.0, text=\"ui_mcm_heatvision_nvg_tubes_mcm\", desc=\"ui_mcm_heatvision_nvg_tubes_mcm_desc\"},",
+        "\t\t\t{id = \"hvg_body_cooldown_mcm\", type = \"check\", val = 1, def=true, text=\"ui_mcm_heatvision_nvg_body_cooldown_mcm\", desc=\"ui_mcm_heatvision_nvg_body_cooldown_mcm_desc\"},",
+        "\t\t\t{id = \"hvg_body_cooldown_time_mcm\", type = \"track\", val = 2, min=0,max=300,step=1, def = 20, text=\"ui_mcm_heatvision_nvg_body_cooldown_time_mcm\", desc=\"ui_mcm_heatvision_nvg_body_cooldown_time_mcm_desc\"},"
+      ]
+    }
+  ]
+}

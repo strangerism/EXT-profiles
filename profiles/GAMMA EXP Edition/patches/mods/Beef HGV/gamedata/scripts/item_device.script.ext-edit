@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "beef-s-nvg-improved",
+  "path": "Beef's NVGs/gamedata/scripts/item_device.script",
+  "sha256": "353d37895f31e087508d5afdf397c9fa89a2f404b178e43cea4ed819f6b6b8fd",
+  "edits": [
+    {
+      "line": 413,
+      "at": 2,
+      "remove": 0,
+      "insert": "-- "
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "source": "screenspace-shaders",
+  "path": "00 - MAIN FILE/gamedata/shaders/r3/img_corrections.h",
+  "sha256": "4e52a19b740431b5b1c2727a1fa3ca7bdcd8c4b61737566a2a34c59e95ad282c",
+  "edits": [
+    {
+      "line": 12,
+      "remove": 1,
+      "insert": [
+        "\tfloat fLum = dot(img.xyz, float3(0.213, 0.715, 0.072)) * 2.0; // twice as strong, as in Expedition"
+      ]
+    }
+  ]
+}

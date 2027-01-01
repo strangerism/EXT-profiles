@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "source": "heatvision",
+  "path": "gamedata/configs/items/settings/mod_craft_heatvision.ltx",
+  "sha256": "2fd8c8d455c97e0683595db4cbd9437755ad4e4ee6cff5fc29aa8d7fb5071776",
+  "edits": [
+    {
+      "line": 2,
+      "at": 42,
+      "remove": 1,
+      "insert": "2"
+    }
+  ]
+}
