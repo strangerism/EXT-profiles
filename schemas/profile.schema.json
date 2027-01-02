@@ -598,7 +598,7 @@
       "properties": {
         "console": {
           "type": "object",
-          "description": "Values from the game's own settings file, such as 'r2_sun_lumscale' or 'bind jump'. Only lines that the game has already are changed. 'cfg_load' can only be null.",
+          "description": "Values from the game's own settings file, such as 'r2_sun_lumscale' or 'bind jump'. Only lines that the game has already are changed, except for keys, which can be added. 'cfg_load' can only be null.",
           "propertyNames": {
             "pattern": "^(bind(_sec)? )?\\w+$"
           },
