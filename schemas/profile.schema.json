@@ -48,13 +48,13 @@
         "type": {
           "enum": [
             "anomaly-directory",
-            "modlist"
+            "modpack"
           ]
         },
-        "modlist": {
+        "modpack": {
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-          "description": "The id of the mod list that the profile extends, such as 'gamma'. The profile can only be installed on that one."
+          "description": "The id of the modpack that the profile extends, such as 'gamma'. The profile can only be installed on that one."
         },
         "version": {
           "type": "string"
@@ -66,18 +66,18 @@
       "if": {
         "properties": {
           "type": {
-            "const": "modlist"
+            "const": "modpack"
           }
         }
       },
       "then": {
         "required": [
-          "modlist"
+          "modpack"
         ]
       },
       "else": {
         "properties": {
-          "modlist": false
+          "modpack": false
         }
       }
     },
@@ -650,7 +650,7 @@
         },
         "enabled": {
           "type": "object",
-          "description": "Mods that the kit turns on or off, by their id, or with 'base:' and their exact name for those of the mod list.",
+          "description": "Mods that the kit turns on or off, by their id, or with 'base:' and their exact name for those of the modpack.",
           "additionalProperties": {
             "type": "boolean"
           }

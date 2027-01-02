@@ -6,8 +6,8 @@
   "name": "GAMMA EXP Edition",
   "description": "Weather, effects, textures, music, interface, and HD models of Anomaly Expedition 2.3, merged with G.A.M.M.A. From version 89 for GAMMA_EXT, without ReShade.",
   "base": {
-    "type": "modlist",
-    "modlist": "gamma"
+    "type": "modpack",
+    "modpack": "gamma"
   },
   "credits": [
     {
