@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.invalid/ext/schemas/profile.schema.json",
+  "$id": "https://raw.githubusercontent.com/strangerism/EXT-profiles/main/schemas/profile.schema.json",
   "title": "EXT Profile",
   "type": "object",
   "additionalProperties": false,
@@ -17,6 +17,10 @@
     "runtimes"
   ],
   "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Where this schema is, for editors."
+    },
     "schemaVersion": {
       "const": 1
     },
@@ -208,7 +212,8 @@
         },
         "root": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "description": "For bundled sources: the folder in the profile, such as 'patches/mods/my-tweaks'."
         },
         "pageUrl": {
           "type": "string",
@@ -224,7 +229,8 @@
         },
         "sha256": {
           "type": "string",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "pattern": "^[A-Fa-f0-9]{64}$",
+          "description": "The checksum of the archive. EXT also writes it for bundled sources, to tell versions of their files apart. By hand, leave it out there."
         },
         "sizeMB": {
           "type": "number",

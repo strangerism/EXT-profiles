@@ -4,9 +4,9 @@ Ready-made profiles for EXT, the profile installer for S.T.A.L.K.E.R. Anomaly:
 
 | Profile | What it is |
 |---|---|
-| [Immersive UI](profiles/Immersive%20UI) | Plain Anomaly with Dynahud and a minimal HUD |
-| [Modern UI](profiles/Modern%20UI) | Enhanced GUI for the menu, inventory and HUD, with Dynahud |
-| [GAMMA EXP Edition](profiles/GAMMA%20EXP%20Edition) | The weather, effects, textures, music, interface and HD models of Anomaly Expedition 2.3, merged with G.A.M.M.A. It needs a G.A.M.M.A. install, and has two kits with the weather of Atmospherics |
+| [Immersive UI](profiles/immersive-ui) | Plain Anomaly with Dynahud and a minimal HUD |
+| [Modern UI](profiles/modern-ui) | Enhanced GUI for the menu, inventory and HUD, with Dynahud |
+| [GAMMA EXP Edition](profiles/gamma-exp-edition) | The weather, effects, textures, music, interface and HD models of Anomaly Expedition 2.3, merged with G.A.M.M.A. It needs a G.A.M.M.A. install, and has two kits with the weather of Atmospherics |
 
 ## Use them
 
@@ -20,7 +20,7 @@ To use a copy of this repository on your computer instead, run `ext online add /
 
 ## What is in here
 
-Each profile has a `profile.json`, which names the mods and where to download them, and a `patches` folder with
+Each profile is in a folder named after its id. It has a `profile.json`, which names the mods and where to download them, and a `patches` folder with
 files that change them. The mods themselves are not included; EXT downloads them from their authors' pages.
 
 Files that end with `.ext-edit` contain only what this profile changes in a file of another mod. EXT makes the

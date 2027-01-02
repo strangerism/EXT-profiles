@@ -1,5 +1,5 @@
 {
-  "$schema": "../../schemas/profile.schema.json",
+  "$schema": "https://raw.githubusercontent.com/strangerism/EXT-profiles/main/schemas/profile.schema.json",
   "schemaVersion": 1,
   "version": "0.1.0",
   "id": "gamma-exp-edition",
